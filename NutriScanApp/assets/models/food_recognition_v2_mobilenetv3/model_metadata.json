@@ -1,0 +1,116 @@
+{
+  "model_id": "nutriscan_food_recognition_v2_mobilenetv3",
+  "version": "2.0.0",
+  "architecture": "mobilenet_v3_large",
+  "num_classes": 15,
+  "classes": [
+    "biryani",
+    "chole_bhature",
+    "samosa",
+    "dal",
+    "dhokla",
+    "dosa",
+    "jalebi",
+    "poha",
+    "gulab_jamun",
+    "naan",
+    "pakora",
+    "paneer_dish",
+    "pani_puri",
+    "pav_bhaji",
+    "vada_pav"
+  ],
+  "display_names": [
+    "Biryani",
+    "Chole Bhature",
+    "Samosa",
+    "Dal",
+    "Dhokla",
+    "Dosa",
+    "Jalebi",
+    "Poha",
+    "Gulab Jamun",
+    "Naan",
+    "Pakora",
+    "Paneer Dish",
+    "Pani Puri",
+    "Pav Bhaji",
+    "Vada Pav"
+  ],
+  "class_to_idx": {
+    "biryani": 0,
+    "chole_bhature": 1,
+    "samosa": 2,
+    "dal": 3,
+    "dhokla": 4,
+    "dosa": 5,
+    "jalebi": 6,
+    "poha": 7,
+    "gulab_jamun": 8,
+    "naan": 9,
+    "pakora": 10,
+    "paneer_dish": 11,
+    "pani_puri": 12,
+    "pav_bhaji": 13,
+    "vada_pav": 14
+  },
+  "input_contract": {
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "dtype": "float32",
+    "layout": "NCHW",
+    "color_order": "RGB"
+  },
+  "preprocessing": {
+    "color_space": "RGB",
+    "resize_shorter_or_square": 256,
+    "center_crop": [
+      224,
+      224
+    ],
+    "rescale": "1/255.0",
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "tensor_layout": "NCHW",
+    "dtype": "float32"
+  },
+  "output_contract": {
+    "name": "logits",
+    "shape": [
+      1,
+      15
+    ],
+    "dtype": "float32",
+    "postprocessing": "softmax across axis=1 -> probability vector [15]"
+  },
+  "checkpoint_sha256": "f857fffc2055b7a24b3bed835d0db00238f443dfc2dcc789ec6afcfbbf42393d",
+  "onnx_sha256": "6bee6519a1cf534a5de57986c1fdbae63068e8a69878b1d88b77f31dd694f719",
+  "validation_metrics_156": {
+    "pytorch_val_acc": 0.859,
+    "pytorch_val_macro_f1": 0.8514,
+    "onnx_val_acc": 0.859,
+    "onnx_val_macro_f1": 0.8514
+  },
+  "android_project_assessment": {
+    "app_root": "J:\\Nutriscan\\NutriScanApp",
+    "framework": "Expo ~58.1.1 / React Native 0.88.1 / React 19.3.0",
+    "eas_dev_client_configured": true,
+    "recommended_runtime": "onnxruntime-react-native (via EAS Dev Client / Prebuild APK) OR backend onnxruntime API endpoint fallback",
+    "expo_go_compatible": false,
+    "reason_expo_go_incompatible": "onnxruntime-react-native requires custom native Android AAR/JNI bindings linked in EAS development/preview/production builds.",
+    "android_asset_notes": "Bundled FP32 ONNX size is ~16.0 MB (single file, no .data sidecar); resize camera image via expo-image-manipulator -> convert RGB pixels to normalized NCHW Float32Array [1,3,224,224] or offload preprocessing to native helper / backend."
+  }
+}

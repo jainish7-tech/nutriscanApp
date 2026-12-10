@@ -1,0 +1,73 @@
+{
+  "stage": "2.44_onnx_export",
+  "exported_at": "2026-12-07T15:14:35+05:30",
+  "source_checkpoint_path": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\checkpoints\\best_mobilenetv3_large.pt",
+  "source_checkpoint_sha256": "f857fffc2055b7a24b3bed835d0db00238f443dfc2dcc789ec6afcfbbf42393d",
+  "onnx_output_path": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\exports\\food_recognition_v2_mobilenetv3.onnx",
+  "onnx_sha256": "6bee6519a1cf534a5de57986c1fdbae63068e8a69878b1d88b77f31dd694f719",
+  "onnx_size_bytes": 16875863,
+  "onnx_opset_version": 17,
+  "onnx_ir_version": 8,
+  "precision": "FP32",
+  "quantized": false,
+  "self_contained_single_file": true,
+  "input_tensor": {
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "type": "tensor(float)"
+  },
+  "output_tensor": {
+    "name": "logits",
+    "shape": [
+      1,
+      15
+    ],
+    "type": "tensor(float)"
+  },
+  "preprocessing": {
+    "color_space": "RGB",
+    "resize_shorter_or_square": 256,
+    "center_crop": [
+      224,
+      224
+    ],
+    "rescale": "1/255.0",
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "tensor_layout": "NCHW",
+    "dtype": "float32"
+  },
+  "class_to_idx": {
+    "biryani": 0,
+    "chole_bhature": 1,
+    "samosa": 2,
+    "dal": 3,
+    "dhokla": 4,
+    "dosa": 5,
+    "jalebi": 6,
+    "poha": 7,
+    "gulab_jamun": 8,
+    "naan": 9,
+    "pakora": 10,
+    "paneer_dish": 11,
+    "pani_puri": 12,
+    "pav_bhaji": 13,
+    "vada_pav": 14
+  },
+  "verification_split": "J:\\Nutriscan\\ai_model\\dataset\\stage2_40_training_preparation\\stage2_40_val_manifest.csv",
+  "verification_count": 156,
+  "test_set_touched": false
+}

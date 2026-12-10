@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "NutriScan",
+    "slug": "NutriScanApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#123828"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nutriscan.app"
+    },
+    "android": {
+      "package": "com.nutriscan.app",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.INTERNET"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#123828",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow NutriScan to use the camera to scan food product barcodes.",
+          "recordAudioAndroid": false
+        }
+      ],
+      "onnxruntime-react-native",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow NutriScan to use the camera to scan food photos.",
+          "photosPermission": "Allow NutriScan to access your photo library to select food images.",
+          "microphonePermission": false
+        }
+      ],
+      "./plugins/withCleartextLanHttp.js",
+      "./plugins/withOnnxRuntimeGradleFix.js"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4cc558be-8ec4-4a0b-a6c5-20ef43cdbe24"
+      }
+    }
+  }
+}
