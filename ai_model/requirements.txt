@@ -1,0 +1,9 @@
+# NutriScan FastAPI Production Inference & Tracker Runtime
+# Lean dependencies only — excludes dataset collection & offline training packages
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+joblib==1.6.0
+scikit-learn==1.9.1
+numpy==2.5.4
+scipy==1.18.1
