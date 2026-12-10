@@ -1,0 +1,14 @@
+file_path,action,stage,purpose,verified
+J:\Nutriscan\NutriScanApp\react-native.config.js,created,2.46.3,"Explicit Android autolinking config for onnxruntime-react-native so PackageList includes new OnnxruntimePackage()",true
+J:\Nutriscan\NutriScanApp\plugins\withOnnxRuntimeGradleFix.js,modified,2.46.3,"Preserved Gradle 9 & Bridgeless fixes; added synchronized(jsContext) and getLastInstallError() JSI diagnostic method",true
+J:\Nutriscan\NutriScanApp\src\services\foodRecognitionService.js,modified,2.46.3,"Added detectFoodRecognitionEnvironment(), unwrapOnnxRuntimeModule(), NativeModules.Onnxruntime check, JSI install diagnostics, and distinct asset/session/Expo Go error messages",true
+J:\Nutriscan\NutriScanApp\src\utils\nutritionCalculator.js,modified,2.46.3,"Added resolveFoodCategory(), buildSelectedFoodDiaryPayload(), getCustomFoodDefaultCategory(), buildCustomFoodLibraryPayload(), buildCustomFoodDiaryPayload()",true
+J:\Nutriscan\NutriScanApp\src\screens\ManualFoodEntryScreen.js,modified,2.46.3,"Removed stray custom-food library block & undeclared defaultCategory reference from handleSaveSelected(); wired clean diary/custom payload helpers",true
+J:\Nutriscan\NutriScanApp\tests\stage2_46_3_runtime_diary_bugfix.test.mjs,created,2.46.3,"Added 6 regression tests covering ONNX autolinking/diagnostics/[1,15] inference and food diary DB selection/category/scaling/save/reload",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_3_runtime_diary_bugfix\onnx_runtime_root_cause.md,created,2.46.3,"ONNX Runtime native unavailability root-cause analysis and fix report",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_3_runtime_diary_bugfix\food_diary_root_cause.md,created,2.46.3,"Food diary defaultCategory root-cause analysis and fix report",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_3_runtime_diary_bugfix\modified_files.csv,created,2.46.3,"Inventory of modified and created files in Stage 2.46.3 bugfix",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_3_runtime_diary_bugfix\regression_test_results.md,created,2.46.3,"App, backend, Stage 2.44 ONNX, Expo Doctor, and Metro bundle test results",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_3_runtime_diary_bugfix\android_native_build_results.md,created,2.46.3,"EAS build 772174ae-58ca-44f5-b411-3b8384054452 results and APK/DEX PackageList verification",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_3_runtime_diary_bugfix\protected_asset_verification.md,created,2.46.3,"SHA-256 verification of ONNX model, checkpoint, NOVA model, and protected datasets",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_3_runtime_diary_bugfix\remaining_issues.md,created,2.46.3,"Remaining manual phone verification instructions and safety compliance status",true

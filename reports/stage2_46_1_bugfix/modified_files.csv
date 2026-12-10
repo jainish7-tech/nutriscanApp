@@ -1,0 +1,18 @@
+file_path,change_type,purpose,protected_asset_impact
+"J:\Nutriscan\NutriScanApp\plugins\withCleartextLanHttp.js",created,"Expo AndroidManifest plugin setting android:usesCleartextTraffic=true for LAN HTTP backend access on Android 9-16 demo APKs",none
+"J:\Nutriscan\NutriScanApp\plugins\withOnnxRuntimeGradleFix.js",modified,"Extended existing ORT plugin with patchOnnxRuntimeModuleJava for RN 0.88 Bridgeless getJSCallInvokerHolder and Throwable guard",none
+"J:\Nutriscan\NutriScanApp\app.json",modified,"Registered ./plugins/withCleartextLanHttp.js and expo-image-picker plugin (with microphonePermission=false)",none
+"J:\Nutriscan\NutriScanApp\src\services\userApi.js",modified,"Added ApiError codes, baseUrl-aware timeout/network messages, validateAuthForm, checkBackendHealth, and session response checks",none
+"J:\Nutriscan\NutriScanApp\src\screens\AuthScreen.js",modified,"Added backend /health reachability indicator, Retry Server button, double-submit lock, and disabled inputs while submitting",none
+"J:\Nutriscan\NutriScanApp\src\utils\foodImagePreprocess.js",modified,"Added MAX_DECODE_PIXELS and explicit jpeg-js resolution/memory guardrails",none
+"J:\Nutriscan\NutriScanApp\src\services\foodRecognitionService.js",modified,"Fixed SDK 58 FileSystem File.base64/legacy reading, single-axis ImageManipulator downscaling without native crop crash, asset file URI validation, and serialized ONNX queue",none
+"J:\Nutriscan\NutriScanApp\src\screens\FoodRecognitionScreen.js",modified,"Added try/catch and busy lock around ImagePicker calls, image preview error fallback, and Android getPendingResultAsync recovery",none
+"J:\Nutriscan\NutriScanApp\App.js",modified,"Fixed post-auth return screen guard and persisted pending photo flow restoration across Android Activity destruction",none
+"J:\Nutriscan\NutriScanApp\tests\stage2_46_1_bugfix.test.mjs",created,"Added automated verification tests covering all 7 Login and 13 Food Recognition scenarios",none
+"J:\Nutriscan\NutriScanApp\reports\stage2_46_1_bugfix\login_root_cause.md",created,"Stage 2.46.1 login root-cause diagnostic report",none
+"J:\Nutriscan\NutriScanApp\reports\stage2_46_1_bugfix\food_recognition_crash_root_cause.md",created,"Stage 2.46.1 food recognition crash root-cause diagnostic report",none
+"J:\Nutriscan\NutriScanApp\reports\stage2_46_1_bugfix\crash_logs.md",created,"Stage 2.46.1 diagnostic evidence and native module log extracts",none
+"J:\Nutriscan\NutriScanApp\reports\stage2_46_1_bugfix\fixes_implemented.md",created,"Stage 2.46.1 summary of implemented fixes",none
+"J:\Nutriscan\NutriScanApp\reports\stage2_46_1_bugfix\test_results.md",created,"Stage 2.46.1 test results and verification scope report",none
+"J:\Nutriscan\NutriScanApp\reports\stage2_46_1_bugfix\modified_files.csv",created,"CSV inventory of all files created or modified in Stage 2.46.1",none
+"J:\Nutriscan\NutriScanApp\reports\stage2_46_1_bugfix\remaining_issues.md",created,"Stage 2.46.1 open items and demo APK rebuild requirement",none

@@ -1,0 +1,13 @@
+file_path,action,stage,purpose,verified
+J:\Nutriscan\NutriScanApp\package.json,modified,2.46.2,"Added expo-dev-client (~58.0.22) without upgrading expo, react-native, or unrelated packages",true
+J:\Nutriscan\NutriScanApp\package-lock.json,modified,2.46.2,"Updated dependency lockfile for expo-dev-client 58.0.22, expo-dev-launcher 58.1.0, expo-dev-menu 58.0.13",true
+J:\Nutriscan\NutriScanApp\app.config.js,created,2.46.2,"Switch app name to NutriScan Dev and android.package to com.nutriscan.app.dev only for APP_VARIANT or EAS_BUILD_PROFILE=development",true
+J:\Nutriscan\NutriScanApp\eas.json,modified,2.46.2,"Added env APP_VARIANT=development and EXPO_PUBLIC_API_URL=http://10.72.22.198:8000 to build.development profile only",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_2_expo_development_build\expo_environment_report.md,created,2.46.2,"Host runtime, package versions, and baseline verification report",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_2_expo_development_build\development_client_setup.md,created,2.46.2,"expo-dev-client installation and com.nutriscan.app.dev separation report",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_2_expo_development_build\backend_configuration_report.md,created,2.46.2,"LAN IPv4 verification and EXPO_PUBLIC_API_URL development profile report",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_2_expo_development_build\expo_config_validation.md,created,2.46.2,"eas config, expo-doctor, expo export, and test validation summary",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_2_expo_development_build\eas_development_build_report.md,created,2.46.2,"EAS cloud build 787181e1-81f8-41fd-9756-82dfd9102117 and downloaded APK inspection report",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_2_expo_development_build\protected_asset_verification.md,created,2.46.2,"SHA-256 verification of NOVA, datasets, checkpoint, and MobileNetV3 ONNX assets",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_2_expo_development_build\modified_files.csv,created,2.46.2,"Inventory of files created or modified in Stage 2.46.2",true
+J:\Nutriscan\NutriScanApp\reports\stage2_46_2_expo_development_build\remaining_issues.md,created,2.46.2,"Remaining manual device testing, runtime LAN requirements, and deferred work",true
