@@ -44,6 +44,28 @@ flowchart LR
 
 ---
 
+## App Screenshots
+
+### Core Scanning & Food Recognition
+
+| Home Dashboard | AI Food Scanner | AI Recognition Result | Barcode Product & NOVA |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/home_dashboard.png" alt="Home Dashboard" width="190" /> | <img src="docs/screenshots/ai_food_scanner.png" alt="AI Food Scanner" width="190" /> | <img src="docs/screenshots/ai_result_vada_pav.png" alt="AI Food Recognition Result" width="190" /> | <img src="docs/screenshots/barcode_product_nova.png" alt="Barcode Product Details & NOVA" width="190" /> |
+
+### Food Search, Manual Entry & Daily Nutrition
+
+| Indian Food Search | Manual Food Entry | Daily Nutrition | Nutrition Dashboard |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/food_search.png" alt="Indian Food Search" width="190" /> | <img src="docs/screenshots/manual_food_entry.png" alt="Manual Food Entry" width="190" /> | <img src="docs/screenshots/daily_nutrition.png" alt="Daily Nutrition" width="190" /> | <img src="docs/screenshots/nutrition_dashboard.png" alt="Nutrition Dashboard" width="190" /> |
+
+### Analytics, History & Profile
+
+| Reports & Analytics | History & Filters | Profile Overview | Settings |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/reports_analytics.png" alt="Reports and Analytics" width="190" /> | <img src="docs/screenshots/history_filters.png" alt="History and Scan History" width="190" /> | <img src="docs/screenshots/profile_screen.png" alt="Profile Screen" width="190" /> | <img src="docs/screenshots/settings_screen.png" alt="Settings Screen" width="190" /> |
+
+---
+
 ## Key Capabilities
 
 ### 1. On-Device AI Indian Food Scanner
