@@ -1,0 +1,178 @@
+{
+  "rssStartMb": 45.9,
+  "rssAfter15Mb": 365.4,
+  "rssEndMb": 380.1,
+  "modelLoadMs": 94,
+  "firstInferMs": 5,
+  "subsequentAvgInferMs": 5,
+  "repeated20AvgInferMs": 4.4,
+  "avgPreprocessMs": 333.33,
+  "correct15": 12,
+  "rows15": [
+    {
+      "classKey": "biryani",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\reviewed\\accepted\\biryani\\biryani_0014.jpg",
+      "dims": "1600x1200",
+      "jsPred": "biryani",
+      "jsConf": 40.7,
+      "confirmed": false,
+      "blurry": false,
+      "prepMs": 160,
+      "inferMs": 5
+    },
+    {
+      "classKey": "chole_bhature",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\reviewed\\accepted\\chole_bhature\\chole_bhature_0021.jpg",
+      "dims": "2592x1456",
+      "jsPred": "chole_bhature",
+      "jsConf": 46.4,
+      "confirmed": false,
+      "blurry": false,
+      "prepMs": 202,
+      "inferMs": 6
+    },
+    {
+      "classKey": "samosa",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v2_15class_samosa\\images\\samosa\\samosa_v2_0005.jpg",
+      "dims": "3264x2448",
+      "jsPred": "samosa",
+      "jsConf": 95.8,
+      "confirmed": true,
+      "blurry": false,
+      "prepMs": 456,
+      "inferMs": 5
+    },
+    {
+      "classKey": "dal",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\supplemental_v2\\dal\\dal_v2_0008.jpg",
+      "dims": "800x534",
+      "jsPred": "dosa",
+      "jsConf": 26,
+      "confirmed": false,
+      "blurry": false,
+      "prepMs": 49,
+      "inferMs": 5
+    },
+    {
+      "classKey": "dhokla",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\reviewed\\accepted\\dhokla\\dhokla_0005.jpg",
+      "dims": "2176x2176",
+      "jsPred": "dhokla",
+      "jsConf": 36,
+      "confirmed": false,
+      "blurry": false,
+      "prepMs": 236,
+      "inferMs": 5
+    },
+    {
+      "classKey": "dosa",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\reviewed\\accepted\\dosa\\dosa_0007.jpg",
+      "dims": "2957x2898",
+      "jsPred": "dosa",
+      "jsConf": 79.8,
+      "confirmed": true,
+      "blurry": false,
+      "prepMs": 724,
+      "inferMs": 5
+    },
+    {
+      "classKey": "jalebi",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\reviewed\\accepted\\jalebi\\jalebi_0003.jpg",
+      "dims": "990x740",
+      "jsPred": "jalebi",
+      "jsConf": 83.8,
+      "confirmed": true,
+      "blurry": false,
+      "prepMs": 107,
+      "inferMs": 5
+    },
+    {
+      "classKey": "poha",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\stage2_36_poha_gulab_jamun_audit\\images\\poha\\poha_s236_0003.jpg",
+      "dims": "4032x3024",
+      "jsPred": "poha",
+      "jsConf": 78.4,
+      "confirmed": true,
+      "blurry": false,
+      "prepMs": 698,
+      "inferMs": 4
+    },
+    {
+      "classKey": "gulab_jamun",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\stage2_36_poha_gulab_jamun_audit\\images\\gulab_jamun\\gulab_jamun_s236_0001.jpg",
+      "dims": "1080x810",
+      "jsPred": "gulab_jamun",
+      "jsConf": 61,
+      "confirmed": true,
+      "blurry": false,
+      "prepMs": 91,
+      "inferMs": 5
+    },
+    {
+      "classKey": "naan",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\supplemental_stage2_27_v1\\naan\\naan_s227_0019.jpg",
+      "dims": "4032x3024",
+      "jsPred": "naan",
+      "jsConf": 65.9,
+      "confirmed": true,
+      "blurry": false,
+      "prepMs": 746,
+      "inferMs": 6
+    },
+    {
+      "classKey": "pakora",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\reviewed\\accepted\\pakora\\pakora_0030.jpg",
+      "dims": "1280x960",
+      "jsPred": "pakora",
+      "jsConf": 48.4,
+      "confirmed": false,
+      "blurry": false,
+      "prepMs": 90,
+      "inferMs": 6
+    },
+    {
+      "classKey": "paneer_dish",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\reviewed\\accepted\\paneer_dish\\paneer_dish_0008.jpg",
+      "dims": "886x960",
+      "jsPred": "paneer_dish",
+      "jsConf": 34.6,
+      "confirmed": false,
+      "blurry": false,
+      "prepMs": 42,
+      "inferMs": 5
+    },
+    {
+      "classKey": "pani_puri",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\reviewed\\accepted\\pani_puri\\pani_puri_0021.jpg",
+      "dims": "960x540",
+      "jsPred": "gulab_jamun",
+      "jsConf": 25.5,
+      "confirmed": false,
+      "blurry": false,
+      "prepMs": 44,
+      "inferMs": 5
+    },
+    {
+      "classKey": "pav_bhaji",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\supplemental_v2\\pav_bhaji\\pav_bhaji_v2_0001.jpg",
+      "dims": "4288x2848",
+      "jsPred": "gulab_jamun",
+      "jsConf": 18.8,
+      "confirmed": false,
+      "blurry": false,
+      "prepMs": 969,
+      "inferMs": 4
+    },
+    {
+      "classKey": "vada_pav",
+      "path": "J:\\Nutriscan\\ai_model\\dataset\\image_recognition_v1\\reviewed\\accepted\\vada_pav\\vada_pav_0012.jpg",
+      "dims": "2816x2112",
+      "jsPred": "vada_pav",
+      "jsConf": 64.3,
+      "confirmed": true,
+      "blurry": false,
+      "prepMs": 386,
+      "inferMs": 4
+    }
+  ]
+}

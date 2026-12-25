@@ -1,0 +1,23 @@
+INDB DATA QUALITY AUDIT
+=======================
+Total records: 1014
+Flagged records: 0
+Duplicate food codes: 0
+Duplicate food names: 0
+
+SOURCE DISTRIBUTION
+primarysource
+asc_manual             490
+bfp_manual             376
+open_source_recipes    148
+
+NUTRITION SUMMARY
+       energy_kcal   carb_g  protein_g    fat_g  freesugar_g  fibre_g
+count      1014.00  1014.00    1014.00  1014.00      1014.00  1014.00
+mean        233.74    18.35       4.75    16.27         8.82     1.96
+std         187.60    16.75       3.44    20.45        12.38     2.77
+min           6.61     0.00       0.00     0.00         0.00     0.00
+25%         101.18     5.58       2.10     4.03         1.15     0.59
+50%         174.92    11.92       3.99     9.10         2.78     1.33
+75%         315.84    26.87       6.60    17.09        11.82     2.35
+max         839.33    86.53      21.55    90.45        85.57    35.71

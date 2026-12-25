@@ -1,0 +1,47 @@
+NUTRISCAN INDIAN FOOD DATABASE v3 BUILD REPORT (BUGFIX & SAFETY)
+==============================================================
+Output CSV: J:\Nutriscan\ai_model\dataset\processed\nutriscan_indian_food_database_v3.csv
+Mobile Offline JSON: J:\Nutriscan\NutriScanApp\src\data\indianFoodsCore.json (1014 records)
+Total combined records: 8768
+Total columns: 117
+
+Dietary types:
+dietary_type
+unverified        7397
+vegetarian        1240
+non_vegetarian      95
+eggetarian          36
+
+Dietary evidence:
+dietary_evidence
+insufficient_no_ingredients    7282
+indb_traditional_dish           876
+ingredients_text                364
+indb_name_explicit              131
+ambiguous_ingredients           115
+
+Nutrition verification status:
+nutrition_verification_status
+unverified      6099
+needs_review    1849
+verified         820
+
+Food categories:
+food_category
+Packaged Foods & Snacks           3948
+Chutneys, Pickles & Condiments    1230
+Sweets & Desserts                  728
+Snacks & Street Food               652
+Beverages                          474
+Breads & Rotis                     343
+Breakfast & Tiffin                 317
+Eggs, Meat & Seafood               211
+Other Foods                        198
+Salads & Raita                     181
+Rice & Biryani                     164
+Dal & Lentils                      157
+Curries & Sabzi                    108
+Soups                               57
+
+PackSense records with ingredients_text attached: 550
+Original v1/v2 datasets, nova_training_data.csv, and nova_model.joblib were NOT modified.

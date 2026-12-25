@@ -35,6 +35,7 @@ from tracker_db import (
     delete_water_entry,
     delete_weight_entry,
     get_user_goals,
+    link_scan_history_to_diary,
     list_custom_foods,
     list_diary_entries,
     list_favorite_foods,
@@ -179,7 +180,7 @@ class ProfileUpdateRequest(BaseModel):
 
 class DiaryCreateRequest(BaseModel):
     client_request_id: Optional[str] = Field(default=None, max_length=80)
-    entry_source: Literal["barcode_scan", "indian_db_manual", "custom_manual", "user_corrected"]
+    entry_source: Literal["ai_scan", "barcode_scan", "indian_db_manual", "custom_manual", "user_corrected"]
     nutrition_source_type: Literal["verified_database", "open_food_facts", "user_entered_estimate", "unverified_database"]
     meal_type: Literal["breakfast", "lunch", "dinner", "snacks"]
     consumed_date: str
@@ -272,8 +273,15 @@ class ScanHistoryCreateRequest(BaseModel):
     carbs_g: Optional[float] = Field(default=None, ge=0, le=2000)
     fat_g: Optional[float] = Field(default=None, ge=0, le=1000)
     fiber_g: Optional[float] = Field(default=None, ge=0, le=500)
+    confidence_pct: Optional[float] = Field(default=None, ge=0, le=100)
     diary_entry_id: Optional[int] = Field(default=None, ge=1)
     scanned_at: Optional[str] = Field(default=None, max_length=40)
+
+
+class ScanHistoryLinkDiaryRequest(BaseModel):
+    scan_id: Optional[int] = Field(default=None, ge=1)
+    client_request_id: Optional[str] = Field(default=None, max_length=80)
+    diary_entry_id: int = Field(..., ge=1)
 
 
 class WaterCreateRequest(BaseModel):
@@ -638,6 +646,32 @@ def post_history(req: ScanHistoryCreateRequest, auth_ctx: tuple[dict, str] = Dep
         )
     item, created = create_scan_history_record(user["id"], req.model_dump(), db_path=get_active_db_path())
     return {"created": created, "item": item}
+
+
+@router.post("/history/link-diary")
+def post_history_link_diary(
+    req: ScanHistoryLinkDiaryRequest,
+    auth_ctx: tuple[dict, str] = Depends(require_current_user),
+):
+    user, _ = auth_ctx
+    if req.scan_id is None and not (req.client_request_id or "").strip():
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Either scan_id or client_request_id is required.",
+        )
+    linked = link_scan_history_to_diary(
+        user["id"],
+        diary_entry_id=req.diary_entry_id,
+        scan_id=req.scan_id,
+        client_request_id=req.client_request_id,
+        db_path=get_active_db_path(),
+    )
+    if linked is None:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail="Matching scan history or diary entry not found.",
+        )
+    return {"ok": True, "item": linked}
 
 
 @router.delete("/history/{scan_id}")

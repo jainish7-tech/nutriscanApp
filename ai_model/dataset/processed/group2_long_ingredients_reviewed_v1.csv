@@ -1,0 +1,46 @@
+code,product_name,nova_group,ingredients_text,off_product_name,lookup_status,ingredient_length,quality_status,manual_review_status
+2867633,refined soya bean oil,2.0,Refined Soyabean Oil Permitted Antioxidant TBHQ (E-319). Vitamin A and Vitamin D.,refined soya bean oil,ingredients_found,81,candidate,long_ingredient_provisionally_accepted
+811307030344,Taali Roasted Makhna,2.0,"Makhana, Ghee, Himalayan Pink Salt",Taali Roasted Makhna,ingredients_found,34,candidate,needs_manual_verification
+3990020265039,Jaggery Cubes,2.0,Jaggery (Made from Sugarcane Juice),Jaggery Cubes,ingredients_found,35,candidate,long_ingredient_provisionally_accepted
+5521765330553,Jaggery powder,2.0,Sugarcane & Juice Concentrated  Jaggery Powder,Jaggery powder,ingredients_found,46,candidate,long_ingredient_provisionally_accepted
+6299200064750,Organic Extra Virgin Olive Oil,2.0,Extra Virgin Olive Oil – non-hydrogenated.,Organic Extra Virgin Olive Oil,ingredients_found,42,candidate,long_ingredient_provisionally_accepted
+8901088069120,Saffola Honey Active,2.0,Honey (100%). Multiflora Honey,Saffola Honey Active,ingredients_found,30,candidate,long_ingredient_provisionally_accepted
+8901246003386,Classic Olive Oil,2.0,Refined Olive Oil (95%) & Virgin Olive Oil (5%),Classic Olive Oil,ingredients_found,47,candidate,long_ingredient_provisionally_accepted
+8901595852321,Chilli Vinegar,2.0,"Water, Chilli (6%), Acetic Acid (4%)",Chilli Vinegar,ingredients_found,36,candidate,needs_manual_verification
+8901725110611,Aashirvaad Iodized Crystal Salt,2.0,EDIBLE COMMON SALT AND POTASSIUM IODATE,Aashirvaad Iodized Crystal Salt,ingredients_found,39,candidate,long_ingredient_provisionally_accepted
+8903363001726,Refined Sunflower Oil,2.0,"REFINED SUNFLOWER OIL, ANTIOXIDANT (INS 319), VITAMS (A & D). REFINED SUNFLOWER OIL FREE FROM ARGEN NE",Refined Sunflower Oil,ingredients_found,102,candidate,long_ingredient_provisionally_accepted
+8904043901015,Tata Salt,2.0,"Edible Common Salt, Potassium Iodate (2mg) and INS 536",Tata Salt,ingredients_found,54,candidate,long_ingredient_provisionally_accepted
+8904043926612,Himalayan Rock Salt,2.0,"Rock Salt (Sendha Namak), Potassium lodate",Himalayan Rock Salt,ingredients_found,42,candidate,long_ingredient_provisionally_accepted
+8904083300595,Butter Cup,2.0,Milk Fat & Iodized Salt. Allergen Information: Contains Milk.,Butter Cup,ingredients_found,61,candidate,needs_manual_verification
+8904083506911,Organic Jaggery Powder,2.0,Organic Evaporated sugar cane juice,Organic Jaggery Powder,ingredients_found,35,candidate,long_ingredient_provisionally_accepted
+8904246960055,Rice Bran Oil,2.0,"Refined Rice Bran Oil, Vitamin A and Vitamin D",Rice Bran Oil,ingredients_found,46,candidate,long_ingredient_provisionally_accepted
+8904256726139,sesame edible cooking oil,2.0,"Organic sesame seeds,
+Allergen declaration:
+May contain _wheat, _soya & _nut. No added preservatives.",sesame edible cooking oil,ingredients_found,101,candidate,long_ingredient_provisionally_accepted
+8904422700376,Desi Khand,2.0,"Khandsari sugar desi, Cow Milk, Cow ghee Allergen Information: Contains Milk",Desi Khand,ingredients_found,76,candidate,needs_manual_verification
+8904422700963,Patanjali Kacchi Ghani Mustard Oil,2.0,"Mustard Oil, Vitamin A (25 IU per gram) & VITAMIN D (4.5 IU per gram)",Patanjali Kacchi Ghani Mustard Oil,ingredients_found,69,candidate,long_ingredient_provisionally_accepted
+8906002660704,Coconad Edible Coconut Oil,2.0,"Coconut Oil, Antioxidant [INS 319]",Coconad Edible Coconut Oil,ingredients_found,34,candidate,long_ingredient_provisionally_accepted
+8906006331112,kachi ghani mustard oil,2.0,Edible Vegetable Oil (Mustard Oil),kachi ghani mustard oil,ingredients_found,34,candidate,long_ingredient_provisionally_accepted
+8906007280105,Fortune Refined Soyabean Oil,2.0,"REFINED SOYABEAN OIL, Permitted Antioxidant TBHQ (E 319)",Fortune Refined Soyabean Oil,ingredients_found,56,candidate,long_ingredient_provisionally_accepted
+8906007280280,Fortune Refined Sunflower Oil,2.0,"Refined Sunflower Oil, Permitted Antioxidant-TBHQ (E-319), Vitamin A and Vitamin D. Saturated Fat #NM MAX. RETAIL PRICE : INCLUSIVE OF OOOO 0% 13.65 20.37% 2.32 10.55% 0.14 7.00% 0% Explore fortune 19 ad wil For a healthy g Markete Corporal Near Na Ahmeda For manu License No the bracke FOR ANY CUSTOME TOLL-FREE FREE FR USE BY D DRY PLAC 620.00 (USPF 124.0",Fortune Refined Sunflower Oil,ingredients_found,357,candidate,needs_manual_verification
+8906007284097,King's soyabean oil,2.0,"Refined Soyabean Oil, Permitted Antioxidant - TBHQ (E-319), Vitamin A and Vitamin D",King's soyabean oil,ingredients_found,83,candidate,long_ingredient_provisionally_accepted
+8906010261078,Refined Sunflower Oil,2.0,"Refined Sunflower Oil, Anti-oxidant (E319-TBHQ), Vitamin A, Vitamin D2",Refined Sunflower Oil,ingredients_found,70,candidate,long_ingredient_provisionally_accepted
+8906014643016,Gagan Vansaspati,2.0,"INTERESTERIFIED PALM OIL, TIL OIL, VITAMIN A and VITAMIN D.",Gagan Vansaspati,ingredients_found,59,candidate,long_ingredient_provisionally_accepted
+8906020960053,Refined Oil,2.0,"Refined Cottonseed Oil, Permitted Antioxidant (E-319), Vitamin A & Vitamin D.",Refined Oil,ingredients_found,77,candidate,long_ingredient_provisionally_accepted
+8906022244960,Happy Refined Soybean Oil,2.0,"Refined Soybean Oil. Permitted Antioxidant (E-319), Vitamin A & Vitamin D. Enriched with Vitamin E (Tocopherol)",Happy Refined Soybean Oil,ingredients_found,111,candidate,long_ingredient_provisionally_accepted
+8906023797144,Refined Sunflower Oil,2.0,"REFINED SUNFLOWER OIL, PERMITTED ANTI-OXIDANTS (E319)",Refined Sunflower Oil,ingredients_found,53,candidate,long_ingredient_provisionally_accepted
+8906078183206,Sabudana Papad,2.0,"Tapioca Flour, Edible common Salt",Sabudana Papad,ingredients_found,33,candidate,needs_manual_verification
+8906080348082,Appu Sabudana,2.0,"Sabudana, Edible palm oil. Turmeric Powder, Spices & lodized Salt",Appu Sabudana,ingredients_found,65,candidate,needs_manual_verification
+8906120070225,Kachhi Ghani Mustard Oil Agmark Grade-I,2.0,"Mustard Oil, Vitamin A, Vitamin D",Kachhi Ghani Mustard Oil Agmark Grade-I,ingredients_found,33,candidate,long_ingredient_provisionally_accepted
+8906125240395,Apple Cider Vinegar (Filtered),2.0,Apple Cider Vinegar (Filtered),Apple Cider Vinegar (Filtered),ingredients_found,30,candidate,long_ingredient_provisionally_accepted
+8906136780927,Black Sesame Oil,2.0,Sesamum indicum (Black Sesame) seed oil.,Black Sesame Oil,ingredients_found,40,candidate,long_ingredient_provisionally_accepted
+8908000258235,Sunflower oil,2.0,"Cold Pressed Sunflower Oil, Vitamin A & D",Sunflower oil,ingredients_found,41,candidate,long_ingredient_provisionally_accepted
+8908000502017,Sunpure Sunflower oil,2.0,"Physically Refined Sunflower Oil, Permitted Antioxidant (TBHQ - INS 319), Vitamin A & Vitamin D. NATURALLY CONTAINS VITAMIN E.",Sunpure Sunflower oil,ingredients_found,126,candidate,long_ingredient_provisionally_accepted
+8908000502024,Sunpure Physically Refined Sunflower Oil,2.0,"REFINED SUNFLOWER OIL, VITAMIN A & D.",Sunpure Physically Refined Sunflower Oil,ingredients_found,37,candidate,long_ingredient_provisionally_accepted
+8908005469155,Cinnamon Infused Honey,2.0,"Honey (95%), Cinnamon Powder (5%)",Cinnamon Infused Honey,ingredients_found,33,candidate,needs_manual_verification
+8908005469162,Honey Twigs Vanilla Infused Honey,2.0,"Multifloral Honey (97%), Natural Vanilla Extract (2%), Vanilla pod powder (1%)",Honey Twigs Vanilla Infused Honey,ingredients_found,78,candidate,needs_manual_verification
+8908008717031,Saloni Kacchi Ghani Mustard Oil,2.0,"Mustard Oil, Vitamin A & Vitamin D2",Saloni Kacchi Ghani Mustard Oil,ingredients_found,35,candidate,long_ingredient_provisionally_accepted
+8908012731054,Jaggery Powder,2.0,Jaggery Powder (Concentrated Sugarcane Juice),Jaggery Powder,ingredients_found,45,candidate,long_ingredient_provisionally_accepted
+8908884700202,Honey gulkand,2.0,"Damask Rose (Rosa damascena), Cardamom (Elettaria cardamomum), Raw Honey & Rock Sugar.",Honey gulkand,ingredients_found,86,candidate,needs_manual_verification
+8929182736298,INTER ESTERIFIED VEG. FAT,2.0,"Palm Kernel Oil, Soyabean Oil, Palm Oil, Sesame Oil, Vitamin A & Vitamin D Class II Preservative (100-1) Permitted Colour and Essence",INTER ESTERIFIED VEG. FAT,ingredients_found,133,candidate,needs_manual_verification
+9556023331597,Super ring,2.0,"Maïs, Couleur Naturelle Fromage en poudre, Huile Végétale, Sucre, Sel et Glutamate Acide de Sodium.",Super ring,ingredients_found,99,candidate,needs_manual_verification

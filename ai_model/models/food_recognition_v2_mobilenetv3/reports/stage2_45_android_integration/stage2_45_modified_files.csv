@@ -1,0 +1,15 @@
+﻿path,action,purpose
+J:\Nutriscan\NutriScanApp\assets\models\food_recognition_v2_mobilenetv3\food_recognition_v2_mobilenetv3.onnx,CREATED,Copied verified Stage 2.44 FP32 ONNX model asset into Expo bundle assets
+J:\Nutriscan\NutriScanApp\assets\models\food_recognition_v2_mobilenetv3\model_metadata.json,CREATED,Bundled model metadata and class mapping
+J:\Nutriscan\NutriScanApp\assets\models\food_recognition_v2_mobilenetv3\export_config.json,CREATED,Bundled export config reference
+J:\Nutriscan\NutriScanApp\assets\models\food_recognition_v2_mobilenetv3\food_recognition_v2_mobilenetv3.sha256,CREATED,Bundled SHA-256 verification digest
+J:\Nutriscan\NutriScanApp\package.json,MODIFIED,"Added onnxruntime-react-native@1.24.3, expo-asset, expo-file-system, jpeg-js (and devDep onnxruntime-node@1.24.3)"
+J:\Nutriscan\NutriScanApp\package-lock.json,MODIFIED,Updated lockfile for verified dependencies
+J:\Nutriscan\NutriScanApp\app.json,MODIFIED,Added onnxruntime-react-native Expo config plugin
+J:\Nutriscan\NutriScanApp\metro.config.js,CREATED,Registered .onnx asset extension in Metro bundler
+J:\Nutriscan\NutriScanApp\src\utils\foodImagePreprocess.js,CREATED,"Exact 256->224 RGB normalization NCHW tensor preprocessing, sharpness check, softmax, and low-confidence guard"
+J:\Nutriscan\NutriScanApp\src\services\foodRecognitionService.js,CREATED,"Cached singleton ONNX session manager, camera/gallery inference runner, and Indian food DB resolver"
+J:\Nutriscan\NutriScanApp\src\screens\FoodRecognitionScreen.js,CREATED,"Camera/Gallery dish recognition UI with Top-3, confidence warnings, manual dish selector, and Nutrition Details routing"
+J:\Nutriscan\NutriScanApp\App.js,MODIFIED,"Added food_recognition screen route and Home button without altering barcode, NOVA, diary, or navigation"
+J:\Nutriscan\NutriScanApp\tests\stage2_45_food_recognition.test.mjs,CREATED,Stage 2.45 Node + live ONNX Runtime integration tests
+J:\Nutriscan\NutriScanApp\tests\run_stage2_45_benchmark.mjs,CREATED,Stage 2.45 latency and RSS benchmark script

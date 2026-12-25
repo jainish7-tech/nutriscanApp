@@ -1,0 +1,132 @@
+{
+  "stage": "2.42_final_training_setup",
+  "generated_at": "2026-12-07T13:58:31+05:30",
+  "training_executed": false,
+  "requires_explicit_approval_flag": "--approve-training",
+  "source_stage2_40_config_sha256": "a21c878d44dbc5daaea5daa2bd3c57ba29b7fbb15fcb4d28efa9d7b6a50a763b",
+  "random_seed": 42,
+  "output_paths": {
+    "model_version_dir": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3",
+    "checkpoints_dir": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\checkpoints",
+    "best_checkpoint_path": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\checkpoints\\best_mobilenetv3_large.pt",
+    "last_checkpoint_path": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\checkpoints\\last_mobilenetv3_large.pt",
+    "reports_dir": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\reports",
+    "history_csv_path": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\reports\\training_history.csv",
+    "history_json_path": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\reports\\training_history.json",
+    "final_test_evaluation_json": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\reports\\final_test_evaluation.json",
+    "final_evaluation_report_md": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\reports\\final_evaluation_report.md",
+    "class_mapping_path": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\class_mapping.json",
+    "nova_model_preserved_separate": "J:\\Nutriscan\\ai_model\\models\\nova_model.joblib"
+  },
+  "pretrained_checkpoint": {
+    "identifier": "torchvision.models.MobileNet_V3_Large_Weights.IMAGENET1K_V2",
+    "local_cache_path": "C:\\Users\\Jainish\\.cache\\torch\\hub\\checkpoints\\mobilenet_v3_large-5c1a4163.pth",
+    "local_cache_sha256": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+    "local_cache_bytes": 22132113,
+    "offline_loading_only": true
+  },
+  "dataset": {
+    "source_manifest": "J:\\Nutriscan\\ai_model\\dataset\\stage2_39_final_reconciliation\\stage2_39_v2_eligible_candidate_manifest.csv",
+    "total_eligible_images": 1045,
+    "num_classes": 15,
+    "class_to_idx": {
+      "biryani": 0,
+      "chole_bhature": 1,
+      "samosa": 2,
+      "dal": 3,
+      "dhokla": 4,
+      "dosa": 5,
+      "jalebi": 6,
+      "poha": 7,
+      "gulab_jamun": 8,
+      "naan": 9,
+      "pakora": 10,
+      "paneer_dish": 11,
+      "pani_puri": 12,
+      "pav_bhaji": 13,
+      "vada_pav": 14
+    },
+    "splits": {
+      "train": {
+        "count": 730,
+        "pct": 69.86,
+        "manifest": "J:\\Nutriscan\\ai_model\\dataset\\stage2_40_training_preparation\\stage2_40_train_manifest.csv"
+      },
+      "val": {
+        "count": 156,
+        "pct": 14.93,
+        "manifest": "J:\\Nutriscan\\ai_model\\dataset\\stage2_40_training_preparation\\stage2_40_val_manifest.csv"
+      },
+      "test": {
+        "count": 159,
+        "pct": 15.22,
+        "manifest": "J:\\Nutriscan\\ai_model\\dataset\\stage2_40_training_preparation\\stage2_40_test_manifest.csv"
+      }
+    },
+    "leakage_grouping": "connected_components(dhash <= 12 bits OR same non-anonymous creator within class)"
+  },
+  "training": {
+    "model_backbone": "mobilenet_v3_large",
+    "weights": "IMAGENET1K_V2",
+    "reason": "1.78x faster CPU training step (0.899s vs 1.603s), 1.52x faster CPU eval (0.242s vs 0.369s), native ONNX Runtime compatibility, well-matched to 730 training images.",
+    "input_image_size": [
+      224,
+      224
+    ],
+    "batch_size": 16,
+    "torch_num_threads": 6,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "loss_function": "CrossEntropyLoss(label_smoothing=0.1, weight=inv_sqrt_class_weights)",
+    "inv_sqrt_class_weights": {
+      "biryani": 0.924,
+      "chole_bhature": 0.9966,
+      "samosa": 1.1171,
+      "dal": 1.1469,
+      "dhokla": 0.872,
+      "dosa": 0.9966,
+      "jalebi": 0.9769,
+      "poha": 1.0286,
+      "gulab_jamun": 0.9493,
+      "naan": 0.9674,
+      "pakora": 1.0399,
+      "paneer_dish": 0.9322,
+      "pani_puri": 0.9674,
+      "pav_bhaji": 1.0639,
+      "vada_pav": 1.1627
+    },
+    "schedule": {
+      "phase_1_head_warmup_epochs": 5,
+      "phase_1_lr": 0.001,
+      "phase_1_freeze_backbone": true,
+      "phase_2_finetune_max_epochs": 25,
+      "phase_2_unfreeze": "last_4_inverted_residual_blocks + classifier",
+      "phase_2_backbone_lr": 0.00015,
+      "phase_2_head_lr": 0.0005,
+      "lr_scheduler": "CosineAnnealingLR(eta_min=1e-6)",
+      "max_total_epochs": 30,
+      "grad_clip_norm": 1.0
+    },
+    "early_stopping": {
+      "monitor_metric": "val_macro_f1",
+      "tiebreaker_metric": "val_loss",
+      "mode": "max",
+      "patience_epochs": 6,
+      "min_delta": 0.002,
+      "restore_best_weights": true
+    },
+    "augmentations_train_only": [
+      "RandomResizedCrop(224, scale=(0.75, 1.0))",
+      "RandomHorizontalFlip(p=0.5)",
+      "RandomRotation(degrees=12)",
+      "ColorJitter(brightness=0.15, contrast=0.15, saturation=0.15, hue=0.03)",
+      "ImageNet normalize mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]"
+    ],
+    "eval_preprocessing": [
+      "Resize(256)",
+      "CenterCrop(224)",
+      "ImageNet normalize"
+    ]
+  },
+  "test_set_isolation_policy": "HELD_OUT_FINAL_EVAL_ONLY_AFTER_EARLY_STOPPING"
+}

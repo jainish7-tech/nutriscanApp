@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>NutriScan Stage 2.37 — Complete Human Dataset Verification</title>
+<style>
+  :root { --bg:#0f172a; --panel:#1e293b; --border:#334155; --text:#f8fafc; --muted:#94a3b8; --keep:#16a34a; --flag:#d97706; --rej:#dc2626; --accent:#3b82f6; }
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  body { margin:0; background:var(--bg); color:var(--text); display:flex; height:100vh; overflow:hidden; }
+  aside { width:310px; background:var(--panel); border-right:1px solid var(--border); display:flex; flex-direction:column; padding:14px; overflow-y:auto; }
+  main { flex:1; display:flex; flex-direction:column; overflow:hidden; }
+  header { padding:12px 18px; border-bottom:1px solid var(--border); background:var(--panel); display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  h1 { font-size:16px; margin:0; }
+  .pill { font-size:12px; padding:3px 8px; border-radius:999px; background:#0f172a; border:1px solid var(--border); color:var(--muted); }
+  .cls-item { padding:8px 10px; border-radius:8px; cursor:pointer; margin-bottom:4px; border:1px solid transparent; display:flex; justify-content:space-between; align-items:center; font-size:13px; }
+  .cls-item:hover { background:#334155; }
+  .cls-item.active { background:#1d4ed8; border-color:#60a5fa; }
+  .cls-ok { color:#4ade80; font-weight:600; }
+  .cls-short { color:#fbbf24; font-weight:600; }
+  .work { flex:1; overflow-y:auto; padding:18px; display:flex; gap:18px; }
+  .img-col { flex:1.3; display:flex; flex-direction:column; align-items:center; justify-content:center; background:#020617; border-radius:12px; border:1px solid var(--border); padding:12px; min-height:420px; }
+  .img-col img { max-width:100%; max-height:70vh; object-fit:contain; border-radius:8px; }
+  .meta-col { flex:1; background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:10px; overflow-y:auto; }
+  .kv { font-size:13px; line-height:1.45; }
+  .kv b { color:#cbd5e1; }
+  a { color:#60a5fa; word-break:break-all; }
+  .warn { background:#451a03; border:1px solid #d97706; color:#fde68a; padding:8px 10px; border-radius:8px; font-size:12px; }
+  .btns { display:flex; gap:10px; margin-top:6px; }
+  button { border:0; border-radius:8px; padding:10px 16px; font-weight:700; cursor:pointer; color:#fff; font-size:14px; }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  .b-keep { background:var(--keep); flex:1; }
+  .b-flag { background:var(--flag); flex:1; }
+  .b-rej { background:var(--rej); flex:1; }
+  .b-nav { background:#334155; padding:8px 14px; font-size:13px; }
+  input, select, textarea { background:#0f172a; color:var(--text); border:1px solid var(--border); border-radius:6px; padding:7px 9px; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; width:100%; }
+  .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:8px; cursor:pointer; }
+  .card img { width:100%; height:150px; object-fit:cover; border-radius:6px; }
+  .toast { position:fixed; bottom:16px; right:16px; background:#0f172a; border:1px solid var(--accent); padding:10px 14px; border-radius:8px; font-size:13px; display:none; }
+</style>
+</head>
+<body>
+<aside>
+  <div style="font-weight:700;margin-bottom:8px;">V2 Classes (Goal >= 50 KEEP)</div>
+  <div id="classList"></div>
+  <hr style="border-color:var(--border);width:100%;margin:10px 0;">
+  <div style="font-weight:700;font-size:13px;margin-bottom:6px;">Recent Audit Log</div>
+  <div id="auditLog" style="font-size:11px;color:var(--muted);"></div>
+</aside>
+<main>
+  <header>
+    <h1>NutriScan Stage 2.37 Human Review</h1>
+    <span class="pill" id="overallProgress">Loading...</span>
+    <label style="font-size:12px;">Reviewer: <input id="reviewerInput" placeholder="Your name (required)" style="width:150px;"></label>
+    <select id="statusFilter">
+      <option value="UNREVIEWED">Pending (No Decision Yet)</option>
+      <option value="ALL">All in Class</option>
+      <option value="KEEP">Reviewed KEEP</option>
+      <option value="FLAG">Reviewed FLAG</option>
+      <option value="REJECT">Reviewed REJECT</option>
+    </select>
+    <button class="b-nav" id="toggleViewBtn">Batch Grid View</button>
+    <span class="pill">Keys: K=KEEP F=FLAG R=REJECT ←/→=Nav</span>
+  </header>
+  <div class="work" id="workArea"></div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+let STATE = null;
+let selectedClass = "samosa";
+let statusFilter = "UNREVIEWED";
+let currentIndex = 0;
+let batchMode = false;
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.style.display = "block";
+  setTimeout(() => { t.style.display = "none"; }, 2400);
+}
+
+function filteredItems() {
+  if (!STATE) return [];
+  return STATE.items.filter(it => {
+    if (selectedClass !== "ALL_CLASSES" && it.food_label !== selectedClass) return false;
+    if (statusFilter === "UNREVIEWED") return !it.human_decision;
+    if (statusFilter === "ALL") return true;
+    return it.human_decision === statusFilter;
+  });
+}
+
+function renderSidebar() {
+  const cList = document.getElementById("classList");
+  cList.innerHTML = "";
+  let totRev = 0;
+  STATE.items.forEach(it => { if (it.human_decision) totRev++; });
+  document.getElementById("overallProgress").textContent = `Reviewed: ${totRev} / ${STATE.items.length} (${STATE.items.length - totRev} remaining)`;
+
+  STATE.priority_order.forEach(cls => {
+    const pr = STATE.class_progress.find(p => p.food_label === cls);
+    const keepN = pr ? Number(pr.total_eligible_keep) : 0;
+    const pendN = pr ? Number(pr.pending_count) : 0;
+    const div = document.createElement("div");
+    div.className = "cls-item" + (cls === selectedClass ? " active" : "");
+    div.innerHTML = `<span>${cls} <small style="color:#94a3b8">(${pendN} pend)</small></span><span class="${keepN>=50?'cls-ok':'cls-short'}">${keepN}/50</span>`;
+    div.onclick = () => { selectedClass = cls; currentIndex = 0; renderAll(); };
+    cList.appendChild(div);
+  });
+
+  const aDiv = document.getElementById("auditLog");
+  aDiv.innerHTML = (STATE.audit_tail || []).slice(0, 8).map(a =>
+    `<div style="margin-bottom:4px;">${a.candidate_id}: ${a.previous_decision} -> <b>${a.new_decision}</b> (${a.reviewer_name})</div>`
+  ).join("") || "No new decisions recorded yet.";
+}
+
+async function submitDecision(cid, dec) {
+  const reviewer = document.getElementById("reviewerInput").value.trim();
+  if (!reviewer) { alert("Please enter your Reviewer Name at the top before recording decisions."); return; }
+  localStorage.setItem("ns_reviewer_name", reviewer);
+  const notesEl = document.getElementById("notesInput");
+  const notes = notesEl ? notesEl.value.trim() : "";
+
+  const resp = await fetch("/api/decision", {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({ candidate_id: cid, human_decision: dec, reviewer_name: reviewer, reviewer_notes: notes })
+  });
+  const data = await resp.json();
+  if (!resp.ok) { alert(data.error || "Save failed"); return; }
+  showToast(data.status === "NO_OP_DUPLICATE_PREVENTED" ? "Already saved (duplicate prevented)" : `Saved ${cid} -> ${dec}`);
+  if (data.state) STATE = data.state;
+  const listAfter = filteredItems();
+  if (currentIndex >= listAfter.length) currentIndex = Math.max(0, listAfter.length - 1);
+  renderAll();
+}
+
+function renderWork() {
+  const work = document.getElementById("workArea");
+  const list = filteredItems();
+  if (!list.length) {
+    work.innerHTML = `<div style="padding:32px;color:#94a3b8;">No items match <b>${selectedClass}</b> / filter <b>${statusFilter}</b>. Switch filter to "All in Class" or choose another dish on the left.</div>`;
+    return;
+  }
+  if (batchMode) {
+    const slice = list.slice(0, 24);
+    work.innerHTML = `<div class="grid">${slice.map((it, idx) => `
+      <div class="card" onclick="batchMode=false;currentIndex=${idx};document.getElementById('toggleViewBtn').textContent='Batch Grid View';renderAll();">
+        <img src="/image?candidate_id=${encodeURIComponent(it.candidate_id)}" loading="lazy" />
+        <div style="font-size:12px;margin-top:6px;"><b>${it.candidate_id}</b></div>
+        <div style="font-size:11px;color:#94a3b8;">${it.image_dimensions} | ${it.human_decision || it.existing_decision}</div>
+      </div>`).join("")}</div>`;
+    return;
+  }
+
+  if (currentIndex >= list.length) currentIndex = 0;
+  const it = list[currentIndex];
+  const blockedKeep = it.eligibility_precheck.startsWith("DUPLICATE_EXCLUSION") || it.eligibility_precheck === "LICENSE_PROVENANCE_EXCLUSION";
+  work.innerHTML = `
+    <div class="img-col">
+      <img src="/image?candidate_id=${encodeURIComponent(it.candidate_id)}" />
+      <div style="margin-top:10px;display:flex;gap:10px;align-items:center;">
+        <button class="b-nav" onclick="if(currentIndex>0){currentIndex--;renderWork();}">&larr; Previous</button>
+        <span class="pill">Item ${currentIndex + 1} of ${list.length}</span>
+        <button class="b-nav" onclick="if(currentIndex<${list.length-1}){currentIndex++;renderWork();}">Next &rarr;</button>
+      </div>
+    </div>
+    <div class="meta-col">
+      <div class="kv"><b>Candidate ID:</b> ${it.candidate_id}</div>
+      <div class="kv"><b>Target Class:</b> ${it.food_label}</div>
+      <div class="kv"><b>Filename:</b> ${it.filename}</div>
+      <div class="kv"><b>Source Stage:</b> ${it.source_stage}</div>
+      <div class="kv"><b>Historical / Current Decision:</b> ${it.existing_decision} ${it.human_decision ? ` | <b>Your Decision:</b> <span style="color:#60a5fa">${it.human_decision}</span>` : ""}</div>
+      <div class="kv"><b>Dimensions & Blur:</b> ${it.image_dimensions} | blur=${it.blur_score}</div>
+      <div class="kv"><b>License:</b> ${it.license_name || "MISSING"} ${it.license_url ? `(<a href="${it.license_url}" target="_blank">terms</a>)` : ""}</div>
+      <div class="kv"><b>Creator:</b> ${it.creator_or_attribution || "MISSING"}</div>
+      <div class="kv"><b>Original Source URL:</b> ${it.original_source_url ? `<a href="${it.original_source_url}" target="_blank">${it.original_source_url}</a>` : "NONE"}</div>
+      ${it.eligibility_precheck !== "ELIGIBLE_FOR_HUMAN_REVIEW" ? `<div class="warn"><b>Precheck Notice:</b> ${it.eligibility_precheck} (${it.quality_status} / ${it.license_status} / ${it.duplicate_status})</div>` : ""}
+      <label style="font-size:12px;">Reviewer Notes:<br><textarea id="notesInput" rows="3" style="width:100%;margin-top:4px;" placeholder="Optional reason (recommended for FLAG or REJECT)">${it.reviewer_notes || ""}</textarea></label>
+      <div class="btns">
+        <button class="b-keep" ${blockedKeep ? "disabled title='Hard license/duplicate exclusion'" : ""} onclick="submitDecision('${it.candidate_id}','KEEP')">KEEP (K)</button>
+        <button class="b-flag" onclick="submitDecision('${it.candidate_id}','FLAG')">FLAG (F)</button>
+        <button class="b-rej" onclick="submitDecision('${it.candidate_id}','REJECT')">REJECT (R)</button>
+      </div>
+    </div>
+  `;
+}
+
+function renderAll() { renderSidebar(); renderWork(); }
+
+document.getElementById("statusFilter").onchange = (e) => { statusFilter = e.target.value; currentIndex = 0; renderAll(); };
+document.getElementById("toggleViewBtn").onclick = (e) => { batchMode = !batchMode; e.target.textContent = batchMode ? "Single Image View" : "Batch Grid View"; renderAll(); };
+document.addEventListener("keydown", (e) => {
+  if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+  const list = filteredItems();
+  if (!list.length || batchMode) return;
+  const it = list[currentIndex];
+  if (e.key === "ArrowLeft" && currentIndex > 0) { currentIndex--; renderWork(); }
+  else if (e.key === "ArrowRight" && currentIndex < list.length - 1) { currentIndex++; renderWork(); }
+  else if (e.key.toLowerCase() === "k") submitDecision(it.candidate_id, "KEEP");
+  else if (e.key.toLowerCase() === "f") submitDecision(it.candidate_id, "FLAG");
+  else if (e.key.toLowerCase() === "r") submitDecision(it.candidate_id, "REJECT");
+});
+
+(async function init() {
+  const savedName = localStorage.getItem("ns_reviewer_name");
+  if (savedName) document.getElementById("reviewerInput").value = savedName;
+  const r = await fetch("/api/state");
+  STATE = await r.json();
+  renderAll();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+﻿check,expected,observed,status
+eligible_manifest_row_count,1045,1045,PASS
+split_assignments_row_count,1045,1045,PASS
+train_val_test_sum_count,1045,1045,PASS
+repeated_ids_across_splits,0,0,PASS
+missing_eligible_ids_in_splits,0,0,PASS
+extra_unknown_ids_in_splits,0,0,PASS
+split_csv_vs_assignment_mismatch,0,0,PASS
+missing_image_files,0,0,PASS
+corrupt_unreadable_images,0,0,PASS
+below_224px_images,0,0,PASS
+recalculated_sha256_mismatches,0,0,PASS

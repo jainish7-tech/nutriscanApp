@@ -1,0 +1,10 @@
+PACKSENSE STANDARDIZATION REPORT
+================================
+Nutrition-ready source records: 7789
+Per 100g records: 7345
+Per 100ml records: 444
+Possible alcohol records for review: 147
+
+Original raw CSV was NOT modified.
+Previous processed files were NOT modified.
+100g and 100ml records remain separate.

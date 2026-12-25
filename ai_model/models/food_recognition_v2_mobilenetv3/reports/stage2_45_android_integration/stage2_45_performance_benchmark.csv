@@ -1,0 +1,12 @@
+﻿metric,value,unit
+onnx_model_file_size_bytes,16875863,bytes
+onnx_model_file_size_mb,16.09,MB
+cold_session_load_time,94,ms
+first_inference_time,5,ms
+subsequent_avg_inference_time_14_classes,5,ms
+repeated_20_scans_avg_inference_time,4.4,ms
+avg_js_jpeg_decode_resize_crop_normalize_time,333.33,ms
+node_rss_before_load,45.9,MB
+node_rss_after_15_classes,365.4,MB
+node_rss_after_35_total_scans,380.1,MB
+js_vs_python_stage2_44_top1_agreement,14/15,ratio

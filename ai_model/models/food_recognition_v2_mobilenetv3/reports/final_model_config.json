@@ -1,0 +1,92 @@
+{
+  "stage": "2.43_trained_experimental_v2",
+  "completed_at": "2026-12-07T15:08:33+05:30",
+  "epochs_completed": 21,
+  "best_epoch": 15,
+  "total_training_seconds": 2202.14,
+  "best_checkpoint": {
+    "path": "J:\\Nutriscan\\ai_model\\models\\food_recognition_v2_mobilenetv3\\checkpoints\\best_mobilenetv3_large.pt",
+    "size_bytes": 17097707,
+    "sha256": "f857fffc2055b7a24b3bed835d0db00238f443dfc2dcc789ec6afcfbbf42393d"
+  },
+  "training_config": {
+    "model_backbone": "mobilenet_v3_large",
+    "weights": "IMAGENET1K_V2",
+    "reason": "1.78x faster CPU training step (0.899s vs 1.603s), 1.52x faster CPU eval (0.242s vs 0.369s), native ONNX Runtime compatibility, well-matched to 730 training images.",
+    "input_image_size": [
+      224,
+      224
+    ],
+    "batch_size": 16,
+    "torch_num_threads": 6,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "loss_function": "CrossEntropyLoss(label_smoothing=0.1, weight=inv_sqrt_class_weights)",
+    "inv_sqrt_class_weights": {
+      "biryani": 0.924,
+      "chole_bhature": 0.9966,
+      "samosa": 1.1171,
+      "dal": 1.1469,
+      "dhokla": 0.872,
+      "dosa": 0.9966,
+      "jalebi": 0.9769,
+      "poha": 1.0286,
+      "gulab_jamun": 0.9493,
+      "naan": 0.9674,
+      "pakora": 1.0399,
+      "paneer_dish": 0.9322,
+      "pani_puri": 0.9674,
+      "pav_bhaji": 1.0639,
+      "vada_pav": 1.1627
+    },
+    "schedule": {
+      "phase_1_head_warmup_epochs": 5,
+      "phase_1_lr": 0.001,
+      "phase_1_freeze_backbone": true,
+      "phase_2_finetune_max_epochs": 25,
+      "phase_2_unfreeze": "last_4_inverted_residual_blocks + classifier",
+      "phase_2_backbone_lr": 0.00015,
+      "phase_2_head_lr": 0.0005,
+      "lr_scheduler": "CosineAnnealingLR(eta_min=1e-6)",
+      "max_total_epochs": 30,
+      "grad_clip_norm": 1.0
+    },
+    "early_stopping": {
+      "monitor_metric": "val_macro_f1",
+      "tiebreaker_metric": "val_loss",
+      "mode": "max",
+      "patience_epochs": 6,
+      "min_delta": 0.002,
+      "restore_best_weights": true
+    },
+    "augmentations_train_only": [
+      "RandomResizedCrop(224, scale=(0.75, 1.0))",
+      "RandomHorizontalFlip(p=0.5)",
+      "RandomRotation(degrees=12)",
+      "ColorJitter(brightness=0.15, contrast=0.15, saturation=0.15, hue=0.03)",
+      "ImageNet normalize mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]"
+    ],
+    "eval_preprocessing": [
+      "Resize(256)",
+      "CenterCrop(224)",
+      "ImageNet normalize"
+    ]
+  },
+  "class_to_idx": {
+    "biryani": 0,
+    "chole_bhature": 1,
+    "samosa": 2,
+    "dal": 3,
+    "dhokla": 4,
+    "dosa": 5,
+    "jalebi": 6,
+    "poha": 7,
+    "gulab_jamun": 8,
+    "naan": 9,
+    "pakora": 10,
+    "paneer_dish": 11,
+    "pani_puri": 12,
+    "pav_bhaji": 13,
+    "vada_pav": 14
+  }
+}

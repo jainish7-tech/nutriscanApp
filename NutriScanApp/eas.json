@@ -11,7 +11,7 @@
       },
       "env": {
         "APP_VARIANT": "development",
-        "EXPO_PUBLIC_API_URL": "http://10.72.22.198:8000"
+        "EXPO_PUBLIC_API_URL": "http://10.199.171.198:8000"
       }
     },
     "preview": {
@@ -29,7 +29,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "http://10.72.22.198:8000"
+        "EXPO_PUBLIC_API_URL": "http://10.199.171.198:8000"
       }
     },
     "production": {

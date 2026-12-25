@@ -29,9 +29,12 @@ import {
 
 import {
   fetchProductByBarcode,
+  getBackendConnectionDiagnostics,
   predictNovaFromIngredients
 } from "./src/services/foodApi";
 import {
+  findOfflineIndianFoodById,
+  getUnifiedOfflineFoods,
   getUnifiedOfflineFoodsCount,
   searchIndianFoods
 } from "./src/services/indianFoodService";
@@ -64,6 +67,7 @@ import {
   fetchScanHistory,
   fetchWaterEntries,
   fetchWeightEntries,
+  linkScanHistoryDiary,
   loadLocalFoodImages,
   loadStoredSession,
   loadThemeMode,
@@ -77,7 +81,7 @@ import {
   updateUserProfile
 } from "./src/services/userApi";
 import { TABULAR_NUMS, getTheme } from "./src/theme/designSystem";
-import { CalorieProgressRing, UnifiedScannerHeader } from "./src/components/UiPrimitives";
+import { CalorieProgressRing, SettingsGearIcon, UnifiedScannerHeader } from "./src/components/UiPrimitives";
 import {
   buildUserInitials,
   computeBarcodeCameraFrameRect,
@@ -86,6 +90,7 @@ import {
 import { buildRecentSearchTerms } from "./src/utils/group3UiHelpers";
 import {
   DEFAULT_NUTRITION_GOALS,
+  calculateScaledNutrition,
   computeLocalDashboardSummary,
   computePeriodSummaryAndSeries,
   computeWaterProgress,
@@ -108,6 +113,7 @@ import {
   deleteLocalScanHistoryRecord,
   deleteLocalWaterRecord,
   deleteLocalWeightRecord,
+  linkLocalScanToDiaryRecord,
   loadTrackingSnapshot,
   saveLocalGoals,
   saveTrackingSnapshot,
@@ -135,6 +141,18 @@ import {
   recordCameraSessionUnmounted
 } from "./src/utils/inAppCameraController";
 import { searchLocalIndianFoods } from "./src/utils/indianFoodSearch";
+import {
+  getFoodClassResolutionRule,
+  isValidClassNutritionCandidate,
+  scoreClassNutritionCandidate
+} from "./src/utils/foodClassNutritionMap.v1";
+import {
+  buildHistoryDetailActions,
+  getScreenBackLabel,
+  resolveBackDestination,
+  resolvePrimaryTabNavigation,
+  sanitizeReturnScreen
+} from "./src/utils/navigationHelpers";
 import AuthScreen from "./src/screens/AuthScreen";
 import ManualFoodEntryScreen from "./src/screens/ManualFoodEntryScreen";
 import HealthProfileScreen from "./src/screens/HealthProfileScreen";
@@ -301,10 +319,19 @@ function NutriScanContent() {
   const [indianFallbackNote, setIndianFallbackNote] = useState("");
   const [isSearchingIndian, setIsSearchingIndian] = useState(false);
   const [selectedIndianFood, setSelectedIndianFood] = useState(null);
+  const [selectedAiScanMeta, setSelectedAiScanMeta] = useState(null);
   const [indianDetailOrigin, setIndianDetailOrigin] = useState("indian_search");
+  const aiScanPayloadsByReqRef = useRef({});
   const [indianSearchFocused, setIndianSearchFocused] = useState(false);
   const [recentSearchTerms, setRecentSearchTerms] = useState([]);
   const [historyInitialSubTab, setHistoryInitialSubTab] = useState(null);
+  const [historySubTabNonce, setHistorySubTabNonce] = useState(0);
+  const [historyFocusMeal, setHistoryFocusMeal] = useState(null);
+  const [indianDetailBackSubTab, setIndianDetailBackSubTab] = useState(null);
+  const [screenReturnMap, setScreenReturnMap] = useState({});
+  const [profileDraft, setProfileDraft] = useState(null);
+  const [profileSectionView, setProfileSectionView] = useState("overview");
+  const foodDetailsDraftsRef = useRef({});
   const indianSearchInputRef = useRef(null);
   const focusIndianSearchRef = useRef(false);
 
@@ -461,10 +488,62 @@ function NutriScanContent() {
     };
   }, []);
 
+  const navigateToScreen = (targetScreen, options = {}) => {
+    const { returnTo, preserveReturn = false, fallback = "home" } = options || {};
+    if (barcodeCameraWasMountedRef.current && targetScreen !== "scanner") {
+      recordCameraSessionUnmounted();
+    }
+    setScreenReturnMap((prev) => {
+      if (preserveReturn && prev[targetScreen]) return prev;
+      const origin = sanitizeReturnScreen(returnTo ?? screen, targetScreen, fallback);
+      if (prev[targetScreen] === origin) return prev;
+      return { ...prev, [targetScreen]: origin };
+    });
+    setScreen(targetScreen);
+  };
+
+  const resolveHistoryClassFood = (predictedLabel) => {
+    const clean = String(predictedLabel || "").trim().toLowerCase().replace(/\s+/g, "_");
+    if (!clean) return null;
+    const rule = getFoodClassResolutionRule(clean);
+    if (!rule) return null;
+    const allFoods = getUnifiedOfflineFoods();
+    if (Array.isArray(rule.preferredRecordIds)) {
+      for (const id of rule.preferredRecordIds) {
+        const hit = findOfflineIndianFoodById(id);
+        if (hit && isValidClassNutritionCandidate(hit, rule)) return hit;
+      }
+    }
+    const candidates = allFoods
+      .filter((item) => isValidClassNutritionCandidate(item, rule))
+      .map((item) => ({ item, score: scoreClassNutritionCandidate(item, rule, rule.recommendedSearchQuery || clean) }))
+      .sort((a, b) => b.score - a.score);
+    return candidates[0]?.item || null;
+  };
+
+  const openDailyNutrition = (options = {}) => {
+    const {
+      subTab = "diary",
+      dateKey = null,
+      focusMeal = null,
+      returnTo,
+      preserveReturn = false
+    } = options && !options.nativeEvent ? options : {};
+    if (dateKey && dateKey !== dashboardDate) {
+      setDashboardDate(dateKey);
+      refreshTrackerData(userSession, dateKey);
+    }
+    setHistoryInitialSubTab(subTab || "diary");
+    setHistorySubTabNonce((n) => n + 1);
+    setHistoryFocusMeal(focusMeal ? { meal: focusMeal, nonce: Date.now() } : null);
+    navigateToScreen("history", { returnTo, preserveReturn });
+  };
+
   const openAuth = (note = "", returnTo = screen) => {
     setAuthBannerNote(note);
-    setAuthReturnScreen(returnTo === "auth" ? "home" : returnTo);
-    setScreen("auth");
+    const origin = returnTo === "auth" ? "home" : returnTo;
+    setAuthReturnScreen(origin);
+    navigateToScreen("auth", { returnTo: origin });
   };
 
   const openManualEntry = (prefillFood = null, options = {}) => {
@@ -475,7 +554,7 @@ function NutriScanContent() {
     } else if (!prefillFood && options.resetDraft !== false) {
       setManualDraft(null);
     }
-    setScreen("manual_entry");
+    navigateToScreen("manual_entry", { returnTo: options.returnTo });
   };
 
   const handleLogin = async ({ email, password }) => {
@@ -509,6 +588,10 @@ function NutriScanContent() {
     setScanHistory([]);
     setManualDraft(null);
     setManualPrefillFood(null);
+    setProfileDraft(null);
+    setProfileSectionView("overview");
+    foodDetailsDraftsRef.current = {};
+    setScreenReturnMap({});
     setReportError("");
     setTrackerError("");
     const todayStr = todayIsoDate();
@@ -663,14 +746,18 @@ function NutriScanContent() {
     }
   };
 
-  const handleRecordAiFoodScan = async ({ scanId, prediction, nutritionFood }) => {
+  const handleRecordAiFoodScan = async ({ scanId, clientRequestId, prediction, nutritionFood }) => {
     const top = prediction?.topPrediction;
     if (!top?.classKey) return;
     const isConf = Boolean(prediction?.isConfirmed);
     const hasNutrition = isConf && nutritionFood && typeof nutritionFood === "object";
     const resolvedConfirmedName = isConf ? (nutritionFood?.name || top.displayName || top.classKey) : "";
-    await recordScanEventLocallyAndSync({
-      client_request_id: `ai-scan-${Date.now()}-${scanId}-${top.classKey}`,
+    const confidencePct = Number.isFinite(Number(top.confidencePct))
+      ? Math.round(Number(top.confidencePct) * 10) / 10
+      : null;
+    const reqId = clientRequestId || `ai-scan-${Date.now()}-${scanId}-${top.classKey}`;
+    const scanPayload = {
+      client_request_id: reqId,
       scan_type: "image_recognition_preview",
       barcode: "",
       scanned_food_name: top.displayName || top.classKey,
@@ -687,8 +774,11 @@ function NutriScanContent() {
       carbs_g: hasNutrition ? (nutritionFood.carbs ?? null) : null,
       fat_g: hasNutrition ? (nutritionFood.fat ?? null) : null,
       fiber_g: hasNutrition ? (nutritionFood.fiber ?? null) : null,
+      confidence_pct: confidencePct,
       diary_entry_id: null
-    });
+    };
+    aiScanPayloadsByReqRef.current[reqId] = scanPayload;
+    await recordScanEventLocallyAndSync(scanPayload);
   };
 
   const handleDeleteScanItem = async (scanId) => {
@@ -706,9 +796,9 @@ function NutriScanContent() {
   };
 
   // Phase 10 + Stage 2.51 handlers: Water, Weight, Favorites, Custom Foods, Reports & Unified Food Details
-  const openWaterWeight = (tab = "water") => {
+  const openWaterWeight = (tab = "water", returnTo = screen) => {
     setWaterWeightTab(tab);
-    setScreen("water_weight");
+    navigateToScreen("water_weight", { returnTo });
   };
 
   const handleAddWater = async (payload) => {
@@ -834,11 +924,11 @@ function NutriScanContent() {
     }
   };
 
-  const openReports = (period = "weekly") => {
+  const openReports = (period = "weekly", returnTo = screen) => {
     const todayStr = todayIsoDate();
     setReportPeriod(period);
     setReportEndDate(todayStr);
-    setScreen("reports");
+    navigateToScreen("reports", { returnTo });
     loadReport(period, userSession, todayStr);
   };
 
@@ -862,28 +952,41 @@ function NutriScanContent() {
   };
 
   const handleAddFavoriteToDiary = async (fav, mealType = "snacks") => {
+    const qty = fav.serving_quantity || 100;
+    const unit = fav.serving_unit || "g";
+    const resolvedDbFood =
+      fav.source_type === "indian_db" && fav.database_record_id
+        ? findOfflineIndianFoodById(fav.database_record_id)
+        : null;
+    const rescaled = resolvedDbFood ? calculateScaledNutrition(resolvedDbFood, qty, unit) : null;
+    const isCalc = Boolean(
+      resolvedDbFood &&
+        (resolvedDbFood.isCalculatedEstimate || resolvedDbFood.dataQuality === "calculated_recipe_estimate")
+    );
     const payload = {
       entry_source: fav.source_type === "open_food_facts" ? "barcode_scan" : fav.source_type === "custom_food" ? "custom_manual" : "indian_db_manual",
       nutrition_source_type: fav.nutrition_source_type || "verified_database",
+      notes: isCalc ? "calculated_recipe_estimate (needs verification)" : "",
       meal_type: mealType,
       consumed_date: todayIsoDate(),
       consumed_time: currentTimeHm(),
       food_name: fav.food_name,
       brand_or_region: fav.brand_or_region || "",
-      food_category: fav.food_category || "",
+      food_category: resolvedDbFood?.category || fav.food_category || "",
       database_record_id: fav.database_record_id || "",
       barcode: fav.barcode || "",
       nova_group: fav.nova_group ?? null,
-      quantity_value: fav.serving_quantity || 100,
-      quantity_unit: fav.serving_unit || "g",
-      calories_kcal: fav.calories_kcal,
-      protein_g: fav.protein_g,
-      carbs_g: fav.carbs_g,
-      fat_g: fav.fat_g,
-      fiber_g: fav.fiber_g,
-      sugars_g: fav.sugars_g,
-      sat_fat_g: fav.sat_fat_g,
-      sodium_mg: fav.sodium_mg
+      quantity_value: qty,
+      quantity_unit: unit,
+      grams_equivalent: rescaled?.gramsEquivalent ?? null,
+      calories_kcal: rescaled ? rescaled.calories_kcal : fav.calories_kcal,
+      protein_g: rescaled ? rescaled.protein_g : fav.protein_g,
+      carbs_g: rescaled ? rescaled.carbs_g : fav.carbs_g,
+      fat_g: rescaled ? rescaled.fat_g : fav.fat_g,
+      fiber_g: rescaled ? rescaled.fiber_g : fav.fiber_g,
+      sugars_g: rescaled ? rescaled.sugars_g : fav.sugars_g,
+      sat_fat_g: rescaled ? rescaled.sat_fat_g : fav.sat_fat_g,
+      sodium_mg: rescaled ? rescaled.sodium_mg : fav.sodium_mg
     };
     const uid = userSession?.user?.id || null;
     const { snapshot } = await addLocalDiaryRecord(payload, uid);
@@ -947,15 +1050,22 @@ function NutriScanContent() {
     }
   };
 
-  const handleSaveFoodDetailsToDiary = async (payload, prodObj = null) => {
+  const handleSaveFoodDetailsToDiary = async (payload, prodObj = null, aiMeta = null) => {
     const uid = userSession?.user?.id || null;
     const targetDate = payload.consumed_date || todayIsoDate();
-    const { snapshot } = await addLocalDiaryRecord(payload, uid);
+    const { snapshot, entry } = await addLocalDiaryRecord(payload, uid);
+    let latestSnap = snapshot;
+    const aiScanReqId = aiMeta?.scanClientRequestId ? String(aiMeta.scanClientRequestId).trim() : "";
+    if (aiScanReqId && entry?.id !== null && entry?.id !== undefined) {
+      const linkedLocalSnap = await linkLocalScanToDiaryRecord(aiScanReqId, entry.id, uid);
+      if (linkedLocalSnap) latestSnap = linkedLocalSnap;
+    }
     setDashboardDate(targetDate);
-    applyTrackingSnapshot(snapshot, userSession?.user?.profile || {}, targetDate, reportPeriod);
+    applyTrackingSnapshot(latestSnap, userSession?.user?.profile || {}, targetDate, reportPeriod);
     if (!userSession?.access_token) return;
     try {
       const diaryRes = await addDiaryEntry(userSession.access_token, payload);
+      const serverDiaryId = diaryRes?.entry?.id ?? null;
       if (prodObj) {
         await addScanHistoryItem(userSession.access_token, {
           client_request_id: `scan-hist-${prodObj.barcode}-${prodObj.scanId}`,
@@ -974,8 +1084,32 @@ function NutriScanContent() {
           carbs_g: payload.carbs_g,
           fat_g: payload.fat_g,
           fiber_g: payload.fiber_g,
-          diary_entry_id: diaryRes?.entry?.id ?? null
+          diary_entry_id: serverDiaryId
         });
+      } else if (aiScanReqId && serverDiaryId) {
+        await linkLocalScanToDiaryRecord(aiScanReqId, serverDiaryId, uid);
+        let linkedOnServer = false;
+        try {
+          await linkScanHistoryDiary(userSession.access_token, {
+            client_request_id: aiScanReqId,
+            diary_entry_id: serverDiaryId
+          });
+          linkedOnServer = true;
+        } catch {
+          linkedOnServer = false;
+        }
+        if (!linkedOnServer) {
+          const fallbackScan =
+            aiScanPayloadsByReqRef.current[aiScanReqId] ||
+            latestSnap.scanHistory?.find((s) => s?.client_request_id === aiScanReqId) ||
+            null;
+          if (fallbackScan) {
+            const apiScanPayload = { ...fallbackScan, diary_entry_id: serverDiaryId };
+            delete apiScanPayload.id;
+            delete apiScanPayload.image_url;
+            await addScanHistoryItem(userSession.access_token, apiScanPayload);
+          }
+        }
       }
       await refreshTrackerData(userSession, targetDate);
     } catch {
@@ -1083,48 +1217,68 @@ function NutriScanContent() {
     if (barcodeCameraWasMountedRef.current) {
       recordCameraSessionUnmounted();
     }
+    const origin = sanitizeReturnScreen(screen, "food_recognition", "home");
+    setScreenReturnMap((prev) => (prev.food_recognition === origin ? prev : { ...prev, food_recognition: origin }));
     resetScannerState({ clearSelectedProduct: true });
     setScreen("food_recognition");
   };
 
-  const hardwareBackActionRef = useRef(() => false);
-  hardwareBackActionRef.current = () => {
-    if (screen === "home") {
+  const navigatePrimaryTab = (tab) => {
+    const nav = resolvePrimaryTabNavigation(tab, screen);
+    if (nav.isNoop) {
+      if (nav.target === "history" && nav.resetHistorySubTab) {
+        setHistoryInitialSubTab("diary");
+        setHistorySubTabNonce((n) => n + 1);
+        setHistoryFocusMeal(null);
+      }
+      return;
+    }
+    if (nav.target === "home") {
+      goHome();
+    } else if (nav.target === "food_recognition") {
+      openFoodRecognition();
+    } else if (nav.target === "history") {
+      openDailyNutrition({ subTab: nav.subTab || "diary" });
+    } else if (nav.target === "profile") {
+      navigateToScreen("profile");
+    }
+  };
+
+  const resolveCurrentBackOrigin = (target = screen) =>
+    resolveBackDestination(target, screenReturnMap, {
+      authReturnScreen,
+      indianDetailOrigin,
+      nutritionPrefsReturnScreen,
+      productOrigin: screenReturnMap.product || "scanner"
+    });
+
+  const handleGoBack = () => {
+    const dest = resolveCurrentBackOrigin(screen);
+    if (!dest) {
       return false;
     }
-    if (screen === "auth") {
-      setScreen(authReturnScreen || "home");
+    if (screen === "food_recognition" || screen === "scanner") {
+      if (barcodeCameraWasMountedRef.current) {
+        recordCameraSessionUnmounted();
+      }
+      resetScannerState();
+    }
+    if (screen === "product" && dest === "scanner") {
+      openScanner({ preserveReturn: true });
       return true;
     }
-    if (screen === "settings_notifications" || screen === "settings_privacy" || screen === "settings_about") {
-      setScreen("settings");
+    if (screen === "indian_detail" && dest === "history" && indianDetailBackSubTab) {
+      setHistoryInitialSubTab(indianDetailBackSubTab);
+      setHistorySubTabNonce((n) => n + 1);
+      setScreen("history");
       return true;
     }
-    if (screen === "settings_nutrition") {
-      setScreen(nutritionPrefsReturnScreen === "profile" ? "profile" : "settings");
-      return true;
-    }
-    if (screen === "food_history_detail") {
-      setScreen("food_history");
-      return true;
-    }
-    if (screen === "indian_detail") {
-      setScreen(
-        indianDetailOrigin === "food_recognition"
-          ? "food_recognition"
-          : indianDetailOrigin === "history"
-          ? "history"
-          : "indian_search"
-      );
-      return true;
-    }
-    if (screen === "product") {
-      openScanner();
-      return true;
-    }
-    goHome();
+    setScreen(dest);
     return true;
   };
+
+  const hardwareBackActionRef = useRef(() => false);
+  hardwareBackActionRef.current = handleGoBack;
 
   useEffect(() => {
     if (typeof BackHandler?.addEventListener !== "function") {
@@ -1136,13 +1290,18 @@ function NutriScanContent() {
     return () => sub?.remove?.();
   }, []);
 
-  const openScanner = async () => {
+  const openScanner = async (options = {}) => {
+    const safeOpts = options && !options.nativeEvent ? options : {};
     const result = permission?.granted
       ? permission
       : await requestPermission();
 
     if (result.granted) {
       resetScannerState();
+      if (!safeOpts.preserveReturn) {
+        const origin = sanitizeReturnScreen(safeOpts.returnTo ?? screen, "scanner", "home");
+        setScreenReturnMap((prev) => (prev.scanner === origin ? prev : { ...prev, scanner: origin }));
+      }
       setScreen("scanner");
     } else {
       Alert.alert(
@@ -1202,7 +1361,7 @@ function NutriScanContent() {
       setSessionScanCount((count) => count + 1);
       setIsFetchingProduct(false);
       lookupInFlightRef.current = false;
-      setScreen("product");
+      navigateToScreen("product", { returnTo: "scanner" });
 
       if (offResult.status === "found") {
         const pNutr = extractProductNutrition(product);
@@ -1354,9 +1513,10 @@ function NutriScanContent() {
   };
 
   const openIndianSearch = (opts = {}) => {
-    const shouldFocus = Boolean(opts && !opts.nativeEvent && opts.autoFocus);
+    const safeOpts = opts && !opts.nativeEvent ? opts : {};
+    const shouldFocus = Boolean(safeOpts.autoFocus);
     focusIndianSearchRef.current = shouldFocus;
-    setScreen("indian_search");
+    navigateToScreen("indian_search", { returnTo: safeOpts.returnTo });
     runIndianSearch();
   };
 
@@ -1364,7 +1524,7 @@ function NutriScanContent() {
     return (
       <AuthScreen
         theme={theme}
-        onBack={() => setScreen(authReturnScreen || "home")}
+        onBack={handleGoBack}
         onLogin={handleLogin}
         onRegister={handleRegister}
         bannerNote={authBannerNote}
@@ -1384,7 +1544,8 @@ function NutriScanContent() {
         favoriteFoods={favoriteFoods}
         foodImageMap={foodImageMap}
         onDraftChange={setManualDraft}
-        onBack={() => setScreen("home")}
+        backLabel={getScreenBackLabel("manual_entry", resolveCurrentBackOrigin("manual_entry"))}
+        onBack={handleGoBack}
         onRequireAuth={(msg) => openAuth(msg, "manual_entry")}
         onSaveDiaryEntry={handleSaveDiaryEntry}
         onSaveCustomFood={handleSaveCustomFood}
@@ -1393,18 +1554,8 @@ function NutriScanContent() {
           await saveLocalFoodImage(foodKey, uri);
           setFoodImageMap((prev) => ({ ...prev, [foodKey]: uri }));
         }}
-        onOpenSavedCustomFoods={() => {
-          setHistoryInitialSubTab("custom");
-          setScreen("history");
-        }}
-        onNavigateTab={(tab) => {
-          if (tab === "home") goHome();
-          else if (tab === "scan") openScanner();
-          else if (tab === "history") {
-            setHistoryInitialSubTab(null);
-            setScreen("history");
-          } else if (tab === "profile") setScreen(userSession ? "profile" : "auth");
-        }}
+        onOpenSavedCustomFoods={() => openDailyNutrition({ subTab: "custom", returnTo: "manual_entry" })}
+        onNavigateTab={navigatePrimaryTab}
       />
     );
   }
@@ -1418,35 +1569,28 @@ function NutriScanContent() {
         userSession={userSession}
         savedNutritionGoals={savedGoals}
         latestWeightEntry={weightData?.latest || null}
-        onBack={goHome}
+        backLabel={getScreenBackLabel("profile", resolveCurrentBackOrigin("profile"))}
+        sectionViewState={profileSectionView}
+        onChangeSectionView={setProfileSectionView}
+        draftState={profileDraft}
+        onDraftChange={setProfileDraft}
+        onBack={handleGoBack}
         onOpenAuth={() => openAuth("Sign in to save personal health goals and BMI estimates.", "profile")}
-        onOpenSettings={() => setScreen("settings")}
+        onOpenSettings={() => navigateToScreen("settings", { returnTo: "profile" })}
         onOpenNutritionGoals={() => {
           setNutritionPrefsReturnScreen("profile");
-          setScreen("settings_nutrition");
+          navigateToScreen("settings_nutrition", { returnTo: "profile" });
         }}
-        onOpenReports={() => openReports("weekly")}
-        onOpenWaterWeight={(tab = "water") => {
-          setWaterWeightTab(tab);
-          setScreen("water_weight");
+        onOpenReports={() => openReports("weekly", "profile")}
+        onOpenWaterWeight={(tab = "water") => openWaterWeight(tab, "profile")}
+        onOpenDiary={() => openDailyNutrition({ subTab: "diary", returnTo: "profile" })}
+        onOpenMyFoods={(sub = "favorites") => openDailyNutrition({ subTab: sub, returnTo: "profile" })}
+        onNavigateTab={navigatePrimaryTab}
+        onSaveProfile={async (profilePayload) => {
+          const updated = await handleSaveProfile(profilePayload);
+          setProfileDraft(null);
+          return updated;
         }}
-        onOpenDiary={() => {
-          setHistoryInitialSubTab("diary");
-          setScreen("history");
-        }}
-        onOpenMyFoods={(sub = "favorites") => {
-          setHistoryInitialSubTab(sub);
-          setScreen("history");
-        }}
-        onNavigateTab={(tab) => {
-          if (tab === "home") goHome();
-          else if (tab === "scan") openFoodRecognition();
-          else if (tab === "history") {
-            setHistoryInitialSubTab("diary");
-            setScreen("history");
-          }
-        }}
-        onSaveProfile={handleSaveProfile}
         onChangePassword={handleChangePassword}
         onLogout={handleLogout}
         onExportAccountData={async () => {
@@ -1472,18 +1616,19 @@ function NutriScanContent() {
         userSession={userSession}
         savedGoals={savedGoals}
         notificationPrefs={userPrefs?.notifications}
-        onBack={goHome}
-        onOpenProfile={() => setScreen("profile")}
+        backLabel={getScreenBackLabel("settings", resolveCurrentBackOrigin("settings"))}
+        onBack={handleGoBack}
+        onOpenProfile={() => navigateToScreen("profile", { returnTo: "settings" })}
         onOpenAuth={() => openAuth("Sign in to sync your account and settings across devices.", "settings")}
-        onOpenNotifications={() => setScreen("settings_notifications")}
+        onOpenNotifications={() => navigateToScreen("settings_notifications", { returnTo: "settings" })}
         onOpenNutritionPrefs={() => {
           setNutritionPrefsReturnScreen("settings");
-          setScreen("settings_nutrition");
+          navigateToScreen("settings_nutrition", { returnTo: "settings" });
         }}
-        onOpenPrivacyData={() => setScreen("settings_privacy")}
-        onOpenAbout={() => setScreen("settings_about")}
-        onOpenNovaGuide={() => setScreen("nova_guide")}
-        onOpenHistory={() => setScreen("food_history")}
+        onOpenPrivacyData={() => navigateToScreen("settings_privacy", { returnTo: "settings" })}
+        onOpenAbout={() => navigateToScreen("settings_about", { returnTo: "settings" })}
+        onOpenNovaGuide={() => navigateToScreen("nova_guide", { returnTo: "settings" })}
+        onOpenHistory={() => navigateToScreen("food_history", { returnTo: "settings" })}
         onLogout={handleLogout}
       />
     );
@@ -1496,12 +1641,13 @@ function NutriScanContent() {
         notificationPrefs={userPrefs?.notifications}
         onSaveNotificationPrefs={handleSaveNotificationPrefs}
         onResetNotificationPrefs={handleResetNotificationPrefs}
-        onBack={() => setScreen("settings")}
+        onBack={handleGoBack}
       />
     );
   }
 
   if (screen === "settings_nutrition") {
+    const nutritionBackOrigin = resolveCurrentBackOrigin("settings_nutrition");
     return (
       <NutritionPreferencesScreen
         theme={theme}
@@ -1509,9 +1655,9 @@ function NutriScanContent() {
         savedGoals={savedGoals}
         onSaveGoals={handleSaveGoals}
         onSaveProfile={handleSaveProfile}
-        onOpenHealthProfile={() => setScreen("profile")}
-        backLabel={nutritionPrefsReturnScreen === "profile" ? "← Profile" : "← Settings"}
-        onBack={() => setScreen(nutritionPrefsReturnScreen === "profile" ? "profile" : "settings")}
+        onOpenHealthProfile={() => navigateToScreen("profile", { returnTo: "settings_nutrition" })}
+        backLabel={getScreenBackLabel("settings_nutrition", nutritionBackOrigin)}
+        onBack={handleGoBack}
       />
     );
   }
@@ -1532,7 +1678,7 @@ function NutriScanContent() {
           await clearInMemoryPrivateState();
           setScreen("home");
         }}
-        onBack={() => setScreen("settings")}
+        onBack={handleGoBack}
       />
     );
   }
@@ -1541,8 +1687,8 @@ function NutriScanContent() {
     return (
       <AboutNutriScanScreen
         theme={theme}
-        onOpenNovaGuide={() => setScreen("nova_guide")}
-        onBack={() => setScreen("settings")}
+        onOpenNovaGuide={() => navigateToScreen("nova_guide", { returnTo: "settings_about" })}
+        onBack={handleGoBack}
       />
     );
   }
@@ -1557,26 +1703,51 @@ function NutriScanContent() {
         foodImageMap={foodImageMap}
         loading={trackerLoading || isHydratingTracker}
         errorMsg={trackerError}
-        onBack={goHome}
+        backLabel={getScreenBackLabel("food_history", resolveCurrentBackOrigin("food_history"))}
+        onBack={handleGoBack}
         onRefresh={() => refreshTrackerData(userSession, dashboardDate)}
         onSelectRecord={(item) => {
           setSelectedHistoryRecord(item);
-          setScreen("food_history_detail");
+          navigateToScreen("food_history_detail", { returnTo: "food_history" });
         }}
         onDeleteScanItem={handleDeleteScanItem}
         onDeleteDiaryEntry={handleDeleteDiaryEntry}
-        onOpenScanner={openScanner}
+        onOpenScanner={() => openScanner({ returnTo: "food_history" })}
         onOpenFoodRecognition={openFoodRecognition}
-        onOpenManualEntry={() => openManualEntry(null)}
+        onOpenManualEntry={() => openManualEntry(null, { returnTo: "food_history" })}
       />
     );
   }
 
   if (screen === "food_history_detail") {
+    const historyDetailActions = buildHistoryDetailActions(selectedHistoryRecord, {
+      findFoodByIdFn: findOfflineIndianFoodById,
+      findClassFoodFn: resolveHistoryClassFood
+    });
     return (
       <HistoryRecordDetailScreen
         theme={theme}
         record={selectedHistoryRecord}
+        backLabel={getScreenBackLabel("food_history_detail", resolveCurrentBackOrigin("food_history_detail"))}
+        canViewInDailyNutrition={historyDetailActions.canViewDiary}
+        onViewInDailyNutrition={() => {
+          if (!historyDetailActions.canViewDiary) return;
+          openDailyNutrition({
+            subTab: "diary",
+            dateKey: historyDetailActions.diaryDateKey || dashboardDate,
+            focusMeal: selectedHistoryRecord?.mealType || selectedHistoryRecord?.rawRecord?.meal_type || null,
+            returnTo: "food_history_detail"
+          });
+        }}
+        canOpenFoodDetails={Boolean(historyDetailActions.indianFoodCandidate)}
+        onOpenFoodDetails={() => {
+          if (!historyDetailActions.indianFoodCandidate) return;
+          setSelectedIndianFood(historyDetailActions.indianFoodCandidate);
+          setSelectedAiScanMeta(null);
+          setIndianDetailOrigin("food_history_detail");
+          setIndianDetailBackSubTab(null);
+          navigateToScreen("indian_detail", { returnTo: "food_history_detail" });
+        }}
         onDeleteRecord={async (item) => {
           if (item.recordKind === "scan") {
             await handleDeleteScanItem(item.rawId ?? item.clientRequestId);
@@ -1585,7 +1756,7 @@ function NutriScanContent() {
           }
           setSelectedHistoryRecord(null);
         }}
-        onBack={() => setScreen("food_history")}
+        onBack={handleGoBack}
       />
     );
   }
@@ -1663,19 +1834,21 @@ function NutriScanContent() {
             }
           }
         }}
-        onOpenDashboard={() => setScreen("dashboard")}
-        onOpenFullHistory={() => setScreen("food_history")}
+        onOpenDashboard={() => navigateToScreen("dashboard", { returnTo: "history" })}
+        onOpenFullHistory={() => navigateToScreen("food_history", { returnTo: "history" })}
         initialSubTab={historyInitialSubTab}
-        onOpenFoodDetails={(foodItem) => {
+        subTabNonce={historySubTabNonce}
+        focusMeal={historyFocusMeal}
+        backLabel={getScreenBackLabel("history", resolveCurrentBackOrigin("history"))}
+        onBack={handleGoBack}
+        onOpenFoodDetails={(foodItem, sourceSubTab = "diary") => {
           setSelectedIndianFood(foodItem);
+          setSelectedAiScanMeta(null);
           setIndianDetailOrigin("history");
-          setScreen("indian_detail");
+          setIndianDetailBackSubTab(sourceSubTab || "diary");
+          navigateToScreen("indian_detail", { returnTo: "history" });
         }}
-        onNavigateTab={(tab) => {
-          if (tab === "home") goHome();
-          else if (tab === "scan") openScanner();
-          else if (tab === "profile") setScreen(userSession ? "profile" : "auth");
-        }}
+        onNavigateTab={navigatePrimaryTab}
       />
     );
   }
@@ -1694,12 +1867,13 @@ function NutriScanContent() {
         loading={trackerLoading}
         errorMsg={trackerError}
         onRefresh={() => refreshTrackerData(userSession, dashboardDate)}
-        onBack={goHome}
+        backLabel={getScreenBackLabel("dashboard", resolveCurrentBackOrigin("dashboard"))}
+        onBack={handleGoBack}
         onOpenAuth={() => openAuth("Sign in to sync daily calories, macros, and weekly trends.", "dashboard")}
-        onOpenManualEntry={() => openManualEntry(null)}
-        onOpenDiary={() => setScreen("history")}
-        onOpenWaterWeight={(t) => openWaterWeight(t)}
-        onOpenReports={() => openReports("weekly")}
+        onOpenManualEntry={() => openManualEntry(null, { returnTo: "dashboard" })}
+        onOpenDiary={() => openDailyNutrition({ subTab: "diary", returnTo: "dashboard" })}
+        onOpenWaterWeight={(t) => openWaterWeight(t, "dashboard")}
+        onOpenReports={() => openReports("weekly", "dashboard")}
       />
     );
   }
@@ -1718,7 +1892,8 @@ function NutriScanContent() {
         waterData={waterData}
         weightData={weightData}
         loading={trackerLoading}
-        onBack={goHome}
+        backLabel={getScreenBackLabel("water_weight", resolveCurrentBackOrigin("water_weight"))}
+        onBack={handleGoBack}
         onOpenAuth={() => openAuth("Sign in to sync daily water intake and body weight.", "water_weight")}
         onRefresh={() => refreshTrackerData(userSession, dashboardDate)}
         onAddWater={handleAddWater}
@@ -1754,52 +1929,55 @@ function NutriScanContent() {
         report={reportData}
         loading={reportLoading}
         errorMsg={reportError}
-        onBack={goHome}
+        backLabel={getScreenBackLabel("reports", resolveCurrentBackOrigin("reports"))}
+        onBack={handleGoBack}
         onOpenAuth={() => openAuth("Sign in to view weekly and monthly nutrition reports.", "reports")}
         onRefresh={() => loadReport(reportPeriod, userSession, reportEndDate)}
-        onNavigateTab={(tab) => {
-          if (tab === "home") goHome();
-          else if (tab === "scan") openFoodRecognition();
-          else if (tab === "history") {
-            setHistoryInitialSubTab("diary");
-            setScreen("history");
-          } else if (tab === "profile") {
-            setScreen("profile");
-          }
-        }}
+        onNavigateTab={navigatePrimaryTab}
       />
     );
   }
 
   if (screen === "nova_guide") {
-    return <NovaGuideScreen theme={theme} onBack={goHome} />;
+    return (
+      <NovaGuideScreen
+        theme={theme}
+        backLabel={getScreenBackLabel("nova_guide", resolveCurrentBackOrigin("nova_guide"))}
+        onBack={handleGoBack}
+      />
+    );
   }
 
   if (screen === "food_recognition") {
     return (
       <FoodRecognitionScreen
         theme={theme}
-        onBack={goHome}
-        onSwitchToBarcode={() => openScanner()}
-        onNavigateTab={(tab) => {
-          if (tab === "home") goHome();
-          else if (tab === "history") setScreen("history");
-          else if (tab === "profile") setScreen(userSession ? "profile" : "auth");
-        }}
+        backLabel={getScreenBackLabel("food_recognition", resolveCurrentBackOrigin("food_recognition"))}
+        onBack={handleGoBack}
+        onSwitchToBarcode={() =>
+          openScanner({
+            returnTo: screenReturnMap.food_recognition || "home"
+          })
+        }
+        onNavigateTab={navigatePrimaryTab}
         onRecordAiScan={handleRecordAiFoodScan}
-        onContinueToNutrition={(food) => {
+        onContinueToNutrition={(food, aiMeta = null) => {
           setSelectedIndianFood(food);
+          setSelectedAiScanMeta(aiMeta || null);
           setIndianDetailOrigin("food_recognition");
+          setIndianDetailBackSubTab(null);
+          setScreenReturnMap((prev) => ({ ...prev, indian_detail: "food_recognition" }));
           setScreen("indian_detail");
         }}
         onOpenIndianSearch={(q) => {
           const query = q || "";
           setIndianQuery(query);
-          setScreen("indian_search");
+          navigateToScreen("indian_search", { returnTo: "food_recognition" });
           runIndianSearch({ q: query });
         }}
         onOpenManualEntry={(dishName) =>
           openManualEntry(null, {
+            returnTo: "food_recognition",
             initialTab: "custom",
             prefillCustomDraft: {
               customKind: "food",
@@ -1826,27 +2004,45 @@ function NutriScanContent() {
         f.food_key === selectedIndianFood.id ||
         (selectedIndianFood.customFoodId && f.food_key === `custom_food:${String(selectedIndianFood.name || "").toLowerCase()}|${String(selectedIndianFood.brand || "").toLowerCase()}`)
     );
+    const resolvedIndianOrigin = resolveCurrentBackOrigin("indian_detail");
+    const indianBackLabel =
+      indianDetailOrigin === "history" && indianDetailBackSubTab === "favorites"
+        ? "← Favorites"
+        : indianDetailOrigin === "history" && indianDetailBackSubTab === "custom"
+        ? "← Custom Foods"
+        : getScreenBackLabel("indian_detail", resolvedIndianOrigin);
+    const indianDraftKey = `i:${selectedIndianFood.id || selectedIndianFood.code || selectedIndianFood.name || ""}`;
     return (
       <FoodDetailsScreen
         theme={theme}
         mode="indian"
         indianFood={selectedIndianFood}
+        aiRecognitionMeta={indianDetailOrigin === "food_recognition" ? selectedAiScanMeta : null}
         userSession={userSession}
         isFavorited={Boolean(favMatch)}
         favoriteRecordId={favMatch?.id ?? null}
         onToggleFavorite={handleToggleFavorite}
-        onBack={() =>
-          setScreen(
-            indianDetailOrigin === "food_recognition"
-              ? "food_recognition"
-              : indianDetailOrigin === "history"
-              ? "history"
-              : "indian_search"
-          )
-        }
+        backLabel={indianBackLabel}
+        savedDraft={foodDetailsDraftsRef.current[indianDraftKey] || null}
+        onDraftChange={(draft) => {
+          foodDetailsDraftsRef.current[indianDraftKey] = draft;
+        }}
+        onBack={handleGoBack}
         onBackHome={goHome}
+        onGoToDailyNutrition={(targetDate, savedMeal) =>
+          openDailyNutrition({
+            subTab: "diary",
+            dateKey: targetDate || dashboardDate,
+            focusMeal: savedMeal || null,
+            returnTo: "home"
+          })
+        }
+        onScanAnotherFood={() => {
+          openFoodRecognition();
+        }}
         onOpenManualFood={() =>
           openManualEntry(null, {
+            returnTo: "indian_detail",
             initialTab: "custom",
             prefillCustomDraft: {
               customKind: "food",
@@ -1881,8 +2077,10 @@ function NutriScanContent() {
         <StatusBar backgroundColor={theme.bg} barStyle={theme.statusBarStyle} />
         <View style={{ flex: 1, backgroundColor: theme.bg }}>
           <View style={[styles.topBar, { borderBottomWidth: 1, borderBottomColor: theme.border, backgroundColor: theme.surface, marginBottom: 10 }]}>
-            <TouchableOpacity onPress={goHome} style={{ minHeight: 40, justifyContent: "center" }}>
-              <Text style={[styles.topBarBack, { color: theme.primary }]}>← Home</Text>
+            <TouchableOpacity onPress={handleGoBack} style={{ minHeight: 40, justifyContent: "center" }}>
+              <Text style={[styles.topBarBack, { color: theme.primary }]}>
+                {getScreenBackLabel("indian_search", resolveCurrentBackOrigin("indian_search"))}
+              </Text>
             </TouchableOpacity>
             <View style={{ alignItems: "center" }}>
               <Text style={[styles.topBarTitle, { color: theme.text }]}>Search Food</Text>
@@ -1892,10 +2090,7 @@ function NutriScanContent() {
             </View>
             <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
               <TouchableOpacity
-                onPress={() => {
-                  setHistoryInitialSubTab("favorites");
-                  setScreen("history");
-                }}
+                onPress={() => openDailyNutrition({ subTab: "favorites", returnTo: "indian_search" })}
                 style={{
                   backgroundColor: theme.surfaceMuted,
                   paddingHorizontal: 9,
@@ -2137,7 +2332,7 @@ function NutriScanContent() {
             {indianFallbackNote !== "" && (
               <View style={[styles.offlineBanner, { backgroundColor: theme.warningBg, borderColor: theme.borderStrong }]}>
                 <Text style={[styles.offlineBannerText, { color: theme.warning }]}>
-                  Offline mode: searching {getUnifiedOfflineFoodsCount().toLocaleString()} Indian foods, packaged products &amp; recipes locally (server unreachable).
+                  Offline mode: searching {getUnifiedOfflineFoodsCount().toLocaleString()} Indian foods, packaged products &amp; recipes locally ({getBackendConnectionDiagnostics().configuredBaseUrl} unreachable: {indianFallbackNote}).
                 </Text>
               </View>
             )}
@@ -2199,8 +2394,10 @@ function NutriScanContent() {
                         setRecentSearchTerms((prev) => buildRecentSearchTerms(prev, indianQuery));
                       }
                       setSelectedIndianFood(food);
+                      setSelectedAiScanMeta(null);
                       setIndianDetailOrigin("indian_search");
-                      setScreen("indian_detail");
+                      setIndianDetailBackSubTab(null);
+                      navigateToScreen("indian_detail", { returnTo: "indian_search" });
                     }}
                   >
                     <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start", gap: 8 }}>
@@ -2315,19 +2512,16 @@ function NutriScanContent() {
           </ScrollView>
 
           <BottomNavBar theme={theme}>
-            <BottomNavTab theme={theme} onPress={goHome} icon="⌂">Home</BottomNavTab>
-            <BottomNavTab theme={theme} onPress={openScanner} icon="▣">Scan</BottomNavTab>
+            <BottomNavTab theme={theme} onPress={() => navigatePrimaryTab("home")} icon="⌂">Home</BottomNavTab>
+            <BottomNavTab theme={theme} onPress={() => navigatePrimaryTab("scan")} icon="▣">Scan</BottomNavTab>
             <BottomNavTab
               theme={theme}
-              onPress={() => {
-                setHistoryInitialSubTab(null);
-                setScreen("history");
-              }}
+              onPress={() => navigatePrimaryTab("history")}
               renderIcon={({ color, strokeWidth }) => (
                 <DailyNutritionClockIcon color={color} size={22} strokeWidth={strokeWidth} />
               )}
             >Daily Nutrition</BottomNavTab>
-            <BottomNavTab theme={theme} onPress={() => setScreen("profile")}>Profile</BottomNavTab>
+            <BottomNavTab theme={theme} onPress={() => navigatePrimaryTab("profile")}>Profile</BottomNavTab>
           </BottomNavBar>
         </View>
       </SafeAreaView>
@@ -2339,6 +2533,7 @@ function NutriScanContent() {
     const favMatch = favoriteFoods.find(
       (f) => f.food_key === `open_food_facts:${selectedProduct.barcode}`
     );
+    const productDraftKey = `p:${selectedProduct.scanId}:${selectedProduct.barcode}`;
     return (
       <FoodDetailsScreen
         theme={theme}
@@ -2348,12 +2543,25 @@ function NutriScanContent() {
         isFavorited={Boolean(favMatch)}
         favoriteRecordId={favMatch?.id ?? null}
         onToggleFavorite={handleToggleFavorite}
-        onBack={goHome}
+        backLabel={getScreenBackLabel("product", resolveCurrentBackOrigin("product"))}
+        savedDraft={foodDetailsDraftsRef.current[productDraftKey] || null}
+        onDraftChange={(draft) => {
+          foodDetailsDraftsRef.current[productDraftKey] = draft;
+        }}
+        onBack={handleGoBack}
         onBackHome={goHome}
+        onGoToDailyNutrition={(targetDate, savedMeal) =>
+          openDailyNutrition({
+            subTab: "diary",
+            dateKey: targetDate || dashboardDate,
+            focusMeal: savedMeal || null,
+            returnTo: "home"
+          })
+        }
         onRetryScan={handleRetryProductFromAnalysis}
         onRetryAi={handleRetryAiPrediction}
         isRetryingAi={isRetryingAi}
-        onOpenScanner={openScanner}
+        onOpenScanner={() => openScanner({ returnTo: screenReturnMap.scanner || "home", preserveReturn: true })}
         onOpenManualProduct={() =>
           openManualEntry(null, {
             initialTab: "custom",
@@ -2377,13 +2585,6 @@ function NutriScanContent() {
       resetScannerState({ clearSelectedProduct: true });
       setScreen("food_recognition");
     };
-    const navigateFromScanner = (targetScreen) => {
-      if (barcodeCameraWasMountedRef.current) {
-        recordCameraSessionUnmounted();
-      }
-      resetScannerState({ clearSelectedProduct: true });
-      setScreen(targetScreen);
-    };
     const hasBarcodePreviewBounds =
       barcodeCameraMountReady && barcodePreviewBounds.width > 0 && barcodePreviewBounds.height > 0;
     const barcodeFrameRect = computeBarcodeCameraFrameRect(
@@ -2398,7 +2599,8 @@ function NutriScanContent() {
         <UnifiedScannerHeader
           theme={theme}
           activeMode="barcode"
-          onBack={goHome}
+          leftLabel={getScreenBackLabel("scanner", resolveCurrentBackOrigin("scanner"))}
+          onBack={handleGoBack}
           rightLabel={sessionScanCount > 0 ? `${sessionScanCount} scanned` : "Tips"}
           onRight={() =>
             Alert.alert(
@@ -2649,16 +2851,16 @@ function NutriScanContent() {
         </View>
 
         <BottomNavBar theme={theme}>
-          <BottomNavTab theme={theme} onPress={goHome} icon="⌂">Home</BottomNavTab>
-          <BottomNavTab theme={theme} active onPress={() => {}} icon="▣">Scan</BottomNavTab>
+          <BottomNavTab theme={theme} onPress={() => navigatePrimaryTab("home")} icon="⌂">Home</BottomNavTab>
+          <BottomNavTab theme={theme} active onPress={() => navigatePrimaryTab("scan")} icon="▣">Scan</BottomNavTab>
           <BottomNavTab
             theme={theme}
-            onPress={() => navigateFromScanner("history")}
+            onPress={() => navigatePrimaryTab("history")}
             renderIcon={({ color, strokeWidth }) => (
               <DailyNutritionClockIcon color={color} size={22} strokeWidth={strokeWidth} />
             )}
           >Daily Nutrition</BottomNavTab>
-          <BottomNavTab theme={theme} onPress={() => navigateFromScanner("profile")}>Profile</BottomNavTab>
+          <BottomNavTab theme={theme} onPress={() => navigatePrimaryTab("profile")}>Profile</BottomNavTab>
         </BottomNavBar>
       </SafeAreaView>
     );
@@ -2707,15 +2909,15 @@ function NutriScanContent() {
               <TouchableOpacity
                 accessibilityLabel="Open Settings"
                 style={[styles.profileButton, { backgroundColor: theme.surface, borderColor: theme.border, width: 40, height: 40 }]}
-                onPress={() => setScreen("settings")}
+                onPress={() => navigateToScreen("settings", { returnTo: "home" })}
               >
-                <Text style={{ fontSize: 16, color: theme.text }}>⚙</Text>
+                <SettingsGearIcon size={20} color={theme.text} />
               </TouchableOpacity>
 
               <TouchableOpacity
                 accessibilityLabel="Open Profile"
                 style={[styles.profileButton, { backgroundColor: theme.primarySoft, borderColor: theme.borderStrong }]}
-                onPress={() => (userSession ? setScreen("profile") : openAuth("", "home"))}
+                onPress={() => navigateToScreen("profile", { returnTo: "home" })}
               >
                 <Text style={[styles.profileIcon, { color: theme.primary }]}>{userInitials}</Text>
               </TouchableOpacity>
@@ -2772,7 +2974,7 @@ function NutriScanContent() {
           {/* TODAY'S NUTRITION HERO CARD (STITCH FOREST THEME + PURE-RN RING) */}
           <TouchableOpacity
             activeOpacity={0.92}
-            onPress={() => setScreen("history")}
+            onPress={() => openDailyNutrition({ subTab: "diary", returnTo: "home" })}
             style={{
               backgroundColor: theme.heroCard,
               borderRadius: 20,
@@ -2787,8 +2989,8 @@ function NutriScanContent() {
                 TODAY&apos;S NUTRITION
               </Text>
               <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
-                <TouchableOpacity onPress={() => setScreen("dashboard")} hitSlop={{ top: 8, bottom: 8, left: 6, right: 6 }}>
-                  <Text style={{ color: "#CBE7D6", fontSize: 12, fontWeight: "700" }}>Dashboard</Text>
+                <TouchableOpacity onPress={() => navigateToScreen("dashboard", { returnTo: "home" })} hitSlop={{ top: 8, bottom: 8, left: 6, right: 6 }}>
+                  <Text style={{ color: "#CBE7D6", fontSize: 12, fontWeight: "700" }}>Today Summary →</Text>
                 </TouchableOpacity>
                 <Text style={{ color: "#6EE7B7", fontSize: 12.5, fontWeight: "800" }}>Daily Nutrition →</Text>
               </View>
@@ -3005,7 +3207,7 @@ function NutriScanContent() {
 
             <TouchableOpacity
               style={[styles.actionCard, { backgroundColor: theme.surface, borderColor: theme.border }]}
-              onPress={() => setScreen("history")}
+              onPress={() => openDailyNutrition({ subTab: "diary", returnTo: "home" })}
             >
               <View style={[styles.actionIcon, { backgroundColor: theme.surfaceMuted }]}>
                 <Text style={[styles.iconText, { color: theme.text }]}>▤</Text>
@@ -3043,10 +3245,10 @@ function NutriScanContent() {
           <View style={styles.sectionHeader}>
             <Text style={[styles.sectionTitle, { color: theme.text }]}>Recent Food Activity</Text>
             <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
-              <TouchableOpacity onPress={() => setScreen("food_history")}>
-                <Text style={{ color: theme.textSecondary, fontSize: 12.5, fontWeight: "800" }}>History →</Text>
+              <TouchableOpacity onPress={() => navigateToScreen("food_history", { returnTo: "home" })}>
+                <Text style={{ color: theme.textSecondary, fontSize: 12.5, fontWeight: "800" }}>All History →</Text>
               </TouchableOpacity>
-              <TouchableOpacity onPress={() => openReports("weekly")}>
+              <TouchableOpacity onPress={() => openReports("weekly", "home")}>
                 <Text style={{ color: theme.primary, fontSize: 12.5, fontWeight: "800" }}>Reports →</Text>
               </TouchableOpacity>
             </View>
@@ -3125,7 +3327,7 @@ function NutriScanContent() {
               <Text style={[styles.infoDescription, { color: theme.textSecondary }]}>
                 Discover the four NOVA food processing groups and understand what they mean.
               </Text>
-              <TouchableOpacity onPress={() => setScreen("nova_guide")}>
+              <TouchableOpacity onPress={() => navigateToScreen("nova_guide", { returnTo: "home" })}>
                 <Text style={[styles.learnMore, { color: theme.primary }]}>Explore NOVA guide →</Text>
               </TouchableOpacity>
             </View>
@@ -3139,16 +3341,16 @@ function NutriScanContent() {
 
         {/* BOTTOM NAVIGATION */}
         <BottomNavBar theme={theme}>
-          <BottomNavTab theme={theme} active onPress={goHome} icon="⌂">Home</BottomNavTab>
-          <BottomNavTab theme={theme} onPress={openScanner} icon="▣">Scan</BottomNavTab>
+          <BottomNavTab theme={theme} active onPress={() => navigatePrimaryTab("home")} icon="⌂">Home</BottomNavTab>
+          <BottomNavTab theme={theme} onPress={() => navigatePrimaryTab("scan")} icon="▣">Scan</BottomNavTab>
           <BottomNavTab
             theme={theme}
-            onPress={() => setScreen("history")}
+            onPress={() => navigatePrimaryTab("history")}
             renderIcon={({ color, strokeWidth }) => (
               <DailyNutritionClockIcon color={color} size={22} strokeWidth={strokeWidth} />
             )}
           >Daily Nutrition</BottomNavTab>
-          <BottomNavTab theme={theme} onPress={() => setScreen("profile")}>Profile</BottomNavTab>
+          <BottomNavTab theme={theme} onPress={() => navigatePrimaryTab("profile")}>Profile</BottomNavTab>
         </BottomNavBar>
       </View>
     </SafeAreaView>

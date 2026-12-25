@@ -1,0 +1,61 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.mobileprovision
+
+# Private SQLite databases & local runtime user data
+*.db
+*.sqlite
+*.sqlite3
+ai_model/user_data/*
+!ai_model/user_data/.gitkeep
+
+# Python environments & caches
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+ai_model/venv/
+ai_model/food_vision_env/
+.pytest_cache/
+.mypy_cache/
+
+# Node / Expo / Metro artifacts
+node_modules/
+NutriScanApp/node_modules/
+.expo/
+.metro*
+.metro-health-check*
+dist/
+web-build/
+coverage/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.tsbuildinfo
+
+# Local dev backups, IDE, OS & release archives
+.claude/
+backups/
+ai_model/backups/
+NutriScan_GitHub_*/
+*.zip
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Multi-GB raw image datasets excluded from source control (regenerated/stored separately)
+ai_model/dataset/image_recognition_v1/
+ai_model/dataset/image_recognition_v2_15class_samosa/
+ai_model/dataset/stage2_36_poha_gulab_jamun_audit/

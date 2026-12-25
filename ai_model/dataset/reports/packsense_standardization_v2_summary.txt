@@ -1,0 +1,20 @@
+PACKSENSE STANDARDIZATION V2 REPORT
+===================================
+Source records: 7789
+
+100g total: 7345
+  As sold: 7326
+  Prepared: 19
+  Unknown preparation: 0
+
+100ml total: 444
+  As sold: 442
+  Prepared: 2
+  Unknown preparation: 0
+
+Possible alcohol/non-human-food review records: 14
+
+Missing nutrient values were preserved.
+NOVA labels were preserved without modification.
+100g and 100ml values remain separate.
+Original raw and previous v1 files were NOT modified.

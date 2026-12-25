@@ -1,0 +1,16 @@
+﻿class_index,class_name,config_index,s39_count,train_count,val_count,test_count,alias_or_case_conflict,status
+0,biryani,0,81,57,12,12,NONE,PASS
+1,chole_bhature,1,70,49,10,11,NONE,PASS
+2,samosa,2,56,39,8,9,NONE,PASS
+3,dal,3,53,37,8,8,NONE,PASS
+4,dhokla,4,92,64,14,14,NONE,PASS
+5,dosa,5,70,49,10,11,NONE,PASS
+6,jalebi,6,73,51,11,11,NONE,PASS
+7,poha,7,66,46,10,10,NONE,PASS
+8,gulab_jamun,8,77,54,12,11,NONE,PASS
+9,naan,9,75,52,11,12,NONE,PASS
+10,pakora,10,64,45,10,9,NONE,PASS
+11,paneer_dish,11,80,56,12,12,NONE,PASS
+12,pani_puri,12,75,52,11,12,NONE,PASS
+13,pav_bhaji,13,62,43,9,10,NONE,PASS
+14,vada_pav,14,51,36,8,7,NONE,PASS

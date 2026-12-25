@@ -1,0 +1,4 @@
+﻿runtime,threads,model_file,model_size_bytes,model_size_mb,warmup_runs,timed_runs,avg_latency_ms,p50_latency_ms,p95_latency_ms,throughput_img_per_sec,rss_after_load_mb,peak_rss_mb
+pytorch_cpu,6,best_mobilenetv3_large.pt,17097707,16.31,10,312,15.538,15.195,17.821,64.36,412.61,428.15
+onnxruntime_cpu,6,food_recognition_v2_mobilenetv3.onnx,16875863,16.09,10,312,3.336,3.438,4.209,299.72,163.34,178.34
+onnxruntime_cpu_1thread,1,food_recognition_v2_mobilenetv3.onnx,16875863,16.09,10,312,6.061,5.945,6.855,165.0,162.59,177.39

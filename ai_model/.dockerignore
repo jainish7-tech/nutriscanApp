@@ -1,0 +1,16 @@
+# Never bake virtualenvs, local SQLite user DBs, backups, or image datasets into cloud image
+food_vision_env/
+venv/
+__pycache__/
+*.pyc
+user_data/
+backups/
+dataset/image_recognition_v1/
+dataset/processed/group1_*
+dataset/processed/group2_*
+dataset/processed/packsense_*
+dataset/processed/nutriscan_indian_food_database_v2.csv
+dataset/nova_training_data.csv
+*.log
+.env
+test_*.py

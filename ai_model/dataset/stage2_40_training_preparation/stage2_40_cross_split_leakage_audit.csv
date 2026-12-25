@@ -1,0 +1,8 @@
+﻿check_name,count,threshold,status
+cross_split_exact_sha256_duplicates,0,0,PASS
+cross_split_source_url_duplicates,0,0,PASS
+cross_split_same_class_dhash_le_8,0,0,PASS
+cross_split_same_class_dhash_le_12,0,0,PASS
+cross_split_same_class_creator_overlap,0,0,PASS
+cross_split_any_class_dhash_le_8,0,0,PASS
+missing_or_corrupt_input_files,0,0,PASS

@@ -1,0 +1,10 @@
+file_path,change_type,purpose,protected_asset_impact
+"J:\Nutriscan\NutriScanApp\plugins\withOnnxRuntimeGradleFix.js",created,"Expo Android config plugin replacing removed Gradle 9 VersionNumber.parse call in onnxruntime-react-native/android/build.gradle",none
+"J:\Nutriscan\NutriScanApp\app.json",modified,"Registered ./plugins/withOnnxRuntimeGradleFix.js in expo.plugins",none
+"J:\Nutriscan\NutriScanApp\tests\stage2_46_android_validation.test.mjs",created,"Unit and config regression tests for Stage 2.46 Gradle 9 compatibility plugin and EAS APK profiles",none
+"J:\Nutriscan\ai_model\models\food_recognition_v2_mobilenetv3\reports\stage2_46_android_validation\stage2_46_build_report.md",created,"Stage 2.46 Android EAS build troubleshooting and verification report",none
+"J:\Nutriscan\ai_model\models\food_recognition_v2_mobilenetv3\reports\stage2_46_android_validation\stage2_46_native_onnx_test_report.md",created,"Stage 2.46 native ONNX Runtime build verification and honest runtime test boundary report",none
+"J:\Nutriscan\ai_model\models\food_recognition_v2_mobilenetv3\reports\stage2_46_android_validation\stage2_46_device_test_checklist.md",created,"Stage 2.46 device verification checklist marking unexecuted hardware checks cleanly",none
+"J:\Nutriscan\ai_model\models\food_recognition_v2_mobilenetv3\reports\stage2_46_android_validation\stage2_46_performance_report.md",created,"Stage 2.46 APK size/ABI breakdown and Node reference vs unmeasured device latency report",none
+"J:\Nutriscan\ai_model\models\food_recognition_v2_mobilenetv3\reports\stage2_46_android_validation\stage2_46_modified_files.csv",created,"CSV inventory of all files created or modified in Stage 2.46",none
+"J:\Nutriscan\ai_model\models\food_recognition_v2_mobilenetv3\reports\stage2_46_android_validation\stage2_46_remaining_issues.md",created,"Stage 2.46 remaining issues, Bridgeless RN 0.88 runtime risk, and preserved offline DB gaps",none

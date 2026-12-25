@@ -1,0 +1,101 @@
+code,product_name,nova_group,ingredients_text,off_product_name,lookup_status
+7622202326233,cadbury dairymilk silk chocolate,4.0,"Sugar, Milk Solids (25%*), Cocoa Butter, Cocoa Solids, Emulsifiers (442,476), Flavours (Natural, Nature Identical and Artificial (Vanilla) Flavouring Substances). Allergen Information: Contains Milk. May Contain Tree Nuts, Wheat, Barley and Soy.",cadbury dairymilk silk chocolate,ingredients_found
+8904327601976,Dark Chocolate Peanut Butter,4.0,"Roasted Peanuts (82%), Dark Chocolate paste (10%), Whey protein concentrate (7%), Stabilizer (INS 471). Allergen Info: Contains Peanuts, Whey and Soya",Dark Chocolate Peanut Butter,ingredients_found
+100291,Rose Mint,1.0,"Fennel seeds, Coriander splits, Dry dates, Watermelon seeds, Rose petals & Jequirity leaves",Rose Mint,ingredients_found
+8906198740167,Brown bread,4.0,"WHOLE WHEAT FLOUR, REFINED WHEAT FLOUR (MAIDA), SUGAR, SALT, YEAST, WATER, EDIBLE VEGETABLE OIL, PRESERVATIVES (E282), ANTIOXIDANT (INS 300), IMPROVERS (INS 1100, 1102 & 1104), STARCH, FLOUR TREATMENT AGENT (INS 510)",Brown bread,ingredients_found
+763846998411,Classic Pizza Sauce,3.0,"Tomatoes (84%), Onion, Garlic, Tomato Paste, Salt, Raw Sugar (Khand-1.5%), Olive Oil, Spices and condiments",Classic Pizza Sauce,ingredients_found
+8901764092152,Maaza Original 1.75ltr,4.0,"Water, mango pulp (17.3%), sugar, acidity regulators (330, 331(iii)), antioxidant (300), preservative (202), colour (110) and added mango flavours (natural, nature-identical and artificial flavouring substances).",Maaza Original 1.75ltr,ingredients_found
+8906070210030,Ginger with honey,2.0,,Ginger with honey,no_usable_ingredients
+8904132976184,Campa cola,4.0,"Carbonated water, Sugar, Acidity regulators (338, 331(iii)), Caffeine (9.4 mg/100ml), Color (150d), Preservative (211), Natural flavouring substances.",Campa cola,ingredients_found
+8904089995351,Blueberry Yogurt,4.0,"Milk, Milk solids, Sugar Stabilizer (INS 440), Nature Identical Flavouring substances, Food Color (INS 133, INS 122), Active Lactic Cultures (Streptococcus thermophilus, Lactobacilis debruecki subsp. bulgaricus)",Blueberry Yogurt,ingredients_found
+8906064520237,Sweetened Carbonated Beverage (Jeera),4.0,"Carbonated Water, Sugar (6.0g/100ml), Sodium Chloride, Acidity Regulator (INS 330), Contains Added Flavours (Natural and Nature Identical Flavouring Substances) (Jeera), Caramel (150d), Permitted Class II Preservatives (INS 202, 211), Sweetener (INS 955)",Sweetened Carbonated Beverage (Jeera),ingredients_found
+8908015078026,Abhi Eggs,1.0,Eggs,Abhi Eggs,no_usable_ingredients
+8901262020169,Gouda Cheese,4.0,"Milk solids, iodized salt, firming agent (509), microbial rennet, active culture.",Gouda Cheese,ingredients_found
+8901058904741,Nestle kit Kat (Ind),4.0,"Sugar, Milk solids (16.1%), Fractionated vegetable fat, Hydrogenated vegetable fats, Refined Wheat flour (Maida), Cocoa solids (4.5%), Emulsifier (Soy lecithin), Raising agent (500(i)), Yeast, Iodized salt, Artificial (Vanilla) flavouring substance, Flour treatment agent (516) and Nature-Identical flavouring substance",Nestle kit Kat (Ind),ingredients_found
+8908016793867,Street Style Momos Chutney,4.0,"Water, garlic (22%), red chillies, ginger (7%), tomato paste, refined soyabean oil, sugar, thickener (INS 1422), deggi mirch, iodized salt, acidity regulator (INS 260), I+G, spices & condiments, preservative (INS 211).",Street Style Momos Chutney,ingredients_found
+8906189580857,Freshly Frozen Grated Coconut,1.0,Coconut,Freshly Frozen Grated Coconut,no_usable_ingredients
+8901058903812,Maggi Rich Tomato Ketchup Pichkoo,4.0,,,error
+8904335602521,Chocolate Muesli,4.0,"Whole Grains 66% (Rolled Oats, Rice Flakes, Quinoa Flakes). Dark Chocolate Paste 12% (Sugar, Edible Vegetable Fat, Cocoa Solids, Soy Lecithin & Natural Flavours). Seeds & Nuts 10.8% (Chia. Flax. Almond, Pumpkin). Dehydrated Fruits 6.5% (Raisins. Cranberry 2.5%). Dates Syrup, Cocoa Powder, Rice Bran Oil, Natural Flavours, Jaggery Syrup, Cocoa Mass. Himalayan Pink Salt, Apple Fibre. l",Chocolate Muesli,ingredients_found
+8906010503499,Ratlami Sev,4.0,,,error
+8908000420175,Real Tasty Tomato Ketchup,4.0,,,error
+8906048603710,Aloo Fariyali Kali Mirch,3.0,,,error
+8901719128882,Nutri crunch DIGESTIVES,4.0,"REFINED WHEAT FLOUR (MAIDA) (40%), REFINED PALM OIL, WHEAT FLOUR (ATTA) (19%), SUGAR, SORGHUM FLOUR (5 %), WHEAT BRAN (4.4%), WHEAT FIBRE (1.2%), MILK SOLIDS, MALT EXTRACT, RAISING AGENTS [503 (ii), 500 (ii)], IODISED SALT, INVERT SUGAR SYRUP, VITAMINS AND MINERALS AND EMULSIFIER OF VEGETABLE ORIGIN [322(i),472e].",Nutri crunch DIGESTIVES,ingredients_found
+8901262070676,Dark Chocolate,4.0,,,error
+8904109420696,Patanjali Tomato Ketchup with Onion & Garlic,4.0,,,error
+8906001023043,Gowardhan pure cow ghee 500ml,2.0,MILK FAT,Gowardhan pure cow ghee 500ml,no_usable_ingredients
+8901058023848,Baby Cereal Rice,3.0,,,error
+8901063029262,Jim jam92 g,4.0,,,error
+8906010500030,Malasa Masti,3.0,"POTATO (87%), EDIBLE VEGETABLE OIL (PALMOLEIN), SUGAR, SPICES & CONDIMENTS 1% (CHILLI, DRY MANGO, CORIANDER, CUMIN, BLACK PEPPER, GINGER, CLOVE), EDIBLE COMMON SALT, BLACK SALT",Malasa Masti,ingredients_found
+8909106024564,HORLICKS,4.0,,,error
+8906033740758,McVitie's Digestive,4.0,,,error
+8906097402852,White Sesame,1.0,White Sesame,White Sesame,ingredients_found
+8901491502030,Lay's American Style Cream & Onion Flavour,4.0,,,error
+8906161540480,Protein wafer,4.0,,,error
+428557571635,miloodles,3.0,"Whole Wheat Flour, Ragi millet flour (35%), Salt, Edible Calcium, Cluster bean Powder & Starches. Contains: Wheat",miloodles,ingredients_found
+8902901065824,Good Life Cardamom (Elaichi),1.0,,,error
+8906029450548,Mixed Fruit Jam,4.0,,,error
+184849,Kerala Nendran Banana Chips,3.0,"Banana (Nendran) (75%), Coconut Oil (23%), Iodized Salt, Turmeric Powder",Kerala Nendran Banana Chips,ingredients_found
+9100010486625,Choco Chip Cookies,4.0,,,error
+8902080304028,7up lemon 250ml,4.0,,,error
+9891,Millet House Malt,1.0,"Siridhanya Millets (Foxtail, Kodo, Little, Barnyard, Browntop) Proso millet, Sprouted Cereals & Pulses (Bajra, Ragi, Green gram, Horse gram, Black eyed peas, Chick peas, Maize, Jowar, Toor seeds, Peas), Dry Fruits & Nuts (Almond, Pista, Dates, Cashew, Ground nut, Dry Grapes), Seeds (Fenugreek, Flax, Watermelon, Pumpkin, Sunflower), Sabudana, Cardamom, Dry ginger.",Millet House Malt,ingredients_found
+8901262060127,cream cheese,4.0,,,error
+9901863200662,Mathri,4.0,,,error
+9900272541793,bix cake sandwich,4.0,"Middle Layer-Ice Cream (56.2 %): Water, Milk Solid (Cream, Butter, Skimmed Milk Powder). Sugar, Milk Chocolate Shred (6%)(Sugar Milk Solids, Cacoa Butter, Cocoa Solids, Emulsifiers (INS 322, INS 476) CONTAINS ADDED NATURE IDENTICAL (VANILLIN) FLAVOURING SUBSTANCES), Cocoa Solids, Emulsifier (INS 471, INS 433) and Stabilisers (INS 466, INS 412, INS 407a, INS 415, INS 410) CONTAINS PERMITTED ARTIFICIAL COLOUR (INS 155) AND ARTIFICIAL VANILLA FLAVOURING SUBSTANCES Outer Layer - Cake Sponge (43.8 %): Sugar, Maida, Milk Solids, Edible Vegetable Canola oil, Cocoa Powder (4%), Starch, Emulsifiers (INS 471, INS 75, INS 433, INS 4777 Colours (INS 150a), Raising agent (INS 500 (ii), INS 450 (i)), lodised Salt, Wheat Gluten, Contains Artificial Vanilla & Chocolate flavouring Substa ces FOOD ALLERGEN: Contains Milk, Wheat and Soy. May Contain Nut and Sulphite.",bix cake sandwich,ingredients_found
+8901764042300,Thums Up,4.0,,,error
+796554039794,Blueberry Cheese Cake Bar,4.0,,,error
+8908009059185,Zero Maida Whole Wheat Bread,4.0,,,error
+8906080600586,Paper Boat Lychee Drink,4.0,"WATER, SUGAR, LYCHEE PULP (12%), APPLE JUICE CONCENTRATE (0.5%)*, ACIDITY REGULATORS [330, 332(ii), 331 (iii)], FLAVOURS (NATURE-IDENTICAL AND NATURAL FLAVOURING SUBSTANCES), STABILIZERS (CARRAGEENAN AND KONJAC FLOUR), ANTIOXIDANT (300) AND VITAMIN D2.",Paper Boat Lychee Drink,ingredients_found
+4005292001557,Impact Mints Ice Mints,4.0,,,error
+8904063214348,Haldiram navratan 220g,4.0,,,error
+8906116957585,Oats,4.0,"Instant Oats (47.9%), Texturized Soy Protein (22%), Fruit & Seeds (13.5%) (Raisins, Chia Seeds & Pumpkin Seeds), Raw Sugar, Cocoa Solids, Natural & Nature Identical Flavouring Substance and Pink Salt.",Oats,ingredients_found
+8901058902839,Veg Atta Masala Noodles,4.0,,,error
+8901207025365,Honey,2.0,,,error
+8906107175356,Atlantic Smoked Salmon Slices,3.0,"Smoked Norwegian Salmon (Salmo Salar) 97%, Salt.",Atlantic Smoked Salmon Slices,ingredients_found
+7622202820946,Tang Instant Drink Mix,4.0,,,error
+8904083300403,Chocolate Milk Shake,4.0,,,error
+8907316003966,Ginger garlic paste,4.0,"Ginger (34%), Garlic (32%), Water, lodized Salt, Acidity Regulator (INS 260), Stabilizer (INS 415) & Turmeric Powder. May Contain Milk, Soy, Nut, Peanut, Wheat and Sulphite.",Ginger garlic paste,ingredients_found
+8939128263528,Korean Kimchi Ramen,4.0,,,error
+8906059636936,Epigamia Everyday Yogurt Mango,4.0,,,error
+8901719125683,Full Toss Baked,4.0,"RICE MEAL (55%), CORN MEAL (27%), REFINED PALMOLEIN OIL, SEASONING [SUGAR, ODISE SALT, SPICES & CONDIMENTS (1.6%) (CHILLI, GARLIC),DEHYDRATED ONION, REFINED WHEAT FLOUR (MAIDA), ACIDITY REGULATORS (330,262, 334),CHEESE POWDER, CREAM ANALOGUE, YEAST EXTRACT POWDER, FLAVOUR ENHANCER (631, 627), ANTICAKING AGENT (551), 341 (i) 1,GRAM MEAL(3.5%). CONTAINS ADDED FLAVOURS - NATURAL, NATURE IDENTICAL FLAVOURING SUBSTANCES * USED AS NATURAL FLAVOURING AGENTS CONTAINS: WHEAT & MILK. LACKO (CATEGORY-15.1)",Full Toss Baked,ingredients_found
+8909340000317,No Nonsense Plant Protein,1.0,,,error
+8901972062947,Creme 4 Fun,4.0,,,error
+8901063365964,Britannia Chocolate Cake 100gm,4.0,"REFINED WHEAT FLOUR (MAIDA), SUGAR, EGG, VANASPATI, INTERESTERIFIED VEGETABLE FAT, HUMECTANT (422), DEXTROSE, REFINED PALMOLEIN OIL, LIQUID GLUCOSE, COCOA SOLIDS (2.1%), HIGH MALTOSE SYRUP, FRUCTOOLIGOSACCHARIDES, COLOURS (150d, 150c, 102, 122, 132, 133), CAKE GEL [EMULSIFIERS (471, 477, 470(i)) & HUMECTANTS (1520, 422)), RAISING AGENTS (341(i), 500(ii), 450(vii) & 450(i)), NATURE IDENTICAL (CHOCOLATE) & ARTIFICIAL (CREAMY VANILLA) FLAVOURING SUBSTANCES, INVERT SYRUP, IODIZED SALT, PRESERVATIVES (202 & 282), ACIDITY REGULATOR (330), BAKING POWDER, EMULSIFIER (475) AND STABILIZER (415). (Numbers in brackets as per International Numbering System) CONTAINS WHEAT & EGG. STORE UNDER COOL, DRY AND HYGIENIC CONDITIONS AWAY FROM SUNLIGHT",Britannia Chocolate Cake 100gm,ingredients_found
+8906010500207,Balaji Wafers Chana Dal,3.0,,,error
+8906020461239,Crem Treat,4.0,,,error
+8904395001333,naturoz whole cashews,1.0,,,error
+8906006720015,Qyno Deseeded Dates,1.0,Dates,Qyno Deseeded Dates,no_usable_ingredients
+8902080205042,Mirinda can 330ml,4.0,,,error
+8901262152952,Protein Buttermilk,4.0,,,error
+8908018906203,Millet Chikki,4.0,"PEANUTS, JAGGERY, SUGAR, JOWAR CRISPIES, LIQUID GLUCOSE",Millet Chikki,ingredients_found
+8903553601613,Mango Pickle,3.0,,,error
+8904155822192,Raisins,1.0,,,error
+8904043927428,Tata Sampann Chaat Masala,4.0,"Dried Mango Powder (35%), Black Salt, Iodised Salt (INS 536), Dried Kachri Powder, Cumin, Dried Mint Powder, Dried Pomegranate Seeds, Black Pepper Powder (2%), Green Chilli Powder, Acidity Regulator (INS 330), Dried Ginger Powder, Ajowan, Nutmeg, Clove, Compounded Asafoetida (Stabilizer(INS 412))",Tata Sampann Chaat Masala,ingredients_found
+8906009079707,Fruit And Nut Energy Bar,4.0,,,error
+8906154670156,Tomato Pickle,3.0,,,error
+8906170520916,High Protein Oats,4.0,"Instant Oats, Protein Blend (Pea Protein Isolate & Whey Protein Concentrate), Black Raisins, Cocoa Powder, Pumpkin Seeds, Sweetener (INS 955) and Pink Salt.",High Protein Oats,ingredients_found
+8901030743047,Fresh Tomato Ketchup,4.0,,,error
+150502,Eggs,1.0,,,error
+8908005459927,Super Muesli Fruit & Nut,3.0,"Whole Grains 67.5% (Rolled Oats, Millet Flakes (Jowar, Ragi & Bajra), Brown Rice Flakes, Extruded Quinoa Flakes), Kakvi, Fruits 8.5% (Green Raisins, Black Raisins, Cranberry, Dates, & Apricot), Soy Protein Isolate, Nuts 4.5% (Almonds), Rice Bran Oil, Himalayan Pink Salt, Orange Oil and Natural Antioxidant (Rosemary Extract).",Super Muesli Fruit & Nut,ingredients_found
+8901928014501,Rich Marie,4.0,,,error
+8906034562427,77 Green Dosa Flour,3.0,,,error
+8901491000253,Dinamita,4.0,"Corn (77%), Edible Vegetable Oi *Seasoning (Flavour (Natural and Nature Identical Flavouring Substances), lodised Salt, Maltodextrin, Spices and Condiments, Sugar, Flavour Enhancers (627, 631), Hydrolysed Vegetable Protein, Milk Solids, Colour (162), Wheat Fibre, Edible Vegetable Oil (Palm Oil, Sunflower Oil)). &quot;As flavouring agent. To know the specific type of oil used and its saturated fat value, match the symbol or #with the last character of batch number where denotes Palmolein and # denotes Rice Bran Oil ALLERGEN ADVICE: Contains Milk, Soy, Wheat.",Dinamita,ingredients_found
+8906090570848,Veggie Sticks Sour Cream & Onion,4.0,,,error
+3948764112751,Coke Zero Sugar,4.0,,,error
+8901719135118,MONACO,3.0,Biscuit,MONACO,no_usable_ingredients
+8908002753264,Double Toned Milk,1.0,,,error
+8901725016869,Aashirvaad Whole Wheat Atta,1.0,,,error
+8908000385351,Masala peanut,1.0,"Peanut, Palmolein Oil, Pepper Powder, Chilli Powder, Asafoetida, Salt & Curry Leaves ALLERGY ADVICE: CONTAINS PEANUT",Masala peanut,ingredients_found
+8901042971483,Vemicelli,1.0,,,error
+8901063012660,Milk Bikis,4.0,,,error
+8906090571258,Multigrain Chips,4.0,"Corn Flour (31%), Whole Wheat Flour (Atta) (22%), Edible Vegetable Oil (Rice Bran Oil), Rice Flour (18%), Seasoning [Sugar, Iodised Salt, Spices & Condiments, Black Salt, Acidity Regulators (INS 330, INS 334), Milk Solids, Anticaking Agent (INS 551), Natural and Nature Identical Flavouring Substances, Stabilizer (INS 414), Flavour Enhancers (INS 627, INS 631)], Gram Flour (5%), Oats (1%), Anticaking Agent (INS 170), Colour (INS 150d)",Multigrain Chips,ingredients_found
+8906009077277,Butter cookies,4.0,,,error
+8906165781995,FuelOne Whey Max,4.0,,,error
+8901090322077,100% Coffee,1.0,"Coffee (100%),",100% Coffee,ingredients_found
+8904542700454,Nutty Dates with Pistachios -13g,1.0,,,error
+8901719119040,Parle Mazelo Candy,4.0,,,error
+8908014814151,Premium Pav Bun,4.0,,,error
+8908010900179,Peanut Butter,4.0,"Roasted Peanuts, Sugar, Iodised Salt, Stabilizer (INS471)",Peanut Butter,ingredients_found
+8904132976962,Campa Jeera Up,4.0,,,error
+8908008806049,Sattu,1.0,,,error
+8901058901542,Maggie,4.0,"Refined wheat flour (Maida), Palm oil, Iodized salt, Wheat gluten, Thickeners (INS 508, INS 412), Acidity regulators (INS 501(i) & 500(i)) and Humectant (INS 451(i)), Mixed spices (25.6%) (Onion powder, Coriander powder, Turmeric powder, Red chilli powder, Garlic powder, Cumin powder, Aniseed powder, Ginger powder, Fenugreek powder, Black pepper powder, Clove powder, Green cardamom powder, Nutmeg powder), Refined wheat flour (Maida), Hydrolysed groundnut protein, Sugar, Palm oil, Iodized salt, Starch, Thickener (INS 508), Flavour enhancer (INS 635), Toasted onion flakes, Acidity regulator (INS 330), Mineral, Colour (INS 150d) and Wheat gluten. Contains Wheat and Nut May contains Milk, Mustard, Oats and Soy.",Maggie,ingredients_found
+850015415876,Veggie Chicken,4.0,,,error

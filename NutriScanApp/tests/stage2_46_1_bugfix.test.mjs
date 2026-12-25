@@ -15,7 +15,7 @@ import {
   registerUser,
   validateAuthForm
 } from "../src/services/userApi.js";
-import { predictNovaFromIngredients, resolveApiBaseUrl } from "../src/services/foodApi.js";
+import { DEFAULT_LAN_API_URL, predictNovaFromIngredients, resolveApiBaseUrl } from "../src/services/foodApi.js";
 import { analyzeFoodLogits, decodeJpegBytesToRgba } from "../src/utils/foodImagePreprocess.js";
 import {
   getFoodRecognitionSessionStats,
@@ -210,7 +210,7 @@ test("Stage 2.46.1 Login 6 & 7: Incomplete session guard, cleartext LAN plugin, 
 
   const appCfg = JSON.parse(fs.readFileSync(path.join(APP_ROOT, "app.json"), "utf8"));
   assert.ok(appCfg.expo.plugins.includes("./plugins/withCleartextLanHttp.js"));
-  assert.equal(resolveApiBaseUrl("http://localhost:8000"), "http://10.72.22.198:8000");
+  assert.equal(resolveApiBaseUrl("http://localhost:8000"), DEFAULT_LAN_API_URL);
 
   const appSrc = fs.readFileSync(path.join(APP_ROOT, "App.js"), "utf8");
   assert.match(appSrc, /authReturnScreen && authReturnScreen !== "auth" \? authReturnScreen : "home"/);

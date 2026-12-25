@@ -1,0 +1,11 @@
+﻿check,threshold,observed,status
+unique_split_per_image,0 multi-split IDs,0,PASS
+all_15_classes_in_train_val_test,15/15 in each split,"tr=15,va=15,te=15",PASS
+atomic_leakage_groups_crossing_splits,0,0,PASS
+cross_split_exact_sha256_overlap,0,0,PASS
+cross_split_source_url_overlap,0,0,PASS
+cross_split_same_class_dhash_le_8,0,0,PASS
+cross_split_same_class_dhash_le_12,0,0,PASS
+cross_split_same_class_creator_overlap,0,0,PASS
+cross_split_any_class_dhash_le_8,0,0,PASS
+cross_split_any_class_dhash_le_12_informational,informational,20,INFO

@@ -1,0 +1,66 @@
+NUTRISCAN INDIAN FOOD DATABASE v2 BUILD REPORT
+=======================================================
+Output CSV: J:\Nutriscan\ai_model\dataset\processed\nutriscan_indian_food_database_v2.csv
+Mobile Offline JSON: J:\Nutriscan\NutriScanApp\src\data\indianFoodsCore.json (1014 Indian/recipe records)
+Total combined records: 8768
+Total columns (core + all preserved INDB nutrient columns): 112
+
+Dataset sources:
+dataset_source
+PackSense India         7754
+Anuvaad INDB 2024.11    1014
+
+Record types:
+record_type
+packaged_product    7754
+traditional_food     866
+recipe               148
+
+Nutrition basis:
+nutrition_basis
+per_100g     8329
+per_100ml     439
+
+Regional cuisines:
+regional_cuisine
+Packaged (India)    7258
+Pan-Indian           713
+North Indian         446
+South Indian         139
+Punjabi               89
+Gujarati              64
+Maharashtrian         44
+Bengali               12
+Rajasthani             3
+
+Food categories:
+food_category
+Packaged Foods & Snacks           4003
+Chutneys, Pickles & Condiments     877
+Sweets & Desserts                  776
+Snacks & Street Food               764
+Beverages                          496
+Breads & Rotis                     364
+Breakfast & Tiffin                 338
+Eggs, Meat & Seafood               245
+Other Foods                        200
+Rice & Biryani                     187
+Salads & Raita                     181
+Dal & Lentils                      171
+Curries & Sabzi                    109
+Soups                               57
+
+Dietary types:
+dietary_type
+unverified        6359
+vegetarian        2121
+non_vegetarian     238
+eggetarian          50
+
+Quality status:
+quality_status
+verified_clean    6919
+needs_review      1849
+
+Duplicate candidate rows flagged: 871
+Original NOVA dataset and nova_model.joblib were NOT modified.

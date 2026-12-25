@@ -188,6 +188,7 @@ CREATE TABLE IF NOT EXISTS scan_history (
     carbs_g REAL,
     fat_g REAL,
     fiber_g REAL,
+    confidence_pct REAL CHECK (confidence_pct IS NULL OR (confidence_pct >= 0 AND confidence_pct <= 100)),
     diary_entry_id INTEGER REFERENCES food_diary_entries(id) ON DELETE SET NULL,
     scanned_at TEXT NOT NULL
 );
@@ -299,6 +300,11 @@ CREATE INDEX IF NOT EXISTS idx_diary_user_foodname ON food_diary_entries(user_id
 CREATE INDEX IF NOT EXISTS idx_water_user_time ON water_entries(user_id, consumed_date DESC, consumed_time DESC);
 """
 
+MIGRATION_V4_SQL = """
+CREATE INDEX IF NOT EXISTS idx_diary_user_source ON food_diary_entries(user_id, entry_source);
+CREATE INDEX IF NOT EXISTS idx_history_user_diary_link ON scan_history(user_id, diary_entry_id);
+"""
+
 
 def get_connection(db_path: Path = DEFAULT_USER_DB_PATH) -> sqlite3.Connection:
     db_path.parent.mkdir(parents=True, exist_ok=True)
@@ -349,6 +355,20 @@ def init_user_db(db_path: Path = DEFAULT_USER_DB_PATH) -> dict[str, Any]:
             conn.execute(
                 "INSERT INTO schema_migrations(version, applied_at) VALUES (?, ?)",
                 ("v3_phase11_security_indexes", utc_now_iso()),
+            )
+        scan_cols = {r["name"] for r in conn.execute("PRAGMA table_info(scan_history)").fetchall()}
+        if "confidence_pct" not in scan_cols:
+            conn.execute(
+                "ALTER TABLE scan_history ADD COLUMN confidence_pct REAL CHECK (confidence_pct IS NULL OR (confidence_pct >= 0 AND confidence_pct <= 100))"
+            )
+        conn.executescript(MIGRATION_V4_SQL)
+        cur4 = conn.execute(
+            "SELECT version FROM schema_migrations WHERE version = 'v4_stage2_55_ai_scan_confidence_and_diary_link'"
+        )
+        if cur4.fetchone() is None:
+            conn.execute(
+                "INSERT INTO schema_migrations(version, applied_at) VALUES (?, ?)",
+                ("v4_stage2_55_ai_scan_confidence_and_diary_link", utc_now_iso()),
             )
         migs = [r["version"] for r in conn.execute("SELECT version FROM schema_migrations ORDER BY version").fetchall()]
     return {"db_path": str(db_path), "migrations": migs}

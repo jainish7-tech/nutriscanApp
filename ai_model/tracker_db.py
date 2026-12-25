@@ -165,7 +165,7 @@ def update_diary_entry(
         # If a scanned food name is modified by user and entry_source was scanned, mark user_corrected cleanly
         if (
             "entry_source" not in updates
-            and merged["entry_source"] == "barcode_scan"
+            and merged["entry_source"] in ("barcode_scan", "ai_scan")
             and str(merged["food_name"]).strip() != old_name
         ):
             merged["entry_source"] = "user_corrected"
@@ -230,14 +230,6 @@ def create_scan_history_record(
     req_id = (data.get("client_request_id") or "").strip() or None
     scanned_at = (data.get("scanned_at") or "").strip() or utc_now_iso()
     with db_transaction(db_path) as conn:
-        if req_id:
-            existing = conn.execute(
-                "SELECT * FROM scan_history WHERE user_id = ? AND client_request_id = ?",
-                (user_id, req_id),
-            ).fetchone()
-            if existing is not None:
-                return _row_to_dict(existing), False
-
         diary_id = data.get("diary_entry_id")
         if diary_id is not None:
             own = conn.execute(
@@ -247,6 +239,26 @@ def create_scan_history_record(
             if own is None:
                 diary_id = None
 
+        if req_id:
+            existing = conn.execute(
+                "SELECT * FROM scan_history WHERE user_id = ? AND client_request_id = ?",
+                (user_id, req_id),
+            ).fetchone()
+            if existing is not None:
+                # If a previously recorded scan preview now arrives with a valid diary_entry_id link,
+                # attach it idempotently without creating a duplicate scan row.
+                if diary_id is not None and existing["diary_entry_id"] is None:
+                    conn.execute(
+                        "UPDATE scan_history SET diary_entry_id = ? WHERE id = ? AND user_id = ?",
+                        (diary_id, existing["id"], user_id),
+                    )
+                    updated_existing = conn.execute(
+                        "SELECT * FROM scan_history WHERE id = ? AND user_id = ?",
+                        (existing["id"], user_id),
+                    ).fetchone()
+                    return _row_to_dict(updated_existing), False
+                return _row_to_dict(existing), False
+
         cur = conn.execute(
             """
             INSERT INTO scan_history (
@@ -254,8 +266,8 @@ def create_scan_history_record(
                 scanned_food_name, brand, predicted_label, confirmed_food_name,
                 confirmation_status, nova_group, food_category,
                 quantity_value, quantity_unit, calories_kcal, protein_g,
-                carbs_g, fat_g, fiber_g, diary_entry_id, scanned_at
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                carbs_g, fat_g, fiber_g, confidence_pct, diary_entry_id, scanned_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
             (
                 user_id,
@@ -276,6 +288,7 @@ def create_scan_history_record(
                 data.get("carbs_g"),
                 data.get("fat_g"),
                 data.get("fiber_g"),
+                data.get("confidence_pct"),
                 diary_id,
                 scanned_at,
             ),
@@ -286,6 +299,51 @@ def create_scan_history_record(
             (new_id, user_id),
         ).fetchone()
         return _row_to_dict(row), True
+
+
+def link_scan_history_to_diary(
+    user_id: int,
+    diary_entry_id: int,
+    scan_id: int | None = None,
+    client_request_id: str | None = None,
+    db_path: Path = DEFAULT_USER_DB_PATH,
+) -> dict[str, Any] | None:
+    """Idempotently links a scan_history record belonging to user_id to a user-owned diary entry."""
+    clean_req = (client_request_id or "").strip() or None
+    if scan_id is None and clean_req is None:
+        return None
+    with db_transaction(db_path) as conn:
+        diary_row = conn.execute(
+            "SELECT id FROM food_diary_entries WHERE id = ? AND user_id = ?",
+            (diary_entry_id, user_id),
+        ).fetchone()
+        if diary_row is None:
+            return None
+
+        target = None
+        if scan_id is not None and int(scan_id) > 0:
+            target = conn.execute(
+                "SELECT * FROM scan_history WHERE id = ? AND user_id = ?",
+                (int(scan_id), user_id),
+            ).fetchone()
+        if target is None and clean_req:
+            target = conn.execute(
+                "SELECT * FROM scan_history WHERE user_id = ? AND client_request_id = ?",
+                (user_id, clean_req),
+            ).fetchone()
+        if target is None:
+            return None
+
+        if target["diary_entry_id"] != int(diary_row["id"]):
+            conn.execute(
+                "UPDATE scan_history SET diary_entry_id = ? WHERE id = ? AND user_id = ?",
+                (int(diary_row["id"]), target["id"], user_id),
+            )
+            target = conn.execute(
+                "SELECT * FROM scan_history WHERE id = ? AND user_id = ?",
+                (target["id"], user_id),
+            ).fetchone()
+        return _row_to_dict(target)
 
 
 def list_scan_history(

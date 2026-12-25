@@ -1,0 +1,5 @@
+food_name,source_record_id,dataset_source,nutrition_basis,energy_kcal,fat_g,review_decision,review_status
+Munch max,8901058012415,PackSense India,per_100g,928.0,22.8,manual_source_verification,pending
+khatta mitha sweet S sour,8906015657210,PackSense India,per_100g,931.8,61.84,manual_source_verification,pending
+Desi Danedar Ghee,8906117361404,PackSense India,per_100g,902.0,99.7,plausible_high_energy_keep,pending
+Sunflower oil,8906023797120,PackSense India,per_100ml,901.0,100.0,plausible_high_energy_keep,pending

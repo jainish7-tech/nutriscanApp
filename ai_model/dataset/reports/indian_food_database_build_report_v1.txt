@@ -1,0 +1,19 @@
+NUTRISCAN INDIAN FOOD DATABASE BUILD REPORT
+================================================
+
+INDB source records: 1014
+PackSense 100g source records: 7326
+PackSense 100ml source records: 442
+
+Combined 100g database: 8329
+Combined 100ml database: 439
+PackSense records held for scope review: 14
+
+NOVA labels were preserved only where supplied.
+INDB records were not assigned invented NOVA labels.
+100g and 100ml nutrition records remain separate.
+Original source files were not modified.
+
+100g output: dataset\processed\indian_food_database_100g_v1.csv
+100ml output: dataset\processed\indian_food_database_100ml_v1.csv
+Scope holdout: dataset\reports\packsense_scope_holdout_v1.csv

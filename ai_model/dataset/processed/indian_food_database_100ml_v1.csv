@@ -1,0 +1,440 @@
+dataset_source,source_record_id,food_name,brand,record_type,nutrition_basis,energy_kcal,fat_g,saturated_fat_g,carbohydrates_g,sugars_g,free_sugars_g,fiber_g,protein_g,salt_g,sodium_g,sodium_mg,nova_group,nova_label_status,data_status
+PackSense India,44012601695,Pomegranate 100% Juice,Storia,packaged_product,per_100ml,45.0,0.0,0.00656,11.2,11.2,,0.0464,0.0,0.15,0.06,,4.0,labeled,nutrition_ready
+PackSense India,74305001161,Apple Cider Vinegar,Bragg,packaged_product,per_100ml,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,446447369353,Buffalo Milk,Country Delight,packaged_product,per_100ml,86.4,6.0,3.8,4.9,4.9,,,3.2,0.1125,0.045,,,not_labeled,nutrition_ready
+PackSense India,713789000757,Blue,Gatorade,packaged_product,per_100ml,23.68866328,0.0,0.0,6.091370558,5.752961083,,0.0,0.0,0.114213198,0.04568527919,,4.0,labeled,nutrition_ready
+PackSense India,731788981396,Almond Drink,AltCo,packaged_product,per_100ml,67.0,5.0,0.5,3.0,3.0,,,1.0,,,,,not_labeled,nutrition_ready
+PackSense India,737628005000,Peanut Satay Sauce Medium Spicy,Asian Creations,packaged_product,per_100ml,267.0,16.67,8.33,23.33,16.67,,0.0,3.33,1.8325,0.733,,4.0,labeled,nutrition_ready
+PackSense India,746935591311,Malai Kulfi,GetAWay,packaged_product,per_100ml,158.34,6.5,4.0,13.16,5.34,,3.7,11.66,,,,,not_labeled,nutrition_ready
+PackSense India,754590363631,citrus crush,jade forest,packaged_product,per_100ml,20.0,0.0,,5.2,,,,0.0,,,,4.0,labeled,nutrition_ready
+PackSense India,769503843209,Brownie Crunch,Get A Way,packaged_product,per_100ml,219.8571429,15.28571429,7.857142857,22.42857143,3.428571429,,4.285714286,4.0,88.57142857,0.03542857143,,4.0,labeled,nutrition_ready
+PackSense India,787099803988,Sid's Farm Skim Milk,Sid's Farm,packaged_product,per_100ml,41.0,0.3,0.2,5.7,5.1,,0.0,3.6,0.125,0.05,,1.0,labeled,nutrition_ready
+PackSense India,841541000360,UNSWEETENED OAT BEVERAGE,so good,packaged_product,per_100ml,56.0,2.9,0.4,6.3,1.7,,0.7,1.1,0.11,0.044,,3.0,labeled,nutrition_ready
+PackSense India,856023006594,Pure Maple Syrup,Abbie's,packaged_product,per_100ml,366.6666667,0.0,0.0,90.0,88.33333333,,0.0,0.0,0.0,0.0,,,not_labeled,nutrition_ready
+PackSense India,859803002717,Pineapple Coconut Shake,Tendo,packaged_product,per_100ml,71.11111111,1.866666667,1.866666667,12.22222222,10.27777778,,1.111111111,1.111111111,0.02527777778,0.01011111111,,,not_labeled,nutrition_ready
+PackSense India,941402151368,Moti UHT Treated Homogenized Toned Milk,Amul,packaged_product,per_100ml,58.2,3.0,2.0,4.8,4.8,,,3.0,92.5,37.0,,,not_labeled,nutrition_ready
+PackSense India,12345678,Ror,bfgfg,packaged_product,per_100ml,536.0,32.14,8.93,57.14,3.57,,3.6,7.14,2.41,0.964,,4.0,labeled,nutrition_ready
+PackSense India,2000000152720,Jeesha Mustard Oil,Jeesha Oil,packaged_product,per_100ml,152.0,11.2,0.76,4.33,1.66,,0.5,6.92,6.3,1.86,,2.0,labeled,nutrition_ready
+PackSense India,3336590080045,Huile D'olive  Vierge extra,Cauvin,packaged_product,per_100ml,900.0,100.0,14.0,0.0,0.0,,,0.0,0.0,0.0,,,not_labeled,nutrition_ready
+PackSense India,3924754000093,Drinking Water,Tata Copper+,packaged_product,per_100ml,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.00017,6.8e-05,,1.0,labeled,nutrition_ready
+PackSense India,3948262151726,Lactose Free Milk,Amul,packaged_product,per_100ml,59.2,3.12,2.0,4.8,4.8,,,3.0,0.105,0.042,,,not_labeled,nutrition_ready
+PackSense India,3948262152181,Rich Dark Chocolate Drink,Amul,packaged_product,per_100ml,112.2222222,4.111111111,2.388888889,15.72222222,15.0,,,3.388888889,0.09444444444,0.03777777778,,4.0,labeled,nutrition_ready
+PackSense India,3948262153423,High Protein Milk,Amul,packaged_product,per_100ml,90.0,0.2,0.12,8.0,8.0,,,14.0,0.057,0.0228,,4.0,labeled,nutrition_ready
+PackSense India,3948764011252,CocaCola,Coca Cola,packaged_product,per_100ml,44.0,0.0,,10.9,10.6,,,0.0,0.02125,0.0085,,,not_labeled,nutrition_ready
+PackSense India,3948764012273,Coca cola Soft Drink 750ml,Coca cola,packaged_product,per_100ml,44.0,0.0,0.0,10.9,10.6,,,0.0,0.02125,0.0085,,4.0,labeled,nutrition_ready
+PackSense India,3948764012914,Cocacola zero,Cocacola,packaged_product,per_100ml,44.0,0.0,0.0,10.9,10.6,,0.0,0.0,0.02125,0.0085,,4.0,labeled,nutrition_ready
+PackSense India,3948764032271,Sprite Lemon-Lime Flavoured,Coca Cola,packaged_product,per_100ml,40.0,0.0,0.0,10.0,9.8,,0.0,0.0,0.035,0.014,,4.0,labeled,nutrition_ready
+PackSense India,3948764032707,Sprite,Coca-Cola Company,packaged_product,per_100ml,40.0,0.0,0.0,10.0,9.8,,0.0,0.0,0.0,0.014,,4.0,labeled,nutrition_ready
+PackSense India,3948764042270,Thumbs Up 750ml pet,Thumps up,packaged_product,per_100ml,39.0,0.0,0.0,9.7,9.5,,0.0,0.0,0.055,0.022,,,not_labeled,nutrition_ready
+PackSense India,3948764042911,thums up,thumsup,packaged_product,per_100ml,39.0,0.0,0.0,9.7,9.5,,0.0,0.0,0.055,0.022,,4.0,labeled,nutrition_ready
+PackSense India,3948764092800,maaza,coco-cola,packaged_product,per_100ml,50.0,0.0,0.0,12.5,12.3,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,3948764175022,Maaza,Maaza,packaged_product,per_100ml,44.0,0.0,0.0,11.0,10.7,,0.0,0.0,0.05525,0.0221,,4.0,labeled,nutrition_ready
+PackSense India,3948764972034,Thumps up xforce,Thumps up xforce,packaged_product,per_100ml,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,3.3,,4.0,labeled,nutrition_ready
+PackSense India,4004042630085,Mineral Water,,packaged_product,per_100ml,,,,,,,,,0.003825,0.00153,,,not_labeled,nutrition_ready
+PackSense India,4796008920049,Real Mixed fruit juice,Real,packaged_product,per_100ml,52.0,0.0,0.0,13.1,7.1,,7.0,0.2,,,,,not_labeled,nutrition_ready
+PackSense India,4897036691427,Monster Energy Drink 350ml,"Monster, Monster Energy",packaged_product,per_100ml,47.71428571,0.0,0.0,12.0,11.14285714,,,0.0,0.1928571429,0.07714285714,,4.0,labeled,nutrition_ready
+PackSense India,4897036692455,Monster Energy Ultra,"Monster, Monster Energy",packaged_product,per_100ml,2.571428571,0.0,,1.371428571,0.0,,,0.0,0.1971428571,0.07885714286,,4.0,labeled,nutrition_ready
+PackSense India,4897036695678,Monster Energy Pipeline Punch,Monster Energy,packaged_product,per_100ml,36.0,0.0,0.0,8.857142857,8.857142857,,,0.0,0.03642857143,0.01457142857,,4.0,labeled,nutrition_ready
+PackSense India,4897036696040,"Predator Energy, Gold Strike",Monster Energy,packaged_product,per_100ml,24.4,0.0,,6.0,5.6,,,0.0,0.102,0.0408,,,not_labeled,nutrition_ready
+PackSense India,4901167300643,Vanilla Sugar Free,Amul,packaged_product,per_100ml,68.8,3.2,1.92,12.72,3.2,,,2.08,0.072,0.0288,,4.0,labeled,nutrition_ready
+PackSense India,4906409501031,Pasteurised Cow Milk,Chitale,packaged_product,per_100ml,69.0,3.8,2.7,5.1,4.7,,,3.6,,,,,not_labeled,nutrition_ready
+PackSense India,4908419757941,Death by chocolate Guilt free icecream cone,Go Zero,packaged_product,per_100ml,132.5,7.333333333,3.166666667,21.75,4.833333333,,3.083333333,2.416666667,0.06625,0.0265,,4.0,labeled,nutrition_ready
+PackSense India,5056784900093,Orange Dreamsicle,Monster,packaged_product,per_100ml,27.48565965,0.0,0.0,6.9,6.0,,0.0,0.0,0.1875,0.075,,4.0,labeled,nutrition_ready
+PackSense India,5061013949910,Energy Ultra Rosà,"Monster, Monster Energy",packaged_product,per_100ml,3.0,,,,,,,,0.2,0.08,,4.0,labeled,nutrition_ready
+PackSense India,5400119019149,Creme fraiche,Delhaize,packaged_product,per_100ml,215.0,20.2,14.1,5.1,3.2,,0.3,2.3,0.1,0.04,,4.0,labeled,nutrition_ready
+PackSense India,5411788046442,Tamari soya sauce,Lima,packaged_product,per_100ml,96.0,0.0,0.0,5.3,1.7,,0.9,12.0,10.3,4.12,,3.0,labeled,nutrition_ready
+PackSense India,5999884034469,HELL,Hell,packaged_product,per_100ml,46.0,0.0,0.0,11.0,11.0,,,0.0,0.5,0.2,,4.0,labeled,nutrition_ready
+PackSense India,6001240390047,Fruitree orange,Fruitree,packaged_product,per_100ml,147.0,0.0,0.0,8.0,8.0,,,0.5,,,,,not_labeled,nutrition_ready
+PackSense India,8690637508837,Quick Soup - Cream Of Mushroom,Knorr,packaged_product,per_100ml,46.47058824,1.235294118,0.6470588235,8.235294118,1.529411765,,0.1764705882,0.8823529412,0.8676470588,0.3470588235,,,not_labeled,nutrition_ready
+PackSense India,8715700033235,Ketchup P'tits Heinz,"Heinz, P'tits Heinz",packaged_product,per_100ml,77.2,0.4,0.1,16.7,15.9,,,1.7,2.3,0.92,,3.0,labeled,nutrition_ready
+PackSense India,8850389100684,Mogu lychee,Sappe Public Company Limited,packaged_product,per_100ml,53.0,0.0,0.0,13.0,12.0,,0.5,0.0,0.05,0.02,,4.0,labeled,nutrition_ready
+PackSense India,8850389100691,mogu mogu (r) strawberry 320ml,Sappe Public Company Limited,packaged_product,per_100ml,56.25,0.0,,13.75,13.4375,,0.3125,0.0,0.125,0.05,,4.0,labeled,nutrition_ready
+PackSense India,8850389100769,MANGO FLAVORED DRINK WITH NATA DE COCO,MOGU MOGU,packaged_product,per_100ml,41.5625,0.0,,10.3125,10.0,,0.3125,0.0,0.08984375,0.0271875,,4.0,labeled,nutrition_ready
+PackSense India,8854761951413,Almond Milk Unsweetened,"137 Degrees, 137 ดีกรี",packaged_product,per_100ml,33.33333333,2.777777778,0.2777777778,0.5555555556,0.0,,0.0,1.111111111,0.01388888889,0.005555555556,,1.0,labeled,nutrition_ready
+PackSense India,8885021430263,Ice Pop Flavour,Prime Hydration,packaged_product,per_100ml,2.4,0.0,,0.6,0.4,,,0.0,0.001,0.0004,,,not_labeled,nutrition_ready
+PackSense India,8885021430300,Strawberry Watermelon,Prime Hydration,packaged_product,per_100ml,2.4,0.0,,0.6,0.4,,,0.0,0.001,0.0004,,,not_labeled,nutrition_ready
+PackSense India,8885021430409,Blue Chill Flavour,Prime Ice Hydration,packaged_product,per_100ml,2.6,0.0,,0.6,0.4,,,0.0,0.001,0.0004,,,not_labeled,nutrition_ready
+PackSense India,89008430,Nescafe Iced Latte,Nescafe,packaged_product,per_100ml,88.0,3.1,2.4,12.1,8.5,,0.0,3.0,0.08225,0.0329,,4.0,labeled,nutrition_ready
+PackSense India,8901012350041,ORSL Plus Electrolyte Drink Orange,Johnson & Johnson,packaged_product,per_100ml,50.0,0.0,0.0,12.0,12.0,,,0.0,0.2925,0.117,,4.0,labeled,nutrition_ready
+PackSense India,8901030783661,Kwality Wall's Choco Brownie Fudge Ice Cream,Kwality Wall's,packaged_product,per_100ml,238.3333333,9.833333333,6.166666667,34.0,26.0,,1.833333333,4.666666667,0.2416666667,0.09666666667,,4.0,labeled,nutrition_ready
+PackSense India,8901030966019,Classic Cold Coffee,Bru,packaged_product,per_100ml,92.27272727,2.636363636,1.545454545,13.27272727,11.59090909,,0.09090909091,3.772727273,0.1136363636,0.04545454545,,,not_labeled,nutrition_ready
+PackSense India,8901030966033,Bru Cold Coffee Hazelnut,Bru,packaged_product,per_100ml,92.17391304,,1.565217391,,11.60869565,,0.08695652174,3.782608696,0.1141304348,0.04565217391,,4.0,labeled,nutrition_ready
+PackSense India,8901044570561,Mapro Lemon Barley Water,Mapro,packaged_product,per_100ml,196.0,0.12,,48.96,43.15,,,0.72,0.0,0.0,,3.0,labeled,nutrition_ready
+PackSense India,8901044600930,Rose Sharbat,Mapro,packaged_product,per_100ml,279.0,0.0,,69.7,68.9,,,0.0,0.014875,0.00595,,4.0,labeled,nutrition_ready
+PackSense India,8901044652090,Mapro Toppings Chocolate Syrup,Mapro,packaged_product,per_100ml,349.0,1.64,1.0,84.0,80.0,,,1.65,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8901058004120,Milo,Milo,packaged_product,per_100ml,80.0,2.5,1.9,11.4,8.1,,,2.9,0.1225,0.049,,4.0,labeled,nutrition_ready
+PackSense India,8901058867855,Nestea Iced Tea Lemon flavour,Nestlé,packaged_product,per_100ml,25.0,0.0,0.0,6.0,3.6,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8901058869262,Toned Milk a+,Nestlé,packaged_product,per_100ml,60.0,3.1,2.4,5.0,4.1,,0.0,3.1,0.11,0.0432,,1.0,labeled,nutrition_ready
+PackSense India,8901058898330,Nescafe choco mocha,Nestle,packaged_product,per_100ml,69.0,1.6,1.3,10.5,8.1,,0.0,3.2,0.20675,0.0827,,,not_labeled,nutrition_ready
+PackSense India,8901063146280,Winkin cow thick Lassi classic 180ml,Britannia,packaged_product,per_100ml,62.0,1.2,0.8,11.6,11.6,,,1.2,0.19925,0.0797,,4.0,labeled,nutrition_ready
+PackSense India,8901063146297,Britannia Winkin cow thick lassi 180ml,Britannia,packaged_product,per_100ml,62.0,1.2,0.8,11.6,11.6,,,1.2,0.039,0.0156,,4.0,labeled,nutrition_ready
+PackSense India,8901063146457,Britannia winking cow chocolate 180ml,Britannia,packaged_product,per_100ml,109.0,2.9,2.0,16.7,16.2,,,3.9,0.163,0.0652,,4.0,labeled,nutrition_ready
+PackSense India,8901063405011,Britannia Cow's ghee,Britannia,packaged_product,per_100ml,194.0583881,20.89552239,13.43283582,0.0,0.0,,0.0,0.0,0.0,0.0,,,not_labeled,nutrition_ready
+PackSense India,8901071301022,Sofit Soya Milk,Sofit,packaged_product,per_100ml,68.0,3.2,0.36,3.6,0.0,,2.0,6.4,,,,,not_labeled,nutrition_ready
+PackSense India,8901071302111,Soya Chocolate Flavor Drink,Hershey's Sofit,packaged_product,per_100ml,77.3,1.4,0.18,12.3,10.2,,1.2,3.2,0.2925,0.117,,,not_labeled,nutrition_ready
+PackSense India,8901071732413,Milk shake chocolate flavour 180ml,Hershey's,packaged_product,per_100ml,90.0,1.888888889,1.388888889,16.77777778,16.77777778,,0.0,1.777777778,0.1291666667,0.05166666667,,4.0,labeled,nutrition_ready
+PackSense India,8901071732468,Milkshake vanilla Ice cream flavor,Hershey's,packaged_product,per_100ml,90.0,1.777777778,1.388888889,16.66666667,16.11111111,,,1.666666667,0.1430555556,0.05722222222,,4.0,labeled,nutrition_ready
+PackSense India,8901071732512,Almond Milk,Sofit,packaged_product,per_100ml,45.5,3.3,0.4,0.8,0.0,,,3.2,0.2075,0.083,,4.0,labeled,nutrition_ready
+PackSense India,8901071732796,soya drink,sofit,packaged_product,per_100ml,34.44444444,1.666666667,0.1666666667,1.777777778,0.0,,1.111111111,3.222222222,0.04555555556,0.01822222222,,4.0,labeled,nutrition_ready
+PackSense India,8901071732802,Sofit Soya Chocolate Flavor Drink,"Hershey's, Sofit",packaged_product,per_100ml,77.22222222,1.666666667,0.1666666667,12.22222222,10.55555556,,1.222222222,3.222222222,0.2916666667,0.1166666667,,4.0,labeled,nutrition_ready
+PackSense India,8901071732833,Sofit Almond Unsweetened,Sofit,packaged_product,per_100ml,27.22222222,2.277777778,0.1666666667,0.5555555556,,,0.5555555556,0.9444444444,0.08888888889,0.03555555556,,,not_labeled,nutrition_ready
+PackSense India,8901088000345,Coconut oil,Parachute,packaged_product,per_100ml,900.0,100.0,91.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8901088000468,Coconut oil,Parachute,packaged_product,per_100ml,900.0,100.0,91.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8901088047142,parachute oil,parachute,packaged_product,per_100ml,900.0,100.0,84.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8901117249998,Prolyte ORS Apple Flavour,Prolyte,packaged_product,per_100ml,,,,,,,,,0.52,0.208,,,not_labeled,nutrition_ready
+PackSense India,8901138008116,"Himalaya Re-Hydrate Electrolyte Drink, Orange Flavor",Himalaya Wellness Company,packaged_product,per_100ml,31.0,0.0,,7.6,7.6,,,0.0,0.2925,0.117,,4.0,labeled,nutrition_ready
+PackSense India,8901207004421,Real fruits juss anar,Dabur,packaged_product,per_100ml,54.0,0.0,0.021142,13.5,13.5,,0.68198,0.1,3.81e-05,1.524e-05,,4.0,labeled,nutrition_ready
+PackSense India,8901207014147,Coconut Milk,Hommade,packaged_product,per_100ml,123.0,12.0,11.9,2.8,0.0,,,1.0,0.0285,0.0114,,4.0,labeled,nutrition_ready
+PackSense India,8901207014321,Coconut water,Real,packaged_product,per_100ml,18.0,0.0,0.0,4.5,4.5,,,0.0,,,,,not_labeled,nutrition_ready
+PackSense India,8901207032677,Dabur Real Activ Coconut Water,Dabur,packaged_product,per_100ml,20.0,0.0,0.000425,5.0,4.6,,0.02125,0.0,0.0625,0.025,,3.0,labeled,nutrition_ready
+PackSense India,8901207035838,Himalayan Apple Cider Vinegar,Dabur,packaged_product,per_100ml,22.0,0.0,0.0,1.7,0.0,,0.0,0.0,0.0,0.0,,,not_labeled,nutrition_ready
+PackSense India,8901207037795,activ 100% Coconut water,Real,packaged_product,per_100ml,20.0,0.0,0.0,5.0,4.6,,0.0,0.0,0.0625,0.025,,3.0,labeled,nutrition_ready
+PackSense India,8901207038624,mixed fruit,,packaged_product,per_100ml,49.0,0.0,0.0,12.3,12.3,,0.138911,0.0,0.035,0.014,,4.0,labeled,nutrition_ready
+PackSense India,8901207038648,Pomegranate Mini Goodness,Real,packaged_product,per_100ml,65.0,0.0,,16.3,16.3,,,0.0,0.075,0.03,,4.0,labeled,nutrition_ready
+PackSense India,8901207043185,mixed fruit vitamin boost,real fruit power,packaged_product,per_100ml,50.0,0.0,,12.4,12.4,,,,0.02,0.008,,4.0,labeled,nutrition_ready
+PackSense India,8901207043192,Real fruit litchi Vitamin boost,Real fruit power,packaged_product,per_100ml,56.0,0.0,0.0,14.0,14.0,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8901207051449,Zeera Mast Chatpata,Hajmola,packaged_product,per_100ml,48.0,,,12.0,11.93333333,,,,0.54,0.216,,4.0,labeled,nutrition_ready
+PackSense India,8901248270298,Emami Healthy & Tasty Mustard Oil,Emami Healthy & Tasty,packaged_product,per_100ml,900.0,100.0,10.0,0.0,0.0,,,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8901248270847,Refined Soyabean Oil,Emami,packaged_product,per_100ml,900.0,100.0,22.0,,,,,,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8901262150064,Amul Taaza 1ltr,Amul,packaged_product,per_100ml,58.2,3.0,2.0,4.8,4.8,,0.0,3.0,0.0925,0.037,,1.0,labeled,nutrition_ready
+PackSense India,8901262150088,Milk,Amul,packaged_product,per_100ml,58.0,3.0,2.0,4.8,4.8,,0.0,3.0,0.0925,0.037,,1.0,labeled,nutrition_ready
+PackSense India,8901262151269,Amul Moti125ml,Amul,packaged_product,per_100ml,58.2,3.0,2.0,4.8,4.8,,0.0,3.0,0.0925,0.037,,1.0,labeled,nutrition_ready
+PackSense India,8901262151313,Kool Koko Chocolate Flavoured Milk,Amul,packaged_product,per_100ml,90.0,2.9,1.9,13.0,12.6,,,3.0,0.09,0.036,,,not_labeled,nutrition_ready
+PackSense India,8901262151337,Kool Strawberry Flavoured Milk,Amul,packaged_product,per_100ml,104.5,4.5,2.8,13.0,13.0,,,3.0,0.105,0.042,,4.0,labeled,nutrition_ready
+PackSense India,8901262151344,Badam Shakers,Amul,packaged_product,per_100ml,104.5,4.5,2.8,13.0,13.0,,0.07425,3.0,0.105,0.042,,4.0,labeled,nutrition_ready
+PackSense India,8901262151696,Amul Lassi 250 ml,Amul,packaged_product,per_100ml,87.0,2.0,1.2,14.0,14.0,,,2.0,0.065,0.026,,4.0,labeled,nutrition_ready
+PackSense India,8901262151931,Amul Kadhai Doodh,Amul,packaged_product,per_100ml,176.0,8.7,5.2,20.0,20.0,,0.0,6.7,0.25,0.1,,3.0,labeled,nutrition_ready
+PackSense India,8901262152228,Amul kool elaichi 180ml,Amul,packaged_product,per_100ml,90.55555556,3.111111111,1.888888889,12.5,12.5,,,3.111111111,0.1083333333,0.04333333333,,4.0,labeled,nutrition_ready
+PackSense India,8901262152303,Camel Milk,Amul,packaged_product,per_100ml,90.0,4.0,2.6,7.6,7.6,,0.0,4.4,0.225,0.09,,1.0,labeled,nutrition_ready
+PackSense India,8901262152341,Amul Kool Premium Kesar Flavour,Amul,packaged_product,per_100ml,91.11111111,3.166666667,1.944444444,12.5,12.5,,,3.111111111,0.1083333333,0.04333333333,,4.0,labeled,nutrition_ready
+PackSense India,8901262152402,Butterscotch milkshake,Amul,packaged_product,per_100ml,141.1111111,4.5,2.722222222,21.0,21.0,,,4.0,0.13,0.052,,4.0,labeled,nutrition_ready
+PackSense India,8901262152945,Protein Lassi - Mango flavour,Amul,packaged_product,per_100ml,60.0,0.32,0.2,12.6,4.0,,,6.0,0.09652,0.038608,,4.0,labeled,nutrition_ready
+PackSense India,8901262153201,Coffee Drink,Amul,packaged_product,per_100ml,100.5,4.55,2.95,11.9,11.9,,,3.0,0.1,0.04,,,not_labeled,nutrition_ready
+PackSense India,8901262153331,Amul Protein Blueberry Shake,Amul,packaged_product,per_100ml,69.0,0.75,0.5,9.5,1.65,,,10.0,0.025,0.02,,4.0,labeled,nutrition_ready
+PackSense India,8901262153348,Protein Lassi - Rose Flavour,Amul,packaged_product,per_100ml,53.5,0.85,0.5,6.0,1.6,,,7.5,0.08,0.032,,,not_labeled,nutrition_ready
+PackSense India,8901262153416,Amul Calci+ Milk,Amul,packaged_product,per_100ml,58.0,1.48,1.0,6.48,6.48,,,4.48,0.172,0.0688,,1.0,labeled,nutrition_ready
+PackSense India,8901262153423,High Protein Milk,Amul,packaged_product,per_100ml,90.0,0.2,,8.0,8.0,,,14.0,0.057,0.0228,,4.0,labeled,nutrition_ready
+PackSense India,8901262153577,Amul Taaza Milk,Amul,packaged_product,per_100ml,57.77777778,3.0,2.0,4.777777778,4.777777778,,,2.833333333,0.09305555556,0.03722222222,,,not_labeled,nutrition_ready
+PackSense India,8901262153607,Protein Lassi - Plain,Amul,packaged_product,per_100ml,62.0,0.85,0.5,6.0,1.6,,,7.5,0.08,0.032,,4.0,labeled,nutrition_ready
+PackSense India,8901262153638,Protein Milkshake Kesar Flavour,"Amul, Kool",packaged_product,per_100ml,73.88888889,1.5,0.8888888889,13.88888889,5.222222222,,,5.555555556,0.1,0.04,,4.0,labeled,nutrition_ready
+PackSense India,8901262170093,Amul Butterscotch Bliss,Amul,packaged_product,per_100ml,135.0,7.8,3.8,14.0,12.2,,,2.2,0.06,0.024,,4.0,labeled,nutrition_ready
+PackSense India,8901262173599,Amul Rajbhog,Amul,packaged_product,per_100ml,259.0,16.5,7.6,23.1,20.7,,0.80889,5.2,0.115,0.046,,4.0,labeled,nutrition_ready
+PackSense India,8901262174350,Cookie Crunch Delight,Amul,packaged_product,per_100ml,259.1666667,15.83333333,12.16666667,25.83333333,25.58333333,,,3.333333333,0.09166666667,0.03666666667,,,not_labeled,nutrition_ready
+PackSense India,8901262200196,Amul Masti Spiced Buttermilk 200ml,Amul,packaged_product,per_100ml,28.5,1.5,0.95,1.8,1.8,,0.0,1.5,0.625,0.25,,4.0,labeled,nutrition_ready
+PackSense India,8901262200233,Amul Masti Spiced Buttermilk,Amul,packaged_product,per_100ml,32.0,1.6,1.04,2.4,2.4,,0.11425,1.6,0.248,0.248,,4.0,labeled,nutrition_ready
+PackSense India,8901262201995,Amul Buttermilk,Amul,packaged_product,per_100ml,23.0,0.7,0.4,2.5,2.5,,,1.3,0.075,0.03,,1.0,labeled,nutrition_ready
+PackSense India,8901262260091,Amul Taaza,Amul,packaged_product,per_100ml,58.0,3.0,2.0,4.7,4.7,,,3.0,0.1,0.04,,,not_labeled,nutrition_ready
+PackSense India,8901262260947,Buffalo Milk A2,Amul,packaged_product,per_100ml,91.0,6.5,4.2,5.0,5.0,,,3.2,0.125,0.05,,1.0,labeled,nutrition_ready
+PackSense India,8901262261234,Taaza Pasteurised Homogenised Toned Milk,Amul,packaged_product,per_100ml,58.23529412,3.0,2.0,4.705882353,4.705882353,,0.0,3.0,0.0,0.0,,,not_labeled,nutrition_ready
+PackSense India,8901262261548,Slim 'n' Trim,Amul,packaged_product,per_100ml,45.88235294,1.529411765,1.0,5.0,5.0,,,3.176470588,0.1044117647,0.04176470588,,,not_labeled,nutrition_ready
+PackSense India,8901262302142,High Protein Icecream Bar,Amul,packaged_product,per_100ml,98.33333333,1.166666667,,15.33333333,0.002666666667,,,3.333333333,0.225,0.09,,,not_labeled,nutrition_ready
+PackSense India,8901542002090,DoodhShakti Ghee,Nutralite,packaged_product,per_100ml,897.0,99.7,65.0,0.0,0.0,,,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8901648001904,Super T Milk,Mother Dairy,packaged_product,per_100ml,68.0,4.1,2.9,4.7,4.7,,0.0,3.1,0.1375,0.055,,1.0,labeled,nutrition_ready
+PackSense India,8901648921325,Mother Dairy Toned Milk,Mother Dairy,packaged_product,per_100ml,59.0,3.1,2.2,4.7,4.7,,,3.1,0.1375,0.055,,1.0,labeled,nutrition_ready
+PackSense India,8901648921424,Live Lite Low Fat Milk,Mother Dairy,packaged_product,per_100ml,47.0,1.5,,5.0,,,,3.3,,,,,not_labeled,nutrition_ready
+PackSense India,8901648923138,Mother Dairy Super-T Milk,Mother Dairy,packaged_product,per_100ml,59.0,3.1,2.2,4.8,4.8,,,3.1,0.1375,0.055,,1.0,labeled,nutrition_ready
+PackSense India,8901689031014,Guava Crush,Mala's,packaged_product,per_100ml,280.44,0.0,0.0,62.42,59.16,,,0.19,0.074825,0.02993,,4.0,labeled,nutrition_ready
+PackSense India,8901709011552,Priya Refined Sunflower Oil,Priya,packaged_product,per_100ml,900.0,100.0,12.0,0.0,0.0,,,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8901725001230,Sunfeast mango smoothie btl,Sunfeast,packaged_product,per_100ml,83.0,1.0,0.7,17.4,17.0,,,1.0,0.1016,0.04064,,4.0,labeled,nutrition_ready
+PackSense India,8901725006594,B Natural select coconut water 200ml pet,B Natural Select,packaged_product,per_100ml,21.0,0.0,,5.3,5.3,,,0.0,,,,4.0,labeled,nutrition_ready
+PackSense India,8901725008307,B Natural Select Tender Coconut Water,B Natural,packaged_product,per_100ml,21.0,0.0,,5.2,5.2,,,0.0,0.075,0.02,,,not_labeled,nutrition_ready
+PackSense India,8901725100025,B Natural Mixed fruit 1ltr tpk,ITC Limied,packaged_product,per_100ml,48.0,0.0,,12.36,11.64,,0.72,0.1,0.003,0.0012,,4.0,labeled,nutrition_ready
+PackSense India,8901725100063,B Natural apple juice 1ltr tpk,ITC,packaged_product,per_100ml,49.0,0.0,0.0,12.64,11.9,,0.74,0.0,0.01225,0.0049,,4.0,labeled,nutrition_ready
+PackSense India,8901725100117,B Natural Guava Juice 1ltr,,packaged_product,per_100ml,52.0,0.0,0.0,13.2,10.6,,,0.1,5.0,2.0,,4.0,labeled,nutrition_ready
+PackSense India,8901764011252,Coca cola Original Taste 300ml can,Coca-Cola,packaged_product,per_100ml,44.0,0.0,0.0,10.9,10.6,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8901764012471,Coke,Coca-Cola,packaged_product,per_100ml,41.0,0.0,,10.9,10.6,,,0.0,0.02125,0.0085,,4.0,labeled,nutrition_ready
+PackSense India,8901764012501,Coke Brand Coca Cola 2ltr,Coca cola,packaged_product,per_100ml,44.0,0.0,0.0,10.9,10.6,,0.0,0.0,0.02125,0.0085,,4.0,labeled,nutrition_ready
+PackSense India,8901764012808,Coca-Cola 1.25L,The Coca-Cola Company,packaged_product,per_100ml,52.0,44.0,12.0,,11.0,,45.0,54.0,62.5,25.0,,4.0,labeled,nutrition_ready
+PackSense India,8901764022272,Fanta Orange Flv 750ml,The Coca-cola company,packaged_product,per_100ml,52.0,0.0,0.0,13.0,13.0,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8901764022401,Fanta Orange Flv 2L,Coca-Cola Company,packaged_product,per_100ml,56.0,0.0,,14.0,13.7,,,0.0,0.05575,0.0223,,4.0,labeled,nutrition_ready
+PackSense India,8901764032707,Sprite,Coca Cola,packaged_product,per_100ml,40.0,0.0,,10.0,9.8,,,0.0,0.035,0.014,,4.0,labeled,nutrition_ready
+PackSense India,8901764032905,Sprite,"Coca cola, Sprite",packaged_product,per_100ml,40.0,0.0,0.0,10.0,9.8,,,0.0,0.035,0.014,,4.0,labeled,nutrition_ready
+PackSense India,8901764041259,Thums Up 300ml can,Coca Cola,packaged_product,per_100ml,42.5,0.0,0.0,10.5,10.5,,0.0,0.0,0.00125,0.0005,,4.0,labeled,nutrition_ready
+PackSense India,8901764042270,Thumbs Up 750ml,Coca Cola Company,packaged_product,per_100ml,36.0,0.0,0.0,9.0,9.0,,,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8901764042508,Coke Brand Thumbs up 2ltr,coca cola,packaged_product,per_100ml,40.0,0.0,0.0,10.0,10.0,,,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8901764042904,Thumsup,Coca-Cola,packaged_product,per_100ml,39.0,0.0,0.0,9.7,9.5,,0.0,0.0,0.055,0.022,,,not_labeled,nutrition_ready
+PackSense India,8901764051128,Gluco Charge,Limca,packaged_product,per_100ml,30.0,0.0,0.0,7.6,7.4,,0.0,0.0,0.1425,0.057,,4.0,labeled,nutrition_ready
+PackSense India,8901764052279,Limca lime lemon drink 750ml,Coca-Cola,packaged_product,per_100ml,44.0,0.0,0.0,11.1,10.7,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8901764052910,Limca,Pepsi,packaged_product,per_100ml,100.0,0.0,0.0,25.0,25.0,,0.0,0.0,0.125,0.05,,4.0,labeled,nutrition_ready
+PackSense India,8901764112706,Coca Cola Zero,Coca Cola,packaged_product,per_100ml,0.3,0.0,0.0,0.0,0.0,,0.0,0.0,0.00625,0.0025,,4.0,labeled,nutrition_ready
+PackSense India,8901764122613,Minute maid gritty guava,Minutes Maid Gritty Guava,packaged_product,per_100ml,48.0,0.0,,12.1,12.1,,,0.0,0.03125,0.0125,,,not_labeled,nutrition_ready
+PackSense India,8901764175015,Maaza,Coca-Cola,packaged_product,per_100ml,48.0,0.0,0.0,12.0,11.84,,,0.0,0.0452,0.01808,,4.0,labeled,nutrition_ready
+PackSense India,8901764175091,Fruit drink,Maaza,packaged_product,per_100ml,44.0,0.0,,11.0,10.7,,,0.0,0.0221,0.00884,,4.0,labeled,nutrition_ready
+PackSense India,8901764311253,Sprite Zero Sugar Lemon-Lime Flavoured,Sprite,packaged_product,per_100ml,0.0,0.0,,0.0,0.0,,,0.0,0.0065,0.0026,,4.0,labeled,nutrition_ready
+PackSense India,8901764362804,Pulpy Orange,Minute Maid,packaged_product,per_100ml,52.0,0.0,0.0,13.1,12.7,,0.0,0.0,0.024,0.0096,,4.0,labeled,nutrition_ready
+PackSense India,8901764692017,Carbonate Water,Sprite,packaged_product,per_100ml,50.0,0.0,,12.4,12.4,,,0.0,,,,4.0,labeled,nutrition_ready
+PackSense India,8901826601100,Verka Gold,Verka,packaged_product,per_100ml,86.8,6.0,3.9,5.0,5.0,,0.0,3.2,0.14625,0.0585,,1.0,labeled,nutrition_ready
+PackSense India,8901888000347,Cranberry Juice By Real,Real,packaged_product,per_100ml,57.0,0.0,,14.3,14.3,,,0.1,0.01375,0.0055,,4.0,labeled,nutrition_ready
+PackSense India,8901888002563,Grape,Real,packaged_product,per_100ml,60.0,0.0,,15.0,15.0,,,0.1,0.0025,0.001,,4.0,labeled,nutrition_ready
+PackSense India,8901888005397,Real active 100% orange juice,"Dabur, Real",packaged_product,per_100ml,44.0,0.0,,11.0,11.0,,,0.0,0.01875,0.0075,,4.0,labeled,nutrition_ready
+PackSense India,8901888005410,Real activ 100% mixed fruit juice,"Real,Dabur",packaged_product,per_100ml,47.5,0.0,0.0,11.7,11.4,,,0.0,0.00375,0.0015,,4.0,labeled,nutrition_ready
+PackSense India,8901888005748,Real Masala Mixed Fruit Juice,Real,packaged_product,per_100ml,49.0,0.0,0.0,12.2,12.2,,,0.0,0.275,0.11,,4.0,labeled,nutrition_ready
+PackSense India,8901888030351,Pineapple,Real,packaged_product,per_100ml,34.0,0.0,0.0,8.533333333,8.333333333,,,,0.008666666667,0.003466666667,,,not_labeled,nutrition_ready
+PackSense India,8901888040350,Real fruit power mixed fruit 1ktr tpk,,packaged_product,per_100ml,52.0,0.0,0.0,13.4,13.1,,0.0,0.2,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8902080000333,8902080000333,Pepsi,packaged_product,per_100ml,0.0,0.0,,0.0,,,,0.0,0.015,0.006,,4.0,labeled,nutrition_ready
+PackSense India,8902080000425,Nimbooz,7up,packaged_product,per_100ml,42.0,0.0,0.0,10.6,10.6,,,,0.1625,0.065,,,not_labeled,nutrition_ready
+PackSense India,8902080000586,Ice Tea Lemon Flavour,Lipton,packaged_product,per_100ml,18.0,0.0,,4.6,4.5,,,0.0,0.0275,0.011,,4.0,labeled,nutrition_ready
+PackSense India,8902080001170,Mirinda,Pepsico,packaged_product,per_100ml,55.0,0.0,0.0,13.8,13.8,,,0.0,0.015,0.006,,4.0,labeled,nutrition_ready
+PackSense India,8902080002030,Tropicana Apple Delight juice,Trooicana,packaged_product,per_100ml,42.0,0.0,0.0,10.4,10.0,,0.0,0.0,0.009,0.0036,,4.0,labeled,nutrition_ready
+PackSense India,8902080002290,7up,PepsiCo,packaged_product,per_100ml,1.2,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8902080002344,Gatorade zero sugar lemon lime,Gatorade,packaged_product,per_100ml,1.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8902080002368,Gatorade 250 ml,Gatorade,packaged_product,per_100ml,1.0,0.0,,0.0,,,,0.0,0.115,0.046,,,not_labeled,nutrition_ready
+PackSense India,8902080002733,Tropicana Fruitz Mixed Fruit Magic,Tropicana,packaged_product,per_100ml,48.0,0.0,0.0,12.0,11.0,,,0.0,0.095,0.038,,4.0,labeled,nutrition_ready
+PackSense India,8902080013258,mango delight,Tropicana,packaged_product,per_100ml,61.0,0.0,0.0,15.0,15.0,,0.0,0.2,0.005,0.002,,4.0,labeled,nutrition_ready
+PackSense India,8902080100637,Sting Energy Classic Kick,"Pepsico, Sting",packaged_product,per_100ml,26.0,0.0,,6.5,,,,0.0,0.0875,0.035,,4.0,labeled,nutrition_ready
+PackSense India,8902080204021,Mirinda,"Mirinda, PepsiCo Inc.",packaged_product,per_100ml,55.0,0.0,0.0,13.8,13.8,,,0.0,0.015,0.006,,4.0,labeled,nutrition_ready
+PackSense India,8902080364053,Mountain Dew,Pepsico,packaged_product,per_100ml,49.0,0.0,,12.3,,,,0.0,0.02,0.008,,4.0,labeled,nutrition_ready
+PackSense India,8902080404094,Mango Slice,PepsiCo,packaged_product,per_100ml,64.0,0.0,0.0,15.9,15.5,,0.0,0.0,0.023,0.0092,,4.0,labeled,nutrition_ready
+PackSense India,8902080404575,Mango Slice 1.75ltr,PepsiCo Inc.,packaged_product,per_100ml,64.0,0.0,0.0,15.9,15.5,,0.0,0.0,0.02286,0.009144,,4.0,labeled,nutrition_ready
+PackSense India,8902579000370,Frooti mango drink,parle Agro,packaged_product,per_100ml,63.0,0.0,0.0,15.7,15.6,,,0.0,0.06,0.024,,4.0,labeled,nutrition_ready
+PackSense India,8902579001360,Frooti 125ml,Frooti,packaged_product,per_100ml,63.2,0.0,0.0,15.84,15.6,,,0.0,0.0484,0.01936,,4.0,labeled,nutrition_ready
+PackSense India,8902579002299,Smoodh chocolate,Parle Agro,packaged_product,per_100ml,83.8,1.8,1.2,14.6,13.7,,,2.3,0.1695,0.0678,,4.0,labeled,nutrition_ready
+PackSense India,8902579003302,Smoodh Lassi,Smoodh,packaged_product,per_100ml,83.2,1.6,1.0,15.6,13.4,,,1.6,0.18375,0.0735,,4.0,labeled,nutrition_ready
+PackSense India,8902579003616,Chocolate Milk,Smoodh,packaged_product,per_100ml,81.8,1.8,1.2,14.2,13.7,,,2.2,0.17525,0.0701,,,not_labeled,nutrition_ready
+PackSense India,8902579130015,Appy Juice Packet,Parle Agro,packaged_product,per_100ml,63.45602294,0.0,0.0,15.9,15.85,,,0.0,0.0475,0.019,,4.0,labeled,nutrition_ready
+PackSense India,8902579203016,Packaged Drinking Water,"Bailey,Parle Agro",packaged_product,per_100ml,0.0,0.0,,0.0,0.0,,,0.0,0.00125,0.0005,,1.0,labeled,nutrition_ready
+PackSense India,8902979001724,Cavins Masala Chaasa 180 ml,Cavin's,packaged_product,per_100ml,21.27777778,1.388888889,0.9444444444,1.444444444,1.166666667,,0.18648,0.7222222222,0.71995,0.28798,,4.0,labeled,nutrition_ready
+PackSense India,8902979005623,Cavins Rabdi Milkshake 170ml,Cavin's,packaged_product,per_100ml,241.5,,,,,,,,,,,4.0,labeled,nutrition_ready
+PackSense India,8902979010559,Belgian Chocolate Milkshake,Cavin's,packaged_product,per_100ml,172.6,4.6,2.9,27.0,25.1,,,5.8,0.4025,0.161,,4.0,labeled,nutrition_ready
+PackSense India,8902979050883,Cavin's Vanilla Milkshake 180ml,CavinKare,packaged_product,per_100ml,108.65,4.1,2.73,15.0,14.8,,,3.0,0.199625,0.07985,,4.0,labeled,nutrition_ready
+PackSense India,8902979050913,Covins chocolate milkshake 180ml,Cavins,packaged_product,per_100ml,101.2,2.8,1.8,16.4,16.2,,,2.6,0.2325,0.093,,4.0,labeled,nutrition_ready
+PackSense India,8903754000086,Tata Copper+,Tata,packaged_product,per_100ml,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.00075,0.0003,,3.0,labeled,nutrition_ready
+PackSense India,8903754000826,Grand Cold Coffee,Tata,packaged_product,per_100ml,154.0,4.7,3.5,22.5,19.6,,,5.4,0.3925,0.157,,4.0,labeled,nutrition_ready
+PackSense India,8903754393058,Lychee Zap,Tata Gluco+,packaged_product,per_100ml,42.0,0.0,0.000667,10.5,10.5,,0.003335,0.0,0.095,0.038,,4.0,labeled,nutrition_ready
+PackSense India,8904011302837,Delite,Aavin,packaged_product,per_100ml,63.0,3.5,2.3,4.7,4.7,,0.0,3.2,0.0,0.0,,1.0,labeled,nutrition_ready
+PackSense India,8904011505726,Ragi Puttupodi,Double Horse,packaged_product,per_100ml,400.0,2.222222222,0.0,84.44444444,,,4.444444444,6.666666667,0.02222222222,0.008888888889,,,not_labeled,nutrition_ready
+PackSense India,8904025407504,Chitale Coffee,Chitale,packaged_product,per_100ml,107.5,3.1,2.2,16.8,14.5,,0.0,3.1,0.148,0.0592,,4.0,labeled,nutrition_ready
+PackSense India,8904043906928,Tata Simply Better Cold Pressed Groundnut Oil,"Simply Better, Tata",packaged_product,per_100ml,898.0,99.8,20.9,0.0,0.0,,,0.0,0.00125,0.0005,,,not_labeled,nutrition_ready
+PackSense India,8904052566069,Vanilla ice cream,Dinshaw,packaged_product,per_100ml,198.1,,,,,,,,,,,4.0,labeled,nutrition_ready
+PackSense India,8904057300415,Arun Icecreams Bites (Choco & Toffee Flavored Ice Cream),"Arun Icecreams, Hatsun Agro Product Ltd.",packaged_product,per_100ml,270.0,19.09090909,14.54545455,21.81818182,21.81818182,,0.0,2.727272727,0.1022727273,0.04090909091,,4.0,labeled,nutrition_ready
+PackSense India,8904057300453,Arun Icecreams Double Chocolate Crunch,Arun Icecreams,packaged_product,per_100ml,312.5,20.375,11.25,27.75,25.875,,1.875,4.375,0.095,0.038,,4.0,labeled,nutrition_ready
+PackSense India,8904057302570,Ice Cream Sandwich,Arun,packaged_product,per_100ml,338.3333333,16.66666667,10.0,42.33333333,41.33333333,,1.0,4.833333333,0.23,0.092,,,not_labeled,nutrition_ready
+PackSense India,8904057302686,Arun Icecreams Cotton Candy Bites,Arun Icecreams,packaged_product,per_100ml,241.8181818,16.36363636,12.72727273,20.90909091,20.90909091,,0.0,2.727272727,0.1159090909,0.04636363636,,4.0,labeled,nutrition_ready
+PackSense India,8904057395770,Full Cream Milk,"Arokya, Hatsun Agro Product Limited (HAP)",packaged_product,per_100ml,85.0,6.0,3.5,4.7,4.7,,0.0,3.2,0.1125,0.045,,1.0,labeled,nutrition_ready
+PackSense India,8904057396531,Hatsun Yoghurt Shake Strawberry,Hatsun,packaged_product,per_100ml,112.5714286,2.0,1.6,20.51428571,20.51428571,,0.0,3.2,0.1125714286,0.04502857143,,,not_labeled,nutrition_ready
+PackSense India,8904057397651,Standardized Milk,Arokya,packaged_product,per_100ml,99.0,6.3,4.2,6.3,5.98009,,0.0,4.2,0.14,0.056,,1.0,labeled,nutrition_ready
+PackSense India,8904083300953,MilkyMist Strawberry Milk Shake,Milky Mist,packaged_product,per_100ml,117.0,4.0,2.5,17.1,17.1,,,3.1,0.125,0.05,,4.0,labeled,nutrition_ready
+PackSense India,8904083301394,MilkyMist Double Toned Milk,MilkyMist,packaged_product,per_100ml,45.3,1.3,0.9,5.2,5.2,,0.0,3.2,0.12225,0.0489,,1.0,labeled,nutrition_ready
+PackSense India,8904083323297,Milky Mist Lactose Free High Protein Milk,Milky Mist,packaged_product,per_100ml,70.4,1.28,0.784,4.72,4.72,,,10.0,0.1016,0.04064,,,not_labeled,nutrition_ready
+PackSense India,8904089310444,Ice Cream,Havmor,packaged_product,per_100ml,213.76,9.92,6.08,28.24,27.2,,,2.88,0.227,0.0908,,,not_labeled,nutrition_ready
+PackSense India,8904089325141,Ice Cream Sandwich,Havmor,packaged_product,per_100ml,190.4444444,6.0,3.666666667,30.66666667,16.88888889,,,3.444444444,0.2797222222,0.1118888889,,,not_labeled,nutrition_ready
+PackSense India,8904089325486,‹user› ice cream,havmor,packaged_product,per_100ml,124.08,6.32,3.6,14.08,13.2,,,2.72,0.1362,0.05448,,4.0,labeled,nutrition_ready
+PackSense India,8904089325998,Nutty Belgian Dark Chocolate Icecream,Havmor,packaged_product,per_100ml,200.6,9.8,5.6,24.1,20.0,,0.0,4.0,0.091,0.0364,,4.0,labeled,nutrition_ready
+PackSense India,8904089326605,Blockbuster Wild Berries,Havmor,packaged_product,per_100ml,253.125,16.625,12.25,23.25,22.5,,,2.625,0.1028125,0.041125,,,not_labeled,nutrition_ready
+PackSense India,8904089328562,Nutty Dark Chocolate Ice Cream,Lottie,packaged_product,per_100ml,163.2727273,8.0,4.545454545,19.54545455,16.18181818,,,3.272727273,0.07363636364,0.02945454545,,,not_labeled,nutrition_ready
+PackSense India,8904089927383,Vanilla Milk,Heritage,packaged_product,per_100ml,84.0,1.5,1.0,14.3,9.5,,,3.3,0.1,0.04,,4.0,labeled,nutrition_ready
+PackSense India,8904089974844,Heritage Milk Shake,Heritage,packaged_product,per_100ml,101.5,3.5,2.1,14.1,8.5,,0.0,3.4,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8904089974981,Butterscotch Crunch,Heritage,packaged_product,per_100ml,315.2,18.9,7.8,32.7,22.8,,,3.5,0.2,0.08,,4.0,labeled,nutrition_ready
+PackSense India,8904132918351,Get real Coconut Oil,Get Real,packaged_product,per_100ml,900.0,100.0,90.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8904132952621,Lemon Flavoured 2ltr,Campa,packaged_product,per_100ml,46.0,0.0,0.0,11.5,11.5,,0.0,0.0,0.0125,0.005,,4.0,labeled,nutrition_ready
+PackSense India,8904132953437,Campa lemon flv can,,packaged_product,per_100ml,46.0,0.0,,11.5,11.5,,,0.0,,,,4.0,labeled,nutrition_ready
+PackSense India,8904132975408,campa cola,Campa,packaged_product,per_100ml,42.0,0.0,0.0,10.6,10.6,,,0.0,0.025,0.01,,4.0,labeled,nutrition_ready
+PackSense India,8904132975507,Campa Orange Flavour,Campa,packaged_product,per_100ml,48.0,0.0,,12.0,12.0,,,0.0,0.05,0.02,,4.0,labeled,nutrition_ready
+PackSense India,8904156100411,Vanilla Ice cream,Ideal,packaged_product,per_100ml,107.1,5.4,4.2,12.4,,,,2.2,70.75,28.3,,4.0,labeled,nutrition_ready
+PackSense India,8904256728256,Pure Cow Ghee,Fresho,packaged_product,per_100ml,897.0,99.7,66.1,0.0,0.0,,,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8904258700243,Raw Valencia Orange Juice 250ml Imp,RAW Pressery,packaged_product,per_100ml,23.0,0.02,,5.375,4.38,,0.07,0.32,0.00525,0.0021,,,not_labeled,nutrition_ready
+PackSense India,8904258700465,Raw Pressery Valencia Orange,Raw Pressery,packaged_product,per_100ml,46.0,0.04,,10.75,8.76,,,0.64,0.0105,0.0042,,4.0,labeled,nutrition_ready
+PackSense India,8904258701318,Grapefruit Juice,Raw,packaged_product,per_100ml,37.68,0.0,,8.9,6.67,,0.55,0.52,0.000775,0.00031,,,not_labeled,nutrition_ready
+PackSense India,8904258701707,Coconut Water,RAW Pressery,packaged_product,per_100ml,24.78,0.18,0.0,5.6,4.4,,0.85,0.19,0.0,0.0,,1.0,labeled,nutrition_ready
+PackSense India,8904258701974,protien milkshake,RAW,packaged_product,per_100ml,84.8,0.66,0.425,12.135,7.68,,3.65,9.0,0.1005,0.0402,,4.0,labeled,nutrition_ready
+PackSense India,8904258702100,RAW-P MIXED FRUIT 200ML,Raw Pressery,packaged_product,per_100ml,64.26,0.2,0.0495,15.18,14.5,,1.4,0.48,0.0375,0.015,,1.0,labeled,nutrition_ready
+PackSense India,8904258702278,Raw Mango,raw pressery,packaged_product,per_100ml,41.5,0.0,0.0,10.43,8.69,,0.91,0.45,0.002625,0.00105,,4.0,labeled,nutrition_ready
+PackSense India,8904258703077,Raw Pressery Protein Milkshake Choco Mint,Raw Pressery,packaged_product,per_100ml,86.1025641,0.3076923077,0.2051282051,12.25641026,7.846153846,,4.41025641,9.025641026,0.1026923077,0.04107692308,,4.0,labeled,nutrition_ready
+PackSense India,8904258703848,Coconut Water,Raw Pressery,packaged_product,per_100ml,24.78,0.18,,5.6,4.4,,0.85,0.19,0.02875,0.0115,,1.0,labeled,nutrition_ready
+PackSense India,8904258704357,POP! Citrus Burst,RAW Pressery,packaged_product,per_100ml,11.4,0.0,,2.06,,,2.0,0.0,0.007125,0.00285,,,not_labeled,nutrition_ready
+PackSense India,8904272600130,Storia Badam Shake 180ml pet,Storia,packaged_product,per_100ml,107.6,4.0,2.4,15.4,9.8,,,2.5,,,,4.0,labeled,nutrition_ready
+PackSense India,8904272600543,Storia pomegranate 180ml pet,Storia,packaged_product,per_100ml,45.0,0.0,0.0,11.2,11.2,,0.0,0.0,0.15,0.06,,3.0,labeled,nutrition_ready
+PackSense India,8904272600895,Storia Pomegranate 750ml,storia,packaged_product,per_100ml,46.0,0.0,0.0,11.4,11.4,,,0.0,0.125,0.05,,4.0,labeled,nutrition_ready
+PackSense India,8904284201288,Sweet Lassi,Dilicia,packaged_product,per_100ml,106.8,2.0,1.2,19.8,,,,2.4,0.097,0.0388,,4.0,labeled,nutrition_ready
+PackSense India,8904304365730,coolberg high on strawberry,coolberg,packaged_product,per_100ml,34.39,0.0,,8.6,7.93,,,0.0,0.006725,0.00269,,4.0,labeled,nutrition_ready
+PackSense India,8904304365853,CRANBERRY BEER (Non-alcoholic),coolberg,packaged_product,per_100ml,33.84,0.0,0.0,8.46,7.85,,,0.0,0.00625,0.0025,,4.0,labeled,nutrition_ready
+PackSense India,8904315100894,Almond beverage,Urban platter,packaged_product,per_100ml,25.0,1.88,0.0,0.76,0.0,,0.28,0.92,0.0875,0.035,,,not_labeled,nutrition_ready
+PackSense India,8904335604129,Double Chocolate Protein Shake,Yoga Bar,packaged_product,per_100ml,88.0,0.48,0.32,10.52,5.32,,,10.4,0.125,0.05,,,not_labeled,nutrition_ready
+PackSense India,8904342400134,Cow Ghee,Aabad,packaged_product,per_100ml,897.0,99.7,63.4,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8904405987985,Elvish,Elvish,packaged_product,per_100ml,51.2,0.0,,12.8,12.8,,,0.0,0.0565,0.0226,,4.0,labeled,nutrition_ready
+PackSense India,8904406097256,Mango Ice Cream,Get-A-Way,packaged_product,per_100ml,109.84,4.1,2.75,10.8,6.36,,1.4,7.0,,,,4.0,labeled,nutrition_ready
+PackSense India,8904406102127,Belgian Chocolate Ice Cream,Get-a-way,packaged_product,per_100ml,106.9,5.25,3.6,8.3,3.18,,1.3,8.0,0.097,0.0388,,,not_labeled,nutrition_ready
+PackSense India,8904406102226,Chocolate brownie fudge,Get-A-Way,packaged_product,per_100ml,116.5,5.3,2.9,8.3,5.8,,1.3,9.0,0.12925,0.0413,,4.0,labeled,nutrition_ready
+PackSense India,8904406390623,Oat Drink,AltCo,packaged_product,per_100ml,67.0,3.0,0.3,9.3,9.3,,,0.7,0.16275,0.0651,,4.0,labeled,nutrition_ready
+PackSense India,8905694508257,A2 Buffalo Milk,Sid’s Farm,packaged_product,per_100ml,89.3,6.0,4.1,5.1,4.9,,0.0,3.7,0.1,0.04,,1.0,labeled,nutrition_ready
+PackSense India,8906000379134,Orange,Fanta,packaged_product,per_100ml,56.0,0.0,0.0,14.0,13.7,,,0.0,0.05575,0.0223,,4.0,labeled,nutrition_ready
+PackSense India,8906001021087,Cow Milk - Gold,Gowardhan,packaged_product,per_100ml,60.0,3.2,2.0,4.8,,,,2.9,0.125,0.05,,,not_labeled,nutrition_ready
+PackSense India,8906001028444,Go Supremo Cow's Milk,Go,packaged_product,per_100ml,62.0,3.2,1.9,4.9,4.93,,0.0,2.85,0.11,0.0432,,1.0,labeled,nutrition_ready
+PackSense India,8906001028772,Classic cold Coffee,Avvatar,packaged_product,per_100ml,59.8,1.56,1.0,6.2,4.28,,1.92,6.2,0.175,0.07,,4.0,labeled,nutrition_ready
+PackSense India,8906003950163,orange squash,new lalli's,packaged_product,per_100ml,170.6,1.0,0.01,42.25,40.7,,,0.4,,,,4.0,labeled,nutrition_ready
+PackSense India,8906004620751,Refined Ricebran Oil,Dhara Life,packaged_product,per_100ml,900.0,100.0,23.76,0.0,0.0,,0.0,,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8906005500397,Bikaji aloo bhujia 1kg,Bikaji,packaged_product,per_100ml,580.0,40.0,17.5,42.5,2.5,,5.0,10.0,2.68125,1.0725,,4.0,labeled,nutrition_ready
+PackSense India,8906005501790,Lite Jhalmuri,Bikaji,packaged_product,per_100ml,535.0,30.0,5.0,60.0,5.0,,5.0,5.0,1.775,0.71,,,not_labeled,nutrition_ready
+PackSense India,8906006854178,Bavarian Chocolate Mega Saver Pack,Baskin Robbins,packaged_product,per_100ml,264.4,14.2,7.7,29.4,20.5,,,4.8,0.12675,0.0507,,4.0,labeled,nutrition_ready
+PackSense India,8906006855601,Ice Cream,Baskin Robbins,packaged_product,per_100ml,174.9714286,7.085714286,3.657142857,25.31428571,21.02857143,,0.05714285714,2.342857143,0.06414285714,0.02565714286,,,not_labeled,nutrition_ready
+PackSense India,8906007280037,Fortune Soya Health Refined Oil,Fortune,packaged_product,per_100ml,900.0,100.0,21.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906007280693,Rice Bran Oil,Fortune,packaged_product,per_100ml,900.0,100.0,31.0,0.0,0.0,,,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906007280945,Mustard Oil,Fortune,packaged_product,per_100ml,900.0,100.0,12.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906007280969,Fortune Premium Kachi Ghani Pure Mustard Oil,"AWL Agri Business Limited, Adani Wilmar Limited, Fortune",packaged_product,per_100ml,900.0,100.0,12.0,0.0,0.0,,7.272727273,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906007286978,Refined Sunflower Oil,Aadhar,packaged_product,per_100ml,900.0,100.0,17.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906008811933,Fortune Xpert,Fortune,packaged_product,per_100ml,888.3,98.6655,13.83593,0.0,0.0,,0.0,0.07245,0.003381,0.0016442,,4.0,labeled,nutrition_ready
+PackSense India,8906008818611,Soya health refined soyabean oil,Fortune,packaged_product,per_100ml,900.0,100.0,17.0,0.0,0.0,,0.0,0.0,0.0,0.00056,,2.0,labeled,nutrition_ready
+PackSense India,8906009440569,Saras Chhach,Saras,packaged_product,per_100ml,31.0,1.5,0.8,2.1,2.1,,,2.4,0.075,0.03,,,not_labeled,nutrition_ready
+PackSense India,8906009501017,Full cream milk,Chitale,packaged_product,per_100ml,93.6,6.4,4.7,5.2,4.8,,0.0,3.8,0.03675,0.0147,,1.0,labeled,nutrition_ready
+PackSense India,8906009501031,Pasteurised Cow Milk,Chitale,packaged_product,per_100ml,69.0,3.8,2.7,5.1,4.7,,0.0,3.6,0.03775,0.0151,,1.0,labeled,nutrition_ready
+PackSense India,8906009504131,Ghee,Chitale,packaged_product,per_100ml,815.3,90.5,64.0,0.1,0.0,,0.5,0.1,0.014,0.0056,,,not_labeled,nutrition_ready
+PackSense India,8906009537276,Strawberry Flavoured Double Toned Milk,Max Protien Berry Blush,packaged_product,per_100ml,88.92,2.0,1.44,6.24,0.36,,3.56,10.56,0.2326,0.09304,,,not_labeled,nutrition_ready
+PackSense India,8906010770662,Jayanti Orange,Jayanti,packaged_product,per_100ml,52.76,0.0,,13.19,11.08,,,0.0,0.0328,0.01312,,4.0,labeled,nutrition_ready
+PackSense India,8906010913885,Vanilla & Choco Brownie,Ob & Gob Ice Cream,packaged_product,per_100ml,191.31,8.6,3.87,25.595,21.68,,,2.855,0.17865,0.07146,,,not_labeled,nutrition_ready
+PackSense India,8906010913915,Mango & Choco Crunch Ice Cream,Dairy Classic,packaged_product,per_100ml,188.97,8.325,3.715,25.79,21.695,,,2.73,0.179875,0.07195,,,not_labeled,nutrition_ready
+PackSense India,8906016410029,Godrej Jersey Full Cream Milk,"Godrej, Jersey",packaged_product,per_100ml,88.0,6.0,4.1,5.3,5.3,,,3.2,0.105,0.042,,1.0,labeled,nutrition_ready
+PackSense India,8906016415178,Godrej My Farm Cow Milk,Godrej My Farm,packaged_product,per_100ml,61.9,3.5,2.7,4.7,4.7,,0.0,2.9,0.09975,0.0399,,1.0,labeled,nutrition_ready
+PackSense India,8906017290774,Soda,Bisleri,packaged_product,per_100ml,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0025,0.001,,4.0,labeled,nutrition_ready
+PackSense India,8906017291368,Pop,Bisleri,packaged_product,per_100ml,47.0,0.0,,11.8,11.5,,,0.0,0.00975,0.0039,,4.0,labeled,nutrition_ready
+PackSense India,8906017815038,DESI GHEE,MADHUSUDAN,packaged_product,per_100ml,897.0,99.7,61.5,0.0,0.0,,,0.0,0.00525,0.0021,,2.0,labeled,nutrition_ready
+PackSense India,8906019270002,Yakult,Yakult,packaged_product,per_100ml,36.92307692,0.0,,7.692307692,6.153846154,,,1.230769231,0.04807692308,0.01923076923,,4.0,labeled,nutrition_ready
+PackSense India,8906019270019,Yakult,Yakult,packaged_product,per_100ml,50.0,0.1,0.0,11.5,10.5,,,0.8,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8906019270026,Yakult Lite Mango,Yakult,packaged_product,per_100ml,36.92307692,0.1538461538,,7.692307692,6.153846154,,,1.230769231,0.04807692308,0.01923076923,,4.0,labeled,nutrition_ready
+PackSense India,8906020580350,iD Fresh Frozen Pineapple Pulp,iD,packaged_product,per_100ml,137.16,,,33.69,21.5,,1.24,0.6,0.003375,0.00135,,3.0,labeled,nutrition_ready
+PackSense India,8906022212037,Supreme Refined Oil,Supreme,packaged_product,per_100ml,884.0,100.0,26.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906023414805,Caremel Butterscotch,Cream Bell,packaged_product,per_100ml,219.8,9.3,4.6,29.8,22.4,,,4.0,,,,4.0,labeled,nutrition_ready
+PackSense India,8906023416656,Kesar Badam Flavoured Milk,Creambell,packaged_product,per_100ml,82.0,2.0,1.2,12.0,12.4,,,3.3,0.125,0.05,,4.0,labeled,nutrition_ready
+PackSense India,8906023797120,Sunflower oil,Gold Drop,packaged_product,per_100ml,901.0,100.0,11.1,0.0,0.0,,0.0,0.25,0.025,0.01,,2.0,labeled,nutrition_ready
+PackSense India,8906024480311,toned milk,Dodla,packaged_product,per_100ml,59.0,3.0,1.8,4.8,4.8,,0.0,3.1,0.1,0.04,,1.0,labeled,nutrition_ready
+PackSense India,8906024480380,Toned Milk,Dodla,packaged_product,per_100ml,59.0,3.0,1.8,4.8,4.8,,,3.1,0.1,0.04,,1.0,labeled,nutrition_ready
+PackSense India,8906024484142,badam flavored milk,DODLA,packaged_product,per_100ml,81.0,1.5,0.9,13.6,13.6,,0.0,3.3,0.1,0.04,,4.0,labeled,nutrition_ready
+PackSense India,8906026600052,Fruit drink,Rio,packaged_product,per_100ml,40.0,0.0,0.0,10.0,10.0,,0.0,0.0,0.0,0.0145,,4.0,labeled,nutrition_ready
+PackSense India,8906026600465,Acai vibe,rio,packaged_product,per_100ml,40.0,0.0,0.0,10.0,10.0,,,0.0,36.25,14.5,,4.0,labeled,nutrition_ready
+PackSense India,8906031934241,Classic Cold Coffee,Levista,packaged_product,per_100ml,84.09090909,2.409090909,0.9090909091,11.40909091,11.31818182,,,4.181818182,0.15,0.06,,,not_labeled,nutrition_ready
+PackSense India,8906035030017,Refined Palmolein Oil,First Klass,packaged_product,per_100ml,900.0,100.0,47.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906035030222,Freedom Refined Sunflower Oil,Freedom,packaged_product,per_100ml,900.0,99.99,15.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906035030567,Freedom Refined Sunflower Oil,Freedom,packaged_product,per_100ml,900.0,99.99,15.0,0.0,,,,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906036670878,Pure Ghee,Nandini,packaged_product,per_100ml,897.0,99.7,70.0,0.0,0.0,,,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906036672995,Slim UHT Sterilised Skimmed Milk,Nandini,packaged_product,per_100ml,39.0,0.5,0.33,5.1,5.1,,,3.5,0.125,0.05,,,not_labeled,nutrition_ready
+PackSense India,8906036674173,Nandini Creamy delight,Nandini,packaged_product,per_100ml,246.0,25.0,16.0,3.3,0.0,,1.39,2.0,0.0,0.0,,1.0,labeled,nutrition_ready
+PackSense India,8906041150501,Pasteurised Buttermilk,Katraj Dairy,packaged_product,per_100ml,,,,,,,,1.36,0.22355,0.08942,,1.0,labeled,nutrition_ready
+PackSense India,8906044996137,Sip N Chew Litchi Fruit Drink with Nata De Coco,Coco Fruit,packaged_product,per_100ml,30.45333333,0.0,,7.493333333,7.32,,,0.12,0.04908333333,0.01963333333,,,not_labeled,nutrition_ready
+PackSense India,8906047521558,Disano Olive Oil,Disano,packaged_product,per_100ml,900.0,100.0,15.0,0.0,,,,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8906051562837,Flexi creame analogue,Flexi,packaged_product,per_100ml,248.0,25.0,0.68,3.47,1.46,,,1.2,0.233,0.0932,,4.0,labeled,nutrition_ready
+PackSense India,8906059637285,Turbo Protein Milkshake,Epigamia,packaged_product,per_100ml,55.2,0.08,0.0,3.6,3.6,,,10.0,0.21,0.0712,,,not_labeled,nutrition_ready
+PackSense India,8906059637452,Turbo+ 30gr Protein Shake,Epigamia,packaged_product,per_100ml,65.2,0.12,0.0,4.0,4.0,,,12.0,0.187,0.0748,,4.0,labeled,nutrition_ready
+PackSense India,8906059637469,Zero Fat Coffee Protein Milkshake,Epigama,packaged_product,per_100ml,64.8,0.08,0.0,4.0,4.0,,,12.0,0.193,0.0772,,,not_labeled,nutrition_ready
+PackSense India,8906059637476,Epigamia Turbo+ Malai Kulfi Protein Shake,Epigamia,packaged_product,per_100ml,64.8,0.12,0.0,4.0,4.0,,,12.0,0.191,0.0764,,4.0,labeled,nutrition_ready
+PackSense India,8906059637483,30 g turbo protein shake— Alphonso Mango,Epigamia,packaged_product,per_100ml,66.4,0.08,0.0,4.4,4.4,,,12.0,0.188,0.0752,,,not_labeled,nutrition_ready
+PackSense India,8906059638541,Greek yoghurt smoothie,Epigamia,packaged_product,per_100ml,71.66666667,1.611111111,1.0,10.0,10.0,,,4.277777778,0.06527777778,0.02611111111,,,not_labeled,nutrition_ready
+PackSense India,8906059638589,Blueberry Yogurt Drink,Epigamia,packaged_product,per_100ml,58.0,1.8,1.05,5.5,5.5,,,5.0,0.19625,0.0785,,,not_labeled,nutrition_ready
+PackSense India,8906059639890,Chocolate Milk Shake,Epigamia,packaged_product,per_100ml,80.0,0.2777777778,0.0,16.11111111,15.0,,0.36875,3.333333333,0.125,0.05,,4.0,labeled,nutrition_ready
+PackSense India,8906059639906,Vanilla Milk Shake,,packaged_product,per_100ml,106.1111111,4.0,2.777777778,14.44444444,14.44444444,,,3.0,0.125,0.05,,,not_labeled,nutrition_ready
+PackSense India,8906064282159,Coconut Milk Chocolate With Nata De Coco,City Fresh,packaged_product,per_100ml,62.06896552,1.724137931,1.379310345,10.34482759,8.965517241,,0.0,1.034482759,0.07327586207,0.02931034483,,,not_labeled,nutrition_ready
+PackSense India,8906080600357,paper boat orange pch,Paper Boat,packaged_product,per_100ml,60.0,0.0,0.0,15.0,13.9,,,0.0,0.155,0.062,,4.0,labeled,nutrition_ready
+PackSense India,8906080600616,Alphonso Mango,paper boat,packaged_product,per_100ml,58.4,0.0,,14.6,14.4,,,0.0,0.1825,0.073,,4.0,labeled,nutrition_ready
+PackSense India,8906080600982,Jus de mangue,Paper boat,packaged_product,per_100ml,62.0,0.1,0.1,15.5,12.5,,,0.1,0.1,0.04,,4.0,labeled,nutrition_ready
+PackSense India,8906080601767,Swing Lush Lychee,Paper boat,packaged_product,per_100ml,64.0,0.0,,16.0,15.9,,,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8906080602092,Swing Mixed Fruit Medley,Paper Boat,packaged_product,per_100ml,52.8,,,13.2,12.9,,,,0.07,0.028,,4.0,labeled,nutrition_ready
+PackSense India,8906080602726,Paper Boat Swing yummy Guava 600ml pet,paper boat,packaged_product,per_100ml,55.6,0.0,0.0,13.9,13.5,,,0.0,0.2625,0.105,,4.0,labeled,nutrition_ready
+PackSense India,8906080603280,Green Apple Sparkling Water,Paper Boat,packaged_product,per_100ml,0.0,0.0,,0.0,,,,0.0,0.06125,0.0245,,4.0,labeled,nutrition_ready
+PackSense India,8906080603303,Swing,Paper Boat,packaged_product,per_100ml,52.8,0.0,,13.2,13.0,,,0.0,0.1,0.04,,4.0,labeled,nutrition_ready
+PackSense India,8906080603938,Swing+ Slurpy Mango,Paper Boat,packaged_product,per_100ml,62.8,0.0,,15.7,15.5,,,0.0,0.008,0.0032,,4.0,labeled,nutrition_ready
+PackSense India,8906080603969,Zero Sparkling Water Green Apple,Paper Boat,packaged_product,per_100ml,0.0,0.0,,0.0,0.0,,,0.0,0.049,0.0196,,4.0,labeled,nutrition_ready
+PackSense India,8906080603990,Sparkling Water Lemon Lime,paper boat,packaged_product,per_100ml,0.0,0.0,,0.0,0.0,,,0.0,0.1275,0.051,,4.0,labeled,nutrition_ready
+PackSense India,8906080604294,Swing+,Paper Boat,packaged_product,per_100ml,55.6,0.0,0.0,13.9,13.3,,,0.0,0.03,0.012,,4.0,labeled,nutrition_ready
+PackSense India,8906080604676,Paper boat Indigo exclusive mango basil,Paper boat,packaged_product,per_100ml,50.4,0.0,0.0,12.6,11.9,,0.0,0.0,0.00625,0.0025,,4.0,labeled,nutrition_ready
+PackSense India,8906080604720,Basil Sabja Seeds Mixed Fruit,Paper Boat,packaged_product,per_100ml,54.4,0.0,,13.6,13.3,,,0.0,0.2425,0.097,,4.0,labeled,nutrition_ready
+PackSense India,8906082370098,nic alphonso mango,nic,packaged_product,per_100ml,138.0,6.2,4.3,16.5,13.4,,0.2,4.2,0.087,0.0348,,,not_labeled,nutrition_ready
+PackSense India,8906082370104,NIC Tender Coconut,NIC,packaged_product,per_100ml,143.0,7.4,5.0,14.9,10.4,,0.6,4.3,0.119,0.0476,,,not_labeled,nutrition_ready
+PackSense India,8906082372603,Chocochips,nic,packaged_product,per_100ml,204.0,10.0,6.4,24.0,12.3,,1.9,4.4,0.08425,0.0337,,,not_labeled,nutrition_ready
+PackSense India,8906082374683,choco xplosion ice cream bar,mimo ice creams,packaged_product,per_100ml,436.6666667,30.83333333,22.33333333,37.16666667,30.16666667,,,2.666666667,0.0725,0.029,,,not_labeled,nutrition_ready
+PackSense India,8906090641067,Protein Water,Amul,packaged_product,per_100ml,16.0,0.0,0.0,0.0,0.0,,,4.0,0.038,0.0152,,4.0,labeled,nutrition_ready
+PackSense India,8906094750338,Bottle Milk,Muralya,packaged_product,per_100ml,58.2,3.0,,4.6,4.6,,,3.2,0.125,0.05,,,not_labeled,nutrition_ready
+PackSense India,8906097549571,Orange Juice Drink,"Poko Loko, Sapphire",packaged_product,per_100ml,7.0,0.0,0.0,35.0,29.4,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8906097597961,Lemon Blast,Fast&Up,packaged_product,per_100ml,2.88,0.008,,0.6,,,,0.1,0.18,0.072,,,not_labeled,nutrition_ready
+PackSense India,8906117360360,Country Delight Cow Milk,Country Delight,packaged_product,per_100ml,61.0,3.5,2.2,4.5,4.5,,0.0,2.9,0.1125,0.045,,1.0,labeled,nutrition_ready
+PackSense India,8906117360995,Country Delight Low Malai Milk,Country Delight,packaged_product,per_100ml,57.0,3.0,2.0,4.5,4.5,,0.0,3.2,0.1125,0.045,,1.0,labeled,nutrition_ready
+PackSense India,8906117361008,Country Delight Cow Milk,Country Delight,packaged_product,per_100ml,84.0,6.0,4.6,4.5,4.5,,0.0,3.0,0.1125,0.045,,1.0,labeled,nutrition_ready
+PackSense India,8906117367109,25g Protein Chocolate Milk,Country Delight,packaged_product,per_100ml,84.8,3.2,2.32,4.0,3.52,,,10.0,0.22,0.088,,4.0,labeled,nutrition_ready
+PackSense India,8906126100056,Chocolate Chips Gelato,Nomou,packaged_product,per_100ml,196.67,6.15,,31.91,21.34,,,3.42,,,,,not_labeled,nutrition_ready
+PackSense India,8906129220539,Vanilla Ice Cream,Chhaswala,packaged_product,per_100ml,109.0,5.7,3.5,12.2,12.2,,,2.2,0.035,0.014,,,not_labeled,nutrition_ready
+PackSense India,8906135191601,Popping Bobba Lychee,Moi Soi,packaged_product,per_100ml,37.27272727,0.0,0.0,9.393939394,9.090909091,,0.0,0.0,0.075,0.03,,4.0,labeled,nutrition_ready
+PackSense India,8906135451736,organic apple cider vinegar,boldfit,packaged_product,per_100ml,21.4,0.0,,5.3,0.0,,,0.0,0.012,0.0048,,,not_labeled,nutrition_ready
+PackSense India,8906135452351,Apple Cider Vinegar,Boldfit,packaged_product,per_100ml,22.0,0.0,,5.333333333,0.0,,,0.0,0.012,0.0048,,,not_labeled,nutrition_ready
+PackSense India,8906137050036,Milma Pride,Milma,packaged_product,per_100ml,34.8,0.19,0.11,4.99,4.93,,0.0,3.28,0.11,0.0432,,1.0,labeled,nutrition_ready
+PackSense India,8906140970215,Mango Lassi,Punjab Sind,packaged_product,per_100ml,133.0,4.6,3.5,19.8,18.6,,0.20736,3.1,0.09725,0.0389,,,not_labeled,nutrition_ready
+PackSense India,8906172540851,Cookies and Cream,Hocco,packaged_product,per_100ml,227.1111111,13.03703704,8.814814815,25.77777778,20.81481481,,,2.666666667,0.1272222222,0.05088888889,,,not_labeled,nutrition_ready
+PackSense India,8906172540868,Hazelnut Mudslide Cone,Hocco,packaged_product,per_100ml,256.0,16.44444444,9.111111111,23.40740741,18.07407407,,,3.333333333,0.07018518519,0.02807407407,,,not_labeled,nutrition_ready
+PackSense India,8906172541209,Bix Cake Sandwich,Hocco,packaged_product,per_100ml,197.36,9.52,3.04,25.76,16.96,,,2.88,0.0792,0.03168,,,not_labeled,nutrition_ready
+PackSense India,8906172545016,aamchi Mango Ice Cream,Hocco,packaged_product,per_100ml,237.6666667,15.91666667,10.75,21.91666667,21.41666667,,,2.5,0.09708333333,0.03883333333,,4.0,labeled,nutrition_ready
+PackSense India,8906172545122,Ratnagiri Mango Ice Cream,Hocco,packaged_product,per_100ml,111.12,6.32,3.84,12.48,12.32,,,2.0,0.0602,0.02408,,,not_labeled,nutrition_ready
+PackSense India,8906177761329,Organic High Protein Cow Milk Elaichi,Akshayakalpa Organic,packaged_product,per_100ml,65.1,0.3,0.5375,5.6,5.6,,7.0,10.0,0.1113,0.04452,,1.0,labeled,nutrition_ready
+PackSense India,8906197140012,White Choco Club,Minus Thirty,packaged_product,per_100ml,223.3333333,15.11666667,10.9,19.05,16.55,,,2.5,0.1179166667,0.04716666667,,3.0,labeled,nutrition_ready
+PackSense India,8906197140029,Sicilian Pistachio Mini Vegan & No Added Sugar,Minus 30,packaged_product,per_100ml,107.175,5.95,2.65,11.0,2.95,,,2.4,0.0485625,0.019425,,,not_labeled,nutrition_ready
+PackSense India,8906197140043,Mini Malai,Minus Thirty,packaged_product,per_100ml,190.0,8.75,5.5,21.5,8.075,,,5.975,0.275,0.11,,,not_labeled,nutrition_ready
+PackSense India,8906214810027,Leemo Lemon Ice Cream,Hocco,packaged_product,per_100ml,242.1,15.7,10.3,22.3,21.0,,,2.9,0.1065,0.0426,,,not_labeled,nutrition_ready
+PackSense India,8908000258211,Jivo Olive Oil,Jivo,packaged_product,per_100ml,900.0,100.0,12.0,0.0,0.0,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8908000502147,Sunpure Physically Refined Sunflower Oil,Sunpure,packaged_product,per_100ml,900.0,100.0,17.0,0.0,0.0,,,,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8908000655225,Agmark Ghee,Roja,packaged_product,per_100ml,126.0,14.0,8.9,0.0,,,0.0,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8908000682085,Kaycee English Lime & Lemon,Kaycee English,packaged_product,per_100ml,16.0,0.0,0.0,3.9,3.9,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8908000682856,English jeera,Kaycee,packaged_product,per_100ml,4.0,0.0,0.0,1.0,1.0,,,0.0,0.2125,0.085,,4.0,labeled,nutrition_ready
+PackSense India,8908000738270,Meriba,Meriba,packaged_product,per_100ml,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0076,0.0024,,1.0,labeled,nutrition_ready
+PackSense India,8908000794023,Pasteurised full cream milk,Gokul,packaged_product,per_100ml,92.0,6.5,4.9,4.8,4.8,,0.0,3.6,0.0,0.0,,1.0,labeled,nutrition_ready
+PackSense India,8908001631020,Standardised Milk,Aroma,packaged_product,per_100ml,71.3,4.5,2.7,4.8,0.498,,0.0,3.0,0.0,0.0,,1.0,labeled,nutrition_ready
+PackSense India,8908001658034,Ocean Fruit drink pink guava fruit flavour,Ocean,packaged_product,per_100ml,42.0,0.0,0.0,10.0,10.0,,,0.5,0.0125,0.005,,,not_labeled,nutrition_ready
+PackSense India,8908001658041,Ocean Fruit drink Peach passion fruit flavour 500ml,O'cean,packaged_product,per_100ml,42.0,0.0,,10.0,10.0,,,0.5,0.0125,0.005,,4.0,labeled,nutrition_ready
+PackSense India,8908001658058,Ocean Fruit drink crispy apple flavour,Ocean,packaged_product,per_100ml,42.0,0.0,,10.0,10.0,,,0.5,0.0125,0.005,,4.0,labeled,nutrition_ready
+PackSense India,8908001658539,ocean fruit drink,ocean,packaged_product,per_100ml,42.0,0.0,,10.0,10.0,,,0.5,0.0125,0.005,,4.0,labeled,nutrition_ready
+PackSense India,8908001658591,o'cean fruit drink,o'cean,packaged_product,per_100ml,42.0,0.0,,10.0,10.0,,,0.5,0.0125,0.005,,4.0,labeled,nutrition_ready
+PackSense India,8908001679121,Sarvottam Rice Bran Oil,Sarvottam,packaged_product,per_100ml,899.55,100.0,,0.0,0.0,,,0.0,,,,2.0,labeled,nutrition_ready
+PackSense India,8908002396010,Refined Sunflower Oil,Mr. GOLD,packaged_product,per_100ml,900.0,100.0,12.0,0.0,0.0,,,0.0,0.0,0.0,,2.0,labeled,nutrition_ready
+PackSense India,8908003249032,Organic Cow Milk,Akshayakalpa Organic,packaged_product,per_100ml,61.5,3.5,2.4,4.2,4.2,,0.0,3.3,0.11875,0.0475,,1.0,labeled,nutrition_ready
+PackSense India,8908003249391,Organic Cow Milk Pasteurized,Akshayakalpa Organic,packaged_product,per_100ml,63.25,3.65,2.61,4.4,4.4,,0.0,3.2,0.106,0.0424,,1.0,labeled,nutrition_ready
+PackSense India,8908003249469,spiced buttermilk,Akshayakalpa Organic,packaged_product,per_100ml,25.0,0.8,0.55,2.8,0.0,,0.0,1.4,0.065,0.026,,3.0,labeled,nutrition_ready
+PackSense India,8908003249490,Probiotic Buttermilk,Akshayakalpa Organic,packaged_product,per_100ml,27.9,1.26,0.9,2.78,2.78,,,1.37,0.56675,0.2267,,,not_labeled,nutrition_ready
+PackSense India,8908004133163,Mango drink,Areva,packaged_product,per_100ml,60.0,0.0,,15.0,14.8,,,0.0,,,,4.0,labeled,nutrition_ready
+PackSense India,8908006982127,Raw Cooking Spray,Raw,packaged_product,per_100ml,898.0,99.6,12.3,0.0,0.0,,0.0,0.0,0.0098,0.0038,,2.0,labeled,nutrition_ready
+PackSense India,8908011423042,Lime and lemon,Shunya,packaged_product,per_100ml,0.52,0.0,0.0,0.13,0.0,,0.0,0.0,0.05875,0.0235,,4.0,labeled,nutrition_ready
+PackSense India,8908012230007,Cold Brew Coffee,Sleepy Owl,packaged_product,per_100ml,20.0,0.55,0.35,3.45,2.75,,0.5247,0.35,0.0150889,0.005372505,,,not_labeled,nutrition_ready
+PackSense India,8908012471462,Premium Ginger Beer,Sepoy,packaged_product,per_100ml,12.5,0.0,,2.5,2.3,,,0.0,0.00125,0.0005,,,not_labeled,nutrition_ready
+PackSense India,8908012811831,Espresso Mini,Minus Thirty,packaged_product,per_100ml,73.925,3.925,0.325,8.1,0.0,,,1.525,0.62975,0.2519,,,not_labeled,nutrition_ready
+PackSense India,8908012811947,mint choco chip mini,minus thirty,packaged_product,per_100ml,210.5,13.75,11.25,19.5,,,,2.175,0.095,0.038,,,not_labeled,nutrition_ready
+PackSense India,8908012811954,Strawberry Mini Vegan & Sugar Free,Minus 30,packaged_product,per_100ml,208.2,13.5,10.9,19.5,0.0,,,2.1,0.118875,0.04755,,,not_labeled,nutrition_ready
+PackSense India,8908013172887,Protein Milkshake,Phab,packaged_product,per_100ml,66.85,2.05,0.4,3.7,0.9,,1.2,9.0,0.1875,0.075,,,not_labeled,nutrition_ready
+PackSense India,8908013746231,Caravova Classic Mojito,CRAVOVA,packaged_product,per_100ml,56.0,0.0,0.0,14.0,13.6,,0.0,0.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8908013982882,Carbonated Beverage with Fruit Juice,Lahori Zeera,packaged_product,per_100ml,47.1875,0.0,,11.8125,11.8125,,,0.2,0.4334375,0.173375,,,not_labeled,nutrition_ready
+PackSense India,8908014378462,Epicos Lemon,Epicos,packaged_product,per_100ml,43.0,0.0,,10.8,10.5,,,0.0,,,,4.0,labeled,nutrition_ready
+PackSense India,8908014480073,Bovonto,NL KALIS SPARKLING WATER,packaged_product,per_100ml,68.0,0.0,0.0,17.0,17.0,,0.0,0.0,,,,4.0,labeled,nutrition_ready
+PackSense India,8908017962095,Wicked Gud Noodles Schezwan,Wicked Gud,packaged_product,per_100ml,347.826087,1.449275362,0.1739130435,69.56521739,2.898550725,,7.246376812,14.49275362,2.862318841,1.144927536,,4.0,labeled,nutrition_ready
+PackSense India,8908018251389,Artos Drinking Water,Artos,packaged_product,per_100ml,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0025,0.001,,1.0,labeled,nutrition_ready
+PackSense India,8908019299076,Parivar Refined soyabean oil,Parivar,packaged_product,per_100ml,819.0,91.0,14.53333333,0.0,0.0,,0.0,0.0,0.0,0.0,,3.0,labeled,nutrition_ready
+PackSense India,8908019757675,MADAGASCAR CHOCOBAR,GO ZERO,packaged_product,per_100ml,149.0,10.2,4.2,18.1,2.5,,3.2,2.8,0.072,0.0288,,4.0,labeled,nutrition_ready
+PackSense India,8908019757705,Guilt Free Pops Valencia Orange,Go Zero,packaged_product,per_100ml,73.33333333,,,23.5,0.0,,6.333333333,,0.15,0.06,,,not_labeled,nutrition_ready
+PackSense India,8908019757828,Medium Fat Ice Cream,Go Zero,packaged_product,per_100ml,100.0,4.0,2.5,19.0,5.833333333,,3.833333333,1.833333333,,,,,not_labeled,nutrition_ready
+PackSense India,8908019882094,Coco Poco Green Apple,Dobra,packaged_product,per_100ml,52.0,0.0,,12.0,12.0,,,1.0,0.035,0.014,,4.0,labeled,nutrition_ready
+PackSense India,8908020997800,Almond Drink,VDC,packaged_product,per_100ml,26.54,1.9,0.2,1.152,,,,1.212,0.063,0.0252,,,not_labeled,nutrition_ready
+PackSense India,8908022254956,Phab 10g Protein Milkshake Coffee Tiramisu,Phab,packaged_product,per_100ml,45.3,0.3,0.0,7.05,3.75,,2.8,5.0,0.17505,0.07002,,,not_labeled,nutrition_ready
+PackSense India,8908022677045,Protein Iced Coffee,Not Rocket Science,packaged_product,per_100ml,69.28571429,0.3571428571,0.1785714286,7.857142857,3.321428571,,1.5,9.285714286,0.1482142857,0.05928571429,,,not_labeled,nutrition_ready
+PackSense India,8908023136145,Plant Protein Shake,Maiva,packaged_product,per_100ml,59.33333333,1.9,0.3666666667,4.533333333,2.466666667,,1.233333333,6.733333333,,,,,not_labeled,nutrition_ready
+PackSense India,8908024361393,High Protein Milk,Provilac,packaged_product,per_100ml,62.0,0.2,0.12,5.2,5.2,,,10.0,0.075,0.03,,1.0,labeled,nutrition_ready
+PackSense India,8908024361423,High Protein Milk,Provilac,packaged_product,per_100ml,62.0,0.2,0.12,5.2,5.2,,,10.0,0.075,0.03,,,not_labeled,nutrition_ready
+PackSense India,8908024361478,High Protein Coffee,Provilac,packaged_product,per_100ml,64.0,0.2,0.12,5.2,5.2,,,10.4,0.075,0.03,,,not_labeled,nutrition_ready
+PackSense India,8908024361485,High Protein Matcha,Provilac,packaged_product,per_100ml,64.0,0.2,0.12,5.2,5.2,,,10.4,0.075,0.03,,,not_labeled,nutrition_ready
+PackSense India,8908024361492,High Protein Milk Cacao,Provilac,packaged_product,per_100ml,94.0,3.0,1.92,6.4,6.4,,,10.4,0.075,0.03,,3.0,labeled,nutrition_ready
+PackSense India,8908024361546,High Protien Mango,Provilac,packaged_product,per_100ml,76.0,0.4,0.268,8.0,8.0,,0.4,10.0,0.0625,0.025,,,not_labeled,nutrition_ready
+PackSense India,8908024361553,provilac high protein milk,provilac,packaged_product,per_100ml,62.0,0.2,0.12,5.2,5.2,,,10.0,0.075,0.03,,1.0,labeled,nutrition_ready
+PackSense India,8908024361591,Hazelnut High Protein Milk Provilac,Provilac,packaged_product,per_100ml,63.2,0.2,0.12,5.4,5.3,,,10.0,0.075,0.03,,,not_labeled,nutrition_ready
+PackSense India,8908024801004,Chocolate Protein Milkshake,Nuvie,packaged_product,per_100ml,73.972,2.012,1.2,5.576,3.4,,,8.0,0.1318,0.05272,,,not_labeled,nutrition_ready
+PackSense India,8908024801028,Kesar Pista Flavoured Double Toned Milk,Movie,packaged_product,per_100ml,68.032,1.76,1.08,5.04,3.16,,1.88,8.0,0.1225,0.049,,,not_labeled,nutrition_ready
+PackSense India,8908024807402,Spicy Guava,Go Zero,packaged_product,per_100ml,33.33333333,1.416666667,0.9166666667,5.5,1.833333333,,1.083333333,1.0,0.0875,0.035,,,not_labeled,nutrition_ready
+PackSense India,8908025188173,Hot Chocolate Fudge,Get-A-Way,packaged_product,per_100ml,146.6666667,5.2,3.206666667,22.83333333,8.386666667,,0.8933333333,2.286666667,0.3533333333,0.1413333333,,,not_labeled,nutrition_ready
+PackSense India,8908025188210,Almond Crunch Ice Cream,Getaway,packaged_product,per_100ml,266.75,19.9375,3.575,14.7875,6.4625,,3.2875,7.5,0.1278125,0.051125,,,not_labeled,nutrition_ready
+PackSense India,8908025188227,Vanilla Chocobar,Getaway,packaged_product,per_100ml,171.25,9.7625,1.8625,14.575,5.95,,,6.25,0.12796875,0.0511875,,,not_labeled,nutrition_ready
+PackSense India,89080504,Caramel Latte,Nescafe,packaged_product,per_100ml,54.0,1.5,1.3,7.9,5.5,,,2.2,0.15475,0.0619,,,not_labeled,nutrition_ready
+PackSense India,89080528,Iced Latté,,packaged_product,per_100ml,56.0,1.5,1.3,8.6,6.7,,0.0,2.2,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,89080924,Nescafé Iced Latte,Nescafé,packaged_product,per_100ml,52.0,1.1,1.0,8.6,7.7,,,1.9,0.19525,0.0781,,,not_labeled,nutrition_ready
+PackSense India,8909081006197,Coconut Water with Litchi,"B Natural, ITC",packaged_product,per_100ml,22.0,0.0,,5.6,5.6,,,0.0,0.05,0.02,,4.0,labeled,nutrition_ready
+PackSense India,8909081009266,Breakfast Smoothie,Sunfeast,packaged_product,per_100ml,54.375,2.0,1.125,7.8125,5.0,,2.1875,2.34375,0.171875,0.06875,,,not_labeled,nutrition_ready
+PackSense India,8909081011160,Pomegranate drink,B NATURAL,packaged_product,per_100ml,18.0,0.0,0.0108,4.5,4.4,,0.2,0.0,0.10925,0.0437,,4.0,labeled,nutrition_ready
+PackSense India,8909081011177,Low Calorie Cranberry Juice,B Natural,packaged_product,per_100ml,18.0,0.0,,4.5,4.4,,0.1,0.1,0.04,0.016,,,not_labeled,nutrition_ready
+PackSense India,8909106034112,Cold Coffee Classic,Bru,packaged_product,per_100ml,76.66666667,1.388888889,0.9722222222,12.33333333,12.11111111,,0.1111111111,3.888888889,0.3222222222,0.1288888889,,,not_labeled,nutrition_ready
+PackSense India,8909106040977,Bru Cold Coffee Classic,Bru,packaged_product,per_100ml,76.5,1.4,0.95,12.3,12.15,,0.1,4.0,0.3225,0.129,,,not_labeled,nutrition_ready
+PackSense India,8909106048928,Chocolate Ice Cream,Kwality Walls,packaged_product,per_100ml,201.8867925,8.867924528,6.037735849,26.79245283,23.20754717,,1.698113208,4.528301887,0.2028301887,0.08113207547,,4.0,labeled,nutrition_ready
+PackSense India,8909106084704,Horlicks Protein,Horlicks,packaged_product,per_100ml,71.25,1.5,1.0,7.083333333,3.333333333,,1.458333333,8.333333333,0.15625,0.0625,,,not_labeled,nutrition_ready
+PackSense India,8909106085114,Horlicks Milkshake,Hindustan Unilever Limited,packaged_product,per_100ml,56.0,1.615384615,1.0,10.0,9.0,,1.0,1.230769231,0.175,0.07,,4.0,labeled,nutrition_ready
+PackSense India,8936121110392,Vinut mango,Vinut,packaged_product,per_100ml,38.0,0.0,0.0,9.5,9.0,,,15.0,0.0,0.0,,4.0,labeled,nutrition_ready
+PackSense India,8991749000005,Indonesiano,Kopi Kenangan,packaged_product,per_100ml,25.45454545,0.0,0.0,6.363636364,4.090909091,,0.31515,0.0,0.07386363636,0.02954545455,,3.0,labeled,nutrition_ready
+PackSense India,8992761002060,Coca Cola Zero Sugar,Coca-Cola,packaged_product,per_100ml,0.0,0.0,0.0,0.0,0.0,,,0.0,0.01282051282,0.005128205128,,,not_labeled,nutrition_ready
+PackSense India,8992761130992,FANTA JERUK 1L,"Fanta, Coca-cola company",packaged_product,per_100ml,20.0,0.0,0.0,4.4,4.4,,,0.0,0.02,0.008,,,not_labeled,nutrition_ready
+PackSense India,9740000166023,Probiotic Soda - Peach Lemon,Switch,packaged_product,per_100ml,12.0,0.0,,3.0,0.88,,2.0,0.0,0.01597,0.006388,,,not_labeled,nutrition_ready

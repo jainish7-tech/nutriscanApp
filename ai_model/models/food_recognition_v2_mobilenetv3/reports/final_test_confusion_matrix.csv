@@ -1,0 +1,16 @@
+﻿actual_class,pred_biryani,pred_chole_bhature,pred_samosa,pred_dal,pred_dhokla,pred_dosa,pred_jalebi,pred_poha,pred_gulab_jamun,pred_naan,pred_pakora,pred_paneer_dish,pred_pani_puri,pred_pav_bhaji,pred_vada_pav
+biryani,10,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+chole_bhature,0,8,0,0,0,2,0,0,0,0,0,1,0,0,0
+samosa,1,0,8,0,0,0,0,0,0,0,0,0,0,0,0
+dal,0,0,0,5,0,0,0,0,0,0,0,0,3,0,0
+dhokla,0,0,0,0,10,1,0,2,0,1,0,0,0,0,0
+dosa,0,0,0,1,0,10,0,0,0,0,0,0,0,0,0
+jalebi,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0
+poha,1,0,0,0,1,0,0,8,0,0,0,0,0,0,0
+gulab_jamun,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0
+naan,1,0,0,1,0,2,0,0,0,8,0,0,0,0,0
+pakora,0,0,0,0,0,0,0,0,1,0,6,1,1,0,0
+paneer_dish,0,0,0,2,1,0,0,1,0,0,0,7,0,0,1
+pani_puri,0,0,0,0,0,1,0,0,0,0,0,0,11,0,0
+pav_bhaji,1,0,0,2,0,2,0,0,0,0,0,0,0,5,0
+vada_pav,0,1,0,0,0,0,0,0,1,1,0,0,0,0,4

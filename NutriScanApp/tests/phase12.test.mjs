@@ -19,6 +19,7 @@ test("Phase 12 Expo APK config, SecureStore plugin & index binding are configure
   assert.equal(easCfg.build.preview.android.buildType, "apk");
   assert.ok(!easCfg.build.production.env.EXPO_PUBLIC_API_URL.includes("localhost"));
   assert.ok(!easCfg.build.production.env.EXPO_PUBLIC_API_URL.includes("10.72."));
+  assert.ok(!easCfg.build.production.env.EXPO_PUBLIC_API_URL.includes("10.199."));
   assert.match(indexSrc, /expo-secure-store/);
   assert.match(indexSrc, /__NUTRISCAN_SECURE_STORE__/);
 });

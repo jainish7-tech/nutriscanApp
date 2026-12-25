@@ -1,0 +1,125 @@
+code,product_name,nova_group,ingredients_text,off_product_name,lookup_status,ingredient_length,quality_status,manual_review_status,already_in_original_dataset
+15755,Crystal Sugar,2.0,Sugar,Crystal Sugar,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+91201,Jaggery,2.0,Jaggery,Jaggery,ingredients_found,7,short_ingredients_review,short_ingredient_provisionally_accepted,False
+75779311145,Organic Raw Cane Sugar,2.0,Organic Raw Cane Sugar.,Organic Raw Cane Sugar,ingredients_found,23,short_ingredients_review,short_ingredient_provisionally_accepted,False
+3088545004445,Lune De Miel Honey100,2.0,100% pure bee honey,Lune De Miel Honey100,ingredients_found,19,short_ingredients_review,short_ingredient_provisionally_accepted,False
+5909449414056,Ghee,2.0,Milk Fat,Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+5949998832178,Aksharveda ghee,2.0,Ghee,Aksharveda ghee,ingredients_found,4,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8410125211700,Fígaro Extra Virgin Olive Oil (Imported),2.0,Edible Extra Virgin Olive Oil,Fígaro Extra Virgin Olive Oil (Imported),ingredients_found,29,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901030521218,Corn Starch,2.0,Maize Starch.,Corn Starch,ingredients_found,13,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901088055802,100% pure coconut oil,2.0,Coconut Oil.,100% pure coconut oil,ingredients_found,12,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901088069083,Saffola Honey 1 Kg,2.0,Honey (100%).,Saffola Honey 1 Kg,ingredients_found,13,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901207035364,Honey,2.0,Honey (100 %),Honey,ingredients_found,13,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901207038334,Anmol Gold Coconut Oil,2.0,Coconut Oil (100%),Anmol Gold Coconut Oil,ingredients_found,18,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901207042935,Dabur Honey,2.0,Honey (100%),Dabur Honey,ingredients_found,12,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901207045370,Honey,2.0,Honey (100%),Honey,ingredients_found,12,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901207047879,Dabur Honey Squeezy,2.0,Honey,Dabur Honey Squeezy,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901207051166,Honey,2.0,Honey (100%).,Honey,ingredients_found,13,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901207051173,Dabur honey,2.0,Honey (100),Dabur honey,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901207056673,Honey,2.0,Honey (100%),Honey,ingredients_found,12,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901220600372,Baidyanath Honey,2.0,Honey,Baidyanath Honey,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901246001504,Extra Virgin Olive Oil,2.0,Extra Virgin Olive Oil.,Extra Virgin Olive Oil,ingredients_found,23,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901248749039,Zandu pure Honey,2.0,Honey,Zandu pure Honey,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901262030151,Amul Ghee 1ltr,2.0,Cream,Amul Ghee 1ltr,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901648091325,Mother Dairy Butter,2.0,Butter & lodized Salt.,Mother Dairy Butter,ingredients_found,22,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901648093329,Butter,2.0,Butter & Iodized Salt,Butter,ingredients_found,21,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8901826305008,Verka Ghee,2.0,Milk Fat,Verka Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8902133053156,Cow Ghee,2.0,MILK FAT,Cow Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8902901223804,Sago,2.0,Sago,Sago,ingredients_found,4,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8903363007155,Coconut Oil,2.0,Coconut Oil,Coconut Oil,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904083300656,Cooking Butter Unsalted Pasteurised,2.0,Milk Fat,Cooking Butter Unsalted Pasteurised,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904083300809,Cow Ghee,2.0,Milk Fat,Cow Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904083301158,MilkyMist Cow Ghee,2.0,Milk Fat,MilkyMist Cow Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904083301813,Cow Ghee,2.0,Milk Fat,Cow Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904083301837,Ghee,2.0,Ghee,Ghee,ingredients_found,4,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904124100115,Ananda Pure Ghee,2.0,Milk Fat,Ananda Pure Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904256702492,Kolhapuri Jaggery,2.0,Concentrated sugarcane juice,Kolhapuri Jaggery,ingredients_found,28,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904256714174,Organic Kashmir Honey,2.0,Organic honey,Organic Kashmir Honey,ingredients_found,13,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904296909240,Fabsta Honey,2.0,Honey,Fabsta Honey,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904320007034,honey,2.0,Honey (100%),honey,ingredients_found,12,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904320007041,DiSano Honey,2.0,Honey(100%),DiSano Honey,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904422700222,Cow's ghee,2.0,Milk fat,Cow's ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904422701106,Patanjali black salt,2.0,Black Salt (Kala Namak),Patanjali black salt,ingredients_found,23,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904422706361,Patanjali Kachi Ghani Mustard Oil 2 Ltr,2.0,Mustard oil,Patanjali Kachi Ghani Mustard Oil 2 Ltr,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8904482000362,Mustard Oil,2.0,Mustard Oil,Mustard Oil,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8905604002059,Jivo Rice Bran Oil,2.0,Rice Bran Oil,Jivo Rice Bran Oil,ingredients_found,13,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906006720312,Kashmir Honey,2.0,Bee Honey,Kashmir Honey,ingredients_found,9,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906007288095,Kachi Ghani Mustard Oil,2.0,Mustard Oil,Kachi Ghani Mustard Oil,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906009011318,sugar,2.0,Sugar,sugar,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906009440323,Ghee,2.0,Milk Fat,Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906010360054,GHEE,2.0,Ghee,GHEE,ingredients_found,4,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906010360085,Ghee,2.0,Milk fat,Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906010360115,grb pure ghee,2.0,Milk Fat,grb pure ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906014888868,Organic Jaggery Powder,2.0,Organic Jaggery Powder,Organic Jaggery Powder,ingredients_found,22,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906016414058,Ghee,2.0,Milk Fat,Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906016781129,Desi Ghee,2.0,Milk Fat,Desi Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906018020967,Ghee,2.0,Milk Fat,Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906021920933,apis Honey,2.0,Organic Honey,apis Honey,ingredients_found,13,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906021922494,Honey,2.0,HONEY,Honey,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906022070347,Organic honey,2.0,Organic Honey,Organic honey,ingredients_found,13,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906025501251,Vijaya Cow Ghee,2.0,Milk Solids (99.7% Milk Fat),Vijaya Cow Ghee,ingredients_found,28,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906025501367,Ghee,2.0,Milk Solids (99.7% Milk Fat),Ghee,ingredients_found,28,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906035030741,Freedom Kacchi Ghani Mustard Oil,2.0,Mustard Oil,Freedom Kacchi Ghani Mustard Oil,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906036670861,Ghee,2.0,Milk solids,Ghee,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906053813166,Jaggery Powder,2.0,Jaggery,Jaggery Powder,ingredients_found,7,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906055442166,Natural Tattva Himalayan Rock Salt,2.0,Rock Salt (Sendha Namak).,Natural Tattva Himalayan Rock Salt,ingredients_found,25,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906055442586,Organic Coconut oil,2.0,Coconut Oil,Organic Coconut oil,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906104694652,Cold Pressed Rice Bran Oil,2.0,Rice Bran,Cold Pressed Rice Bran Oil,ingredients_found,9,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906125310210,Honey,2.0,100% Honey,Honey,ingredients_found,10,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906125670246,Gulas Jaggery Powder,2.0,Sugarcane Extract,Gulas Jaggery Powder,ingredients_found,17,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906125670420,Jaggery Powder,2.0,Sugarcane Extract,Jaggery Powder,ingredients_found,17,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906135090713,Honey,2.0,Honey,Honey,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906136781856,Extra Virgin Olive Oil,2.0,Extra Virgin Olive Oil,Extra Virgin Olive Oil,ingredients_found,22,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906137050111,Ghee,2.0,Milk Solids.,Ghee,ingredients_found,12,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906137051910,Milma pasteurized unsalted butter,2.0,Butter.,Milma pasteurized unsalted butter,ingredients_found,7,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8906216140498,Sugar,2.0,Sugar,Sugar,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8907860005362,‹user› HIMALAYAN PINK SALT,2.0,PINK SALT,ORIXINDIA HIMALAYAN PINK SALT,ingredients_found,9,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908000476028,Honey,2.0,Honey,Honey,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908000502864,Sunpure Kachi Ghani Mustard Oil,2.0,Mustard Oil,Sunpure Kachi Ghani Mustard Oil,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908000655140,Agmark Ghee,2.0,MILK FAT,Agmark Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908001137102,DevBhumi Honey,2.0,Honey,DevBhumi Honey,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908002753028,Red Cow Ghee,2.0,Milk Fat,Red Cow Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908002937237,Heem Rock Salt,2.0,Pink Salt,Heem Rock Salt,ingredients_found,9,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908003249926,Ghee,2.0,Milk Solids,Ghee,ingredients_found,11,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908006734153,Kunjall Jaggery,2.0,Concentrated Sugarcane juice.,Kunjall Jaggery,ingredients_found,29,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908006734214,Desi Gud Jaggery,2.0,Concentrated Sugarcane Juice.,Desi Gud Jaggery,ingredients_found,29,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908006734238,Mini Keshar Jaggery,2.0,JAGGERY,Mini Keshar Jaggery,ingredients_found,7,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908007009021,Vitthal Refined Soyabean Oil,2.0,Soybean oil 100%,Vitthal Refined Soyabean Oil,ingredients_found,16,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908007009410,Vitthal Filtered Groundnut Oil,2.0,Groundnut oil 100%,Vitthal Filtered Groundnut Oil,ingredients_found,18,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908008011238,Vita ghee,2.0,MILK FAT,Vita ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908013338795,SENDHA NAMAK,2.0,ROCK SALT (SENDHA NAMAK),SENDHA NAMAK,ingredients_found,24,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908019118889,Forest Honey,2.0,Honey,Forest Honey,ingredients_found,5,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908022080098,Ghee,2.0,MILK FAT,Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8908025684439,Pure Coconut Oil,2.0,Pure Coconut Oil,Pure Coconut Oil,ingredients_found,16,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8909177028898,Cane sugar,2.0,Cane sugar,Cane sugar,ingredients_found,10,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8931207110853,Agmark Wood Cold Pressed Sesame Oil,2.0,Sesame (Gingelly Oil).,Agmark Wood Cold Pressed Sesame Oil,ingredients_found,22,short_ingredients_review,short_ingredient_provisionally_accepted,False
+8939117585938,Desi Ghee,2.0,MILK FAT,Desi Ghee,ingredients_found,8,short_ingredients_review,short_ingredient_provisionally_accepted,False
+2867633,refined soya bean oil,2.0,Refined Soyabean Oil Permitted Antioxidant TBHQ (E-319). Vitamin A and Vitamin D.,refined soya bean oil,ingredients_found,81,candidate,long_ingredient_provisionally_accepted,False
+3990020265039,Jaggery Cubes,2.0,Jaggery (Made from Sugarcane Juice),Jaggery Cubes,ingredients_found,35,candidate,long_ingredient_provisionally_accepted,False
+5521765330553,Jaggery powder,2.0,Sugarcane & Juice Concentrated  Jaggery Powder,Jaggery powder,ingredients_found,46,candidate,long_ingredient_provisionally_accepted,False
+6299200064750,Organic Extra Virgin Olive Oil,2.0,Extra Virgin Olive Oil – non-hydrogenated.,Organic Extra Virgin Olive Oil,ingredients_found,42,candidate,long_ingredient_provisionally_accepted,False
+8901246003386,Classic Olive Oil,2.0,Refined Olive Oil (95%) & Virgin Olive Oil (5%),Classic Olive Oil,ingredients_found,47,candidate,long_ingredient_provisionally_accepted,False
+8901725110611,Aashirvaad Iodized Crystal Salt,2.0,EDIBLE COMMON SALT AND POTASSIUM IODATE,Aashirvaad Iodized Crystal Salt,ingredients_found,39,candidate,long_ingredient_provisionally_accepted,False
+8903363001726,Refined Sunflower Oil,2.0,"REFINED SUNFLOWER OIL, ANTIOXIDANT (INS 319), VITAMS (A & D). REFINED SUNFLOWER OIL FREE FROM ARGEN NE",Refined Sunflower Oil,ingredients_found,102,candidate,long_ingredient_provisionally_accepted,False
+8904083506911,Organic Jaggery Powder,2.0,Organic Evaporated sugar cane juice,Organic Jaggery Powder,ingredients_found,35,candidate,long_ingredient_provisionally_accepted,False
+8904246960055,Rice Bran Oil,2.0,"Refined Rice Bran Oil, Vitamin A and Vitamin D",Rice Bran Oil,ingredients_found,46,candidate,long_ingredient_provisionally_accepted,False
+8904256726139,sesame edible cooking oil,2.0,"Organic sesame seeds,
+Allergen declaration:
+May contain _wheat, _soya & _nut. No added preservatives.",sesame edible cooking oil,ingredients_found,101,candidate,long_ingredient_provisionally_accepted,False
+8904422700963,Patanjali Kacchi Ghani Mustard Oil,2.0,"Mustard Oil, Vitamin A (25 IU per gram) & VITAMIN D (4.5 IU per gram)",Patanjali Kacchi Ghani Mustard Oil,ingredients_found,69,candidate,long_ingredient_provisionally_accepted,False
+8906002660704,Coconad Edible Coconut Oil,2.0,"Coconut Oil, Antioxidant [INS 319]",Coconad Edible Coconut Oil,ingredients_found,34,candidate,long_ingredient_provisionally_accepted,False
+8906006331112,kachi ghani mustard oil,2.0,Edible Vegetable Oil (Mustard Oil),kachi ghani mustard oil,ingredients_found,34,candidate,long_ingredient_provisionally_accepted,False
+8906007280105,Fortune Refined Soyabean Oil,2.0,"REFINED SOYABEAN OIL, Permitted Antioxidant TBHQ (E 319)",Fortune Refined Soyabean Oil,ingredients_found,56,candidate,long_ingredient_provisionally_accepted,False
+8906007284097,King's soyabean oil,2.0,"Refined Soyabean Oil, Permitted Antioxidant - TBHQ (E-319), Vitamin A and Vitamin D",King's soyabean oil,ingredients_found,83,candidate,long_ingredient_provisionally_accepted,False
+8906014643016,Gagan Vansaspati,2.0,"INTERESTERIFIED PALM OIL, TIL OIL, VITAMIN A and VITAMIN D.",Gagan Vansaspati,ingredients_found,59,candidate,long_ingredient_provisionally_accepted,False
+8906020960053,Refined Oil,2.0,"Refined Cottonseed Oil, Permitted Antioxidant (E-319), Vitamin A & Vitamin D.",Refined Oil,ingredients_found,77,candidate,long_ingredient_provisionally_accepted,False
+8906022244960,Happy Refined Soybean Oil,2.0,"Refined Soybean Oil. Permitted Antioxidant (E-319), Vitamin A & Vitamin D. Enriched with Vitamin E (Tocopherol)",Happy Refined Soybean Oil,ingredients_found,111,candidate,long_ingredient_provisionally_accepted,False
+8906023797144,Refined Sunflower Oil,2.0,"REFINED SUNFLOWER OIL, PERMITTED ANTI-OXIDANTS (E319)",Refined Sunflower Oil,ingredients_found,53,candidate,long_ingredient_provisionally_accepted,False
+8906120070225,Kachhi Ghani Mustard Oil Agmark Grade-I,2.0,"Mustard Oil, Vitamin A, Vitamin D",Kachhi Ghani Mustard Oil Agmark Grade-I,ingredients_found,33,candidate,long_ingredient_provisionally_accepted,False
+8906125240395,Apple Cider Vinegar (Filtered),2.0,Apple Cider Vinegar (Filtered),Apple Cider Vinegar (Filtered),ingredients_found,30,candidate,long_ingredient_provisionally_accepted,False
+8906136780927,Black Sesame Oil,2.0,Sesamum indicum (Black Sesame) seed oil.,Black Sesame Oil,ingredients_found,40,candidate,long_ingredient_provisionally_accepted,False
+8908000258235,Sunflower oil,2.0,"Cold Pressed Sunflower Oil, Vitamin A & D",Sunflower oil,ingredients_found,41,candidate,long_ingredient_provisionally_accepted,False
+8908000502017,Sunpure Sunflower oil,2.0,"Physically Refined Sunflower Oil, Permitted Antioxidant (TBHQ - INS 319), Vitamin A & Vitamin D. NATURALLY CONTAINS VITAMIN E.",Sunpure Sunflower oil,ingredients_found,126,candidate,long_ingredient_provisionally_accepted,False
+8908000502024,Sunpure Physically Refined Sunflower Oil,2.0,"REFINED SUNFLOWER OIL, VITAMIN A & D.",Sunpure Physically Refined Sunflower Oil,ingredients_found,37,candidate,long_ingredient_provisionally_accepted,False
+8908008717031,Saloni Kacchi Ghani Mustard Oil,2.0,"Mustard Oil, Vitamin A & Vitamin D2",Saloni Kacchi Ghani Mustard Oil,ingredients_found,35,candidate,long_ingredient_provisionally_accepted,False
+8908012731054,Jaggery Powder,2.0,Jaggery Powder (Concentrated Sugarcane Juice),Jaggery Powder,ingredients_found,45,candidate,long_ingredient_provisionally_accepted,False
