@@ -1,8 +1,46 @@
-# NutriScan AI
+<p align="center">
+  <img src="NutriScanApp/assets/nutriscan_official_logo.png" alt="NutriScan AI Official Logo" width="200" />
+</p>
 
-**Scan. Track. Eat Smarter.**
+<h1 align="center">NutriScan AI</h1>
 
-NutriScan is a full-stack Android nutrition intelligence application built with **Expo React Native**, **On-Device ONNX Runtime (`MobileNetV3-Large`)**, and a **FastAPI** backend backed by a unified **8,768+ Indian Food Database** and an independent **NOVA Food Processing Classifier**.
+<p align="center">
+  <strong>Scan. Track. Eat Smarter.</strong><br/>
+  Full-stack Android nutrition intelligence powered by Expo React Native, On-Device MobileNetV3-Large ONNX, FastAPI, and an 8,768+ Indian Food Database.
+</p>
+
+<p align="center">
+  <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white" />
+  <img alt="React Native 0.88" src="https://img.shields.io/badge/React%20Native-0.88.1-61DAFB?logo=react&logoColor=black" />
+  <img alt="ONNX Runtime" src="https://img.shields.io/badge/On--Device%20AI-MobileNetV3%20ONNX-005CED?logo=onnx&logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/Backend-FastAPI-009688?logo=fastapi&logoColor=white" />
+  <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-15804E" />
+</p>
+
+---
+
+## Brand & App Identity
+
+| Official Brand Logo | Android Launcher Icon | Launch Screen Mark |
+| :---: | :---: | :---: |
+| <img src="NutriScanApp/assets/nutriscan_official_logo.png" alt="NutriScan Logo" width="120" /> | <img src="NutriScanApp/assets/icon.png" alt="NutriScan Android App Icon" width="120" /> | <img src="NutriScanApp/assets/splash-icon.png" alt="NutriScan Splash Mark" width="120" /> |
+| `NutriScanApp/assets/nutriscan_official_logo.png` | `NutriScanApp/assets/icon.png` | `NutriScanApp/assets/splash-icon.png` |
+
+---
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+    U[Android User] --> APP[NutriScanApp - Expo React Native]
+    APP -->|On-Device Camera / Gallery 224x224| ONNX[MobileNetV3-Large ONNX<br/>15 Indian Dishes]
+    APP -->|EAN / UPC Barcode Scan| OFF[Open Food Facts v3 API]
+    APP -->|Ingredients Text| API[FastAPI Backend - api.py]
+    API -->|POST /predict| NOVA[NOVA Classifier<br/>nova_model.joblib]
+    API -->|/indian-foods/search| CSV[(Indian Food DB v3 CSV)]
+    API -->|/auth, /diary, /history, /reports| SQL[(SQLite Tracker DB)]
+    APP -->|Offline Fallback & Cache| LOCAL[(AsyncStorage + Bundled INDB JSON)]
+```
 
 ---
 
